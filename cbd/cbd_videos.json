@@ -1139,7 +1139,7 @@
       ["Tunnel of Despair", 100, "https://www.youtube.com/watch?v=wlNHpjCFiEI"],
       ["Slaughterhouse", 100, "https://www.youtube.com/watch?v=pV6Y53IMq-4"],
       ["KOCMOC", 100, "https://www.youtube.com/watch?v=PsxIoOXNZZo"],
-      ["Sakupen Circles", 100, "https://www.youtube.com/watch?v=gKHZnzFU-AM"]
+      ["Ashley Wave Trials", 50, ""]
     ],
     "128": [
       "paqoe",
@@ -1453,8 +1453,8 @@
       ["Silent clubstep", 100, "https://www.youtube.com/watch?v=cqPIRlv_kko"],
       ["Slaughterhouse", 100, "https://www.youtube.com/watch?v=ESEPKQAaq-8"],
       ["Sakupen Circles", 100, "https://www.youtube.com/watch?v=8mvmbS5TKW4"],
-      ["Acheron", 98, "https://www.youtube.com/watch?v=03wL3gBD3YE"],
-      ["KOCMOC", 93, ""]
+      ["Abyss of Darkness", 97, ""],
+      ["Acheron", 98, "https://www.youtube.com/watch?v=03wL3gBD3YE"]
     ],
     "163": [
       "ColossalOrange",
@@ -2172,8 +2172,8 @@
       ["Deimos", 100, "https://youtu.be/nekhHgbrfho?si=FO2RhPsXmjntbR7j"],
       ["Prismline", 100, "https://www.youtube.com/watch?v=F8A2x4xG-Ys"],
       ["Sakupen Circles", 100, "https://www.youtube.com/watch?v=aJQ0_hSrwTk"],
-      ["poocubed", 100, "https://www.youtube.com/watch?v=sxHBUHAZM7E"],
-      ["MINUSdry", 100, "https://www.youtube.com/watch?v=7VDsvEqV-dA"]
+      ["andromeda", 75, ""],
+      ["poocubed", 100, "https://www.youtube.com/watch?v=sxHBUHAZM7E"]
     ],
     "243": [
       "Gamingbyte",
@@ -8701,7 +8701,7 @@
       ["THE ROCK HOUSE", 100, "https://www.youtube.com/watch?v=z95O3F0kSN8"],
       ["Aerial Gleam", 100, "https://www.youtube.com/watch?v=yJqlzohku5U"],
       ["Trueffet", 100, "https://www.youtube.com/watch?v=9qXF8qFULR8"],
-      ["IMPERIAL", 100, ""]
+      ["IMPERIAL", 100, "https://www.youtube.com/watch?v=keAsgxJAiSE"]
     ],
     "978": [
       "enzollz",
@@ -21954,6 +21954,12 @@
       "kriperr",
       ["BRITNEY NO SCLEARS", 91, "https://www.youtube.com/watch?v=cLVF5a36p_I"],
       ["Trueffet", 100, "https://www.youtube.com/watch?v=b-KddddYTc0"]
+    ],
+    "2879": [
+      "ClockWings",
+      ["Oblivion", 100, "https://www.youtube.com/watch?v=owoAmbD7IJU"],
+      ["Trueffet", 100, "https://www.youtube.com/watch?v=XNI0DHFwIQI"],
+      ["shimmer", 100, "https://www.youtube.com/watch?v=u4BfOuVeuis"]
     ]
   }
 }
