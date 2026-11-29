@@ -1,27 +1,9 @@
 {
   "users": {
-    "2880": [
-      "rxjn",
+    "2885": [
+      "muffinbear14",
       "US",
-      ["The Plunge", 100, "https://www.youtube.com/watch?v=Fy4Y--dOaPY"],
-      ["Crimson Planet", 100, "https://www.youtube.com/watch?v=PNrFo6QtLCU"],
-      ["Coral Cave", 100, "https://www.youtube.com/watch?v=yaHv7-8Nod0"]
-    ],
-    "2881": [
-      "Novayic",
-      "US",
-      ["The Golden", 100, "https://www.youtube.com/watch?v=9vIr1ywOkF4"],
-      ["Critical Heat", 100, "https://www.youtube.com/watch?v=EN0lXIgKiGw"]
-    ],
-    "2882": [
-      "Pux",
-      null,
-      ["Gaggatrondra", 100, "https://www.youtube.com/watch?v=dw0SCMV3va8"]
-    ],
-    "2883": [
-      "file",
-      "DE",
-      ["Edge of Destiny", 100, "https://www.youtube.com/watch?v=T8voVnDKFp8"]
+      ["CHIL", 100, "https://www.youtube.com/watch?v=m6etRie92OU"]
     ]
   }
 }
