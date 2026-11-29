@@ -144850,7 +144850,9 @@
   "32932": {
     "_name": "VeloxDasher",
     "other_lists": {
-      "pointercrate": [],
+      "pointercrate": [
+        73491
+      ],
       "wml": [],
       "coreboard": {}
     },
@@ -425319,7 +425321,12 @@
       "pointercrate": [
         73429
       ],
-      "coreboard": {},
+      "coreboard": {
+        "main": {
+          "id": 2887,
+          "nick": "merchantperson"
+        }
+      },
       "wml": []
     },
     "channels": {
@@ -426379,16 +426386,6 @@
     "other_lists": {
       "pointercrate": [
         73490
-      ],
-      "coreboard": {},
-      "wml": []
-    }
-  },
-  "pc73491": {
-    "_name": "Velox",
-    "other_lists": {
-      "pointercrate": [
-        73491
       ],
       "coreboard": {},
       "wml": []
@@ -428587,6 +428584,85 @@
     "other_lists": {
       "pointercrate": [
         73585
+      ],
+      "coreboard": {},
+      "wml": []
+    }
+  },
+  "63977": {
+    "_name": "ik1rlu",
+    "other_lists": {
+      "pointercrate": [],
+      "coreboard": {},
+      "wml": []
+    },
+    "channels": {
+      "youtube": [
+        "https://www.youtube.com/@ik1rlugmd"
+      ]
+    }
+  },
+  "63980": {
+    "_name": "Geometrimod",
+    "other_lists": {
+      "pointercrate": [],
+      "coreboard": {},
+      "wml": []
+    },
+    "channels": {
+      "youtube": [
+        "https://www.youtube.com/@Sels-h9k"
+      ]
+    }
+  },
+  "63985": {
+    "_name": "Acetheone",
+    "other_lists": {
+      "pointercrate": [],
+      "coreboard": {},
+      "wml": []
+    },
+    "channels": {
+      "youtube": [
+        "https://www.youtube.com/@acethetwice"
+      ]
+    }
+  },
+  "pc73586": {
+    "_name": "kyozxl",
+    "other_lists": {
+      "pointercrate": [
+        73586
+      ],
+      "coreboard": {},
+      "wml": []
+    }
+  },
+  "pc73587": {
+    "_name": "[MIKU] Ramboy",
+    "other_lists": {
+      "pointercrate": [
+        73587
+      ],
+      "coreboard": {},
+      "wml": []
+    }
+  },
+  "pc73589": {
+    "_name": "Gdbuilder",
+    "other_lists": {
+      "pointercrate": [
+        73589
+      ],
+      "coreboard": {},
+      "wml": []
+    }
+  },
+  "pc73590": {
+    "_name": "Astrakx",
+    "other_lists": {
+      "pointercrate": [
+        73590
       ],
       "coreboard": {},
       "wml": []
