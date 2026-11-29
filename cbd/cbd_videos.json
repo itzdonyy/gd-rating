@@ -1139,7 +1139,7 @@
       ["Tunnel of Despair", 100, "https://www.youtube.com/watch?v=wlNHpjCFiEI"],
       ["Slaughterhouse", 100, "https://www.youtube.com/watch?v=pV6Y53IMq-4"],
       ["KOCMOC", 100, "https://www.youtube.com/watch?v=PsxIoOXNZZo"],
-      ["Ashley Wave Trials", 50, ""]
+      ["Ashley Wave Trials", 65, "https://www.youtube.com/watch?v=6WGIKIgsStM"]
     ],
     "128": [
       "paqoe",
@@ -2298,7 +2298,7 @@
       ["Firework", 100, "https://www.youtube.com/watch?v=ZEBhnFGK4Jk"],
       ["poocubed", 100, "https://www.youtube.com/watch?v=hEGl4b6PE1E"],
       ["Saul Goodman", 100, "https://www.youtube.com/watch?v=nOTO1NpR4NU"],
-      ["Acheron", 81, "https://www.youtube.com/watch?v=kRaiTIUsGD4"],
+      ["Acheron", 85, ""],
       ["Edge of Destiny", 100, "https://www.youtube.com/watch?v=FpBVWdywESw"]
     ],
     "257": [
@@ -5261,8 +5261,8 @@
     "588": [
       "Phantomm",
       ["Deimos", 100, "https://www.youtube.com/watch?v=1e-43yWQoD8"],
+      ["Slaughterhouse", 90, "https://www.youtube.com/watch?v=_Z7iKBJ3-bY"],
       ["LIMBO", 100, "https://www.youtube.com/watch?v=FKatCUdugnc"],
-      ["Slaughterhouse", 78, "https://www.youtube.com/watch?v=0jw99Hqa7Ek"],
       ["Sinister Silence", 100, "https://www.youtube.com/watch?v=rQcHsfILxqE"],
       ["UNKNOWN", 100, "https://www.youtube.com/watch?v=AvLRa7oS4Eo"],
       ["The Golden", 100, "https://www.youtube.com/watch?v=R3UAJ2QdaTE"]
@@ -5649,12 +5649,12 @@
     ],
     "632": [
       "Dan2D",
+      ["Bellatrix", 100, ""],
       ["The Hallucination", 100, "https://www.youtube.com/watch?v=CF-M33c9ZGw"],
       ["Edge of Destiny", 100, "https://www.youtube.com/watch?v=IaAQ-cGk6-o"],
       ["arcturus", 100, "https://www.youtube.com/watch?v=9flF6UyKz9w"],
       ["Sonic Wave Infinity", 100, "https://www.youtube.com/watch?v=6G0oMCwfI8Y"],
-      ["Tartarus", 100, "https://www.youtube.com/watch?v=QPoPw41FhuQ"],
-      ["Natural Disaster", 100, "https://www.youtube.com/watch?v=yA3JzjsQuPU"]
+      ["Tartarus", 100, "https://www.youtube.com/watch?v=QPoPw41FhuQ"]
     ],
     "633": [
       "jpsn",
@@ -9268,9 +9268,9 @@
       ["The Yangire", 100, "https://www.youtube.com/watch?v=r9de5dJPs68"],
       ["Climax", 100, "https://www.youtube.com/watch?v=XJQDR04klqY"],
       ["Oblivion", 100, "https://www.youtube.com/watch?v=DWlLzqUpXAg"],
+      ["Shukketsu", 100, "https://www.youtube.com/watch?v=dlfSM7tfKVc"],
       ["Critical Heat", 100, "https://www.youtube.com/watch?v=xn7zGW_Xcxs"],
-      ["NEUTRA", 100, "https://www.youtube.com/watch?v=5VxVWpuYWpA"],
-      ["Crimson Planet", 100, "https://www.youtube.com/watch?v=OEjHejd_q9o"]
+      ["NEUTRA", 100, "https://www.youtube.com/watch?v=5VxVWpuYWpA"]
     ],
     "1046": [
       "Lowersake",
@@ -10917,8 +10917,8 @@
       ["Crimson Planet", 100, "https://www.youtube.com/watch?v=533PCIQthcw"],
       ["qoUEO", 100, "https://www.youtube.com/watch?v=s9JD1Z3ndP0"],
       ["Cognition", 100, "https://www.youtube.com/watch?v=6WQZDubFTJA"],
-      ["Cosmic Cyclone", 100, "https://www.youtube.com/watch?v=GmAvGbggVf4"],
-      ["Lucid Nightmares", 100, "https://www.youtube.com/watch?v=RVI4fBL34J0"]
+      ["Sakupen Circles", 68, "https://www.youtube.com/watch?v=7TVQPPXLbNU"],
+      ["Cosmic Cyclone", 100, "https://www.youtube.com/watch?v=GmAvGbggVf4"]
     ],
     "1261": [
       "MoonLight",
@@ -19684,6 +19684,7 @@
     "2486": [
       "suxuna",
       ["Waterfall", 100, "https://www.youtube.com/watch?v=M9TmyWFEF-s"],
+      ["UNKNOWN", 100, "https://www.youtube.com/watch?v=CZXgUcPIAco"],
       ["Shukketsu", 100, "https://www.youtube.com/watch?v=jkJBvbr3jII"]
     ],
     "2487": [
@@ -21389,6 +21390,7 @@
     ],
     "2821": [
       "Pookowski",
+      ["Slaughterhouse", 76, "https://www.youtube.com/watch?v=kVL_wwp8294"],
       ["UNKNOWN", 100, "https://www.youtube.com/watch?v=fnR2_NKU2N0"],
       ["Zodiac", 100, "https://www.youtube.com/watch?v=8pFVyhT-s8g"],
       ["Shardscapes", 100, "https://www.youtube.com/watch?v=4TyGjJOhunM"],
@@ -21541,7 +21543,8 @@
     ],
     "2848": [
       "Bryyaaa",
-      ["Slaughterhouse", 100, "https://www.youtube.com/watch?v=RkKfky-Fjpg"]
+      ["Slaughterhouse", 100, "https://www.youtube.com/watch?v=RkKfky-Fjpg"],
+      ["Solar Flare", 100, "https://www.youtube.com/watch?v=CeKAsnrIcJg"]
     ],
     "2849": [
       "Zenith797",
@@ -21754,6 +21757,10 @@
       "tyhlii_tyshkan",
       ["Tartarus", 100, "https://www.youtube.com/watch?v=ZAWZY-OIKe8"],
       ["Zodiac", 100, "https://www.youtube.com/watch?v=EQze5AmxLdk"]
+    ],
+    "2887": [
+      "merchantperson",
+      ["Snowbound", 100, "https://www.youtube.com/watch?v=OOLFqGeq3FY"]
     ]
   }
 }
