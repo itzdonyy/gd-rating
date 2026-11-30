@@ -1,4 +1,3 @@
 scripts/cbd*
-scripts/gdr*.txt
-scripts/gdr*.json
+scripts/gdr*
 scripts/levelcache.json
