@@ -423608,6 +423608,11 @@
           "nick": "Titan"
         }
       }
+    },
+    "channels": {
+      "youtube": [
+        "https://www.youtube.com/@titanoncalculator"
+      ]
     }
   },
   "pc73386": {
@@ -429004,6 +429009,16 @@
     "other_lists": {
       "pointercrate": [
         73592
+      ],
+      "coreboard": {},
+      "wml": []
+    }
+  },
+  "pc73593": {
+    "_name": "Luxzium",
+    "other_lists": {
+      "pointercrate": [
+        73593
       ],
       "coreboard": {},
       "wml": []
