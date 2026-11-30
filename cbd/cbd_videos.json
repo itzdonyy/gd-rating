@@ -228,7 +228,7 @@
     "26": [
       "Cryostaz",
       ["Nullscapes", 100, "https://www.youtube.com/watch?v=IARtUU6KoQg"],
-      ["Green Bullet", 78, ""],
+      ["Green Bullet", 86, ""],
       ["Silent clubstep", 100, "https://www.youtube.com/watch?v=_JbsJz8o4GY"],
       ["Abyss of Darkness", 100, "https://www.youtube.com/watch?v=u10taiDrQC4"],
       ["Acheron", 100, "https://www.youtube.com/watch?v=ij3sCwr9zFw"],
@@ -951,7 +951,7 @@
       ["Acheron", 100, "https://www.youtube.com/watch?v=5QtFyUCUY9s"],
       ["Kyouki", 100, "https://www.youtube.com/watch?v=ktlD9zYaSs4"],
       ["Sacrifice", 100, "https://www.youtube.com/watch?v=T_mv9lgjQN0"],
-      ["KOSETSU", 100, "https://www.youtube.com/watch?v=IK4Gdj5eGfs"]
+      ["The Salt Factory", 100, "https://www.youtube.com/watch?v=sRk2RPWRU-Y"]
     ],
     "107": [
       "W1nda",
@@ -1399,8 +1399,8 @@
       ["KOCMOC", 100, "https://www.youtube.com/watch?v=6GsZ3lz_v7k"],
       ["CHIL", 100, "https://www.youtube.com/watch?v=mYi3kSh5fxY"],
       ["Prismline", 100, "https://www.youtube.com/watch?v=KicKHmu6nRA"],
-      ["poocubed", 100, "https://www.youtube.com/watch?v=K8CxZJiZLcY"],
-      ["Calibrate", 100, "https://www.youtube.com/watch?v=VSbH-wboYqw"]
+      ["KOSETSU", 100, "https://www.youtube.com/watch?v=J1PxIW4PlZo"],
+      ["poocubed", 100, "https://www.youtube.com/watch?v=K8CxZJiZLcY"]
     ],
     "157": [
       "Mariner",
@@ -1613,7 +1613,7 @@
       "Blebae",
       ["Kyouki", 100, "https://www.youtube.com/watch?v=j-fxp5jMbs8"],
       ["Deimos", 100, "https://www.youtube.com/watch?v=pmb75ORoky8"],
-      ["CHIL", 100, ""],
+      ["CHIL", 100, "https://www.youtube.com/watch?v=Xnvu2-UkLdc"],
       ["Snowbound", 100, "https://www.youtube.com/watch?v=bfTih1GyAec"],
       ["Firework", 100, "https://www.youtube.com/watch?v=tRz8664arwc"],
       ["poocubed", 100, "https://www.youtube.com/watch?v=Zd4IbzcVJBs"]
@@ -1938,9 +1938,9 @@
       ["Kyouki", 100, "https://www.youtube.com/watch?v=mC1kIZVPS9M"],
       ["Fiberglass", 100, "https://www.youtube.com/watch?v=qq1asTLNgqo"],
       ["CHIL", 100, "https://www.youtube.com/watch?v=IojkLlLJdH8"],
+      ["Snowbound", 100, "https://www.youtube.com/watch?v=nFRtSGp6Wro"],
       ["Firework", 100, "https://www.youtube.com/watch?v=9ls5XeDNj8A"],
-      ["poocubed", 100, "https://www.youtube.com/watch?v=BMAFGe3AXJQ"],
-      ["Calibrate", 100, "https://www.youtube.com/watch?v=6SEYgjJ46DA"]
+      ["poocubed", 100, "https://www.youtube.com/watch?v=BMAFGe3AXJQ"]
     ],
     "217": [
       "fusion425",
@@ -3854,11 +3854,11 @@
     ],
     "430": [
       "stoepit123",
+      ["Slaughterhouse", 100, "https://www.youtube.com/watch?v=ul6cmgOe1p0"],
       ["Abyss of Darkness", 97, "https://www.youtube.com/watch?v=0aXG8RmoBSw"],
       ["poocubed", 100, "https://www.youtube.com/watch?v=5TGEkNRDtOw"],
       ["Solar Flare", 100, "https://www.youtube.com/watch?v=t3tpFGNtq_k"],
       ["LIMBO", 100, "https://www.youtube.com/watch?v=0x7qcVwYy2g"],
-      ["Slaughterhouse", 81, "https://www.youtube.com/watch?v=LgUw_AKHZmo"],
       ["Midnight", 100, "https://www.youtube.com/watch?v=1K9qSv0ah1o"]
     ],
     "431": [
@@ -11116,7 +11116,7 @@
       ["Cognition", 100, "https://www.youtube.com/watch?v=dOh1IRlML2I"],
       ["Cobwebs", 100, "https://www.youtube.com/watch?v=KdMwBLINLCk"],
       ["Amalgam", 100, "https://www.youtube.com/watch?v=GdLTjnC55c4"],
-      ["Jesse Pinkman", 100, "https://www.youtube.com/watch?v=loO906giYDE"]
+      ["Omega Interface", 100, "https://www.youtube.com/watch?v=84MFSpwqMBI"]
     ],
     "1289": [
       "fofaNN",
@@ -12086,6 +12086,7 @@
       "ArdiGD",
       ["CHIL", 100, "https://www.youtube.com/watch?v=HAEufsF8ESI"],
       ["Sevvend Clubstep", 100, "https://www.youtube.com/watch?v=piLmLDVL06s"],
+      ["Voltage", 67, "https://www.youtube.com/watch?v=pErWzJMuX_Y"],
       ["IRIS", 100, "https://www.youtube.com/watch?v=AD-XzihWphg"]
     ],
     "1413": [
@@ -12184,6 +12185,7 @@
     ],
     "1424": [
       "Mooma",
+      ["Trickshot", 100, "https://www.youtube.com/watch?v=3o3PRF3DqdI"],
       ["Checked Steam", 100, "https://www.youtube.com/watch?v=raGneaGNkVc"],
       ["NETWORK", 100, "https://www.youtube.com/watch?v=giLPRxm_IVo"],
       ["Viprin UFO", 100, "https://www.youtube.com/watch?v=UUEzj91vmPk"],
@@ -14832,6 +14834,7 @@
       "Eddzus",
       ["The Plunge", 100, "https://www.youtube.com/watch?v=oBGdpTRB4WQ"],
       ["UNKNOWN", 100, "https://www.youtube.com/watch?v=tx_IRSI92V4"],
+      ["poocubed", 77, "https://www.youtube.com/watch?v=ck7fkZiIJ9g"],
       ["Judgement Knights", 100, "https://www.youtube.com/watch?v=IgZNHU_Es6o"],
       ["ta1LSD0ll", 100, "https://www.youtube.com/watch?v=QxCSDHsgO2E"]
     ],
@@ -15827,6 +15830,7 @@
     ],
     "1892": [
       "Clawsii",
+      ["Firework", 100, "https://www.youtube.com/watch?v=ItkVXswhJsU"],
       ["Collapse", 100, "https://www.youtube.com/watch?v=RS6VHJxm3fk"],
       ["Oblivion", 100, "https://www.youtube.com/watch?v=pIjXAl1tx-U"],
       ["Time Lapse", 100, "https://www.youtube.com/watch?v=WfDtwPHYGmc"]
@@ -16604,6 +16608,7 @@
     "1996": [
       "vAtmo",
       ["UNKNOWN", 100, "https://www.youtube.com/watch?v=TpJSYdfGMi4"],
+      ["paranoia", 100, "https://www.youtube.com/watch?v=2GkZ3TvEzbM"],
       ["Aerial Gleam", 100, "https://www.youtube.com/watch?v=Jvar0ALEqWQ"],
       ["Trueffet", 100, "https://www.youtube.com/watch?v=lzHd3CYtghQ"],
       ["shimmer", 100, "https://www.youtube.com/watch?v=9gpGz3KGdeM"]
@@ -17708,6 +17713,7 @@
     ],
     "2167": [
       "Aushsgg",
+      ["poocubed", 100, "https://www.youtube.com/watch?v=5ioA5IPfX9A"],
       ["The Plunge", 100, "https://www.youtube.com/watch?v=q2RskzKLGBs"],
       ["Natural Disaster", 100, "https://www.youtube.com/watch?v=7YVdLeCsaI4"]
     ],
@@ -18972,7 +18978,8 @@
     "2376": [
       "pyrlt",
       ["andromeda", 73, "https://www.youtube.com/watch?v=mtM62ST7dAs"],
-      ["Thinking Space", 100, "https://www.youtube.com/watch?v=9MMrReJM15k"]
+      ["Thinking Space", 100, "https://www.youtube.com/watch?v=9MMrReJM15k"],
+      ["shimmer", 100, "https://www.youtube.com/watch?v=AetJIqGnQFU"]
     ],
     "2377": [
       "amber",
@@ -21761,6 +21768,40 @@
     "2887": [
       "merchantperson",
       ["Snowbound", 100, "https://www.youtube.com/watch?v=OOLFqGeq3FY"]
+    ],
+    "2888": [
+      "Rina1n",
+      ["Eyes in the Water", 100, ""],
+      ["UNKNOWN", 100, ""],
+      ["SUPERHATEMEWORLD", 100, ""]
+    ],
+    "2889": [
+      "SoySalvaa35",
+      ["Tartarus", 100, ""],
+      ["The Golden", 100, ""],
+      ["Crimson Planet", 100, ""]
+    ],
+    "2890": [
+      "Cabe",
+      ["Sonic Wave Infinity", 100, ""],
+      ["UNKNOWN", 100, ""]
+    ],
+    "2891": [
+      "Evs",
+      ["UNKNOWN", 100, ""],
+      ["Heavenly Sakupen", 100, ""]
+    ],
+    "2892": [
+      "gridybidy",
+      ["The Golden", 100, ""],
+      ["Aerial Gleam", 100, ""]
+    ],
+    "2893": [
+      "gmdzeroxreal",
+      ["Trickshot", 100, ""],
+      ["shimmer", 100, ""],
+      ["Axiom Asterism", 100, ""],
+      ["NYUTOPIA", 100, ""]
     ]
   }
 }
