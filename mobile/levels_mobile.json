@@ -315,6 +315,9 @@
     "xAvernus": {"name": "Avernus", "like": "Firework", "place": 1, "T": 48.0, "t": 98.0},
     "xClimax": {"name": "Climax", "like": "Sonic Wave Infinity", "place": 6, "T": 48.0, "t": 96.0},
     "xTrickshot": {"name": "Trickshot", "like": "Viprin UFO", "place": 15, "T": 57.0, "t": 98.0},
-    "xSlaughterhouse": {"name": "Slaughterhouse", "like": "Firework", "place": 1, "T": 58.0, "t": 95.0}
+    "xSlaughterhouse": {"name": "Slaughterhouse", "like": "Firework", "place": 1, "T": 58.0, "t": 95.0},
+    "xNYUTOPIA": {"name": "NYUTOPIA", "like": "ATOMIC CANNON Mk II", "place": 46, "T": 55.0, "t": 99.0},
+    "xEscape Room": {"name": "Escape Room", "like": "Jesse Pinkman", "place": 57, "T": 50.0, "t": 99.0},
+    "xKOCMOC": {"name": "KOCMOC", "like": "Firework", "place": 1, "T": 64.0, "t": 93.0}
   }
 }
