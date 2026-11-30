@@ -1,36 +1,17 @@
 {
   "users": {
-    "2888": [
-      "Rina1n",
-      "KR",
-      ["Eyes in the Water", 100, "https://www.youtube.com/watch?v=bhxlP_zP49Y"],
-      ["UNKNOWN", 100, "https://www.youtube.com/watch?v=7k5gxRt0nA8"],
-      ["SUPERHATEMEWORLD", 100, "https://www.youtube.com/watch?v=N8K2ShJIxLE"]
+    "2894": [
+      "Byzyk",
+      "US",
+      ["Solar Flare", 100, "https://www.youtube.com/watch?v=PggkY9v4iu4"],
+      ["The Golden", 100, "https://www.youtube.com/watch?v=Jl_Rcm2eaHA"],
+      ["Cognition", 100, "https://www.youtube.com/watch?v=lwCuGE-873g"]
     ],
-    "2889": [
-      "SoySalvaa35",
-      "ES",
-      ["Tartarus", 100, "https://www.youtube.com/watch?v=E7lpkIkUdSs"],
-      ["The Golden", 100, "https://www.youtube.com/watch?v=KBUX3n8Qin4"],
-      ["Crimson Planet", 100, "https://www.youtube.com/watch?v=IbhrF4yXrrQ"]
-    ],
-    "2890": [
-      "Cabe",
-      null,
-      ["Sonic Wave Infinity", 100, "https://www.youtube.com/watch?v=ebpvatkwh4Q"],
-      ["UNKNOWN", 100, "https://www.youtube.com/watch?v=sZxYBi-ZQOA"]
-    ],
-    "2891": [
-      "Evs5",
-      null,
-      ["UNKNOWN", 100, "https://www.youtube.com/watch?v=J0xADHva_F8"],
-      ["Heavenly Sakupen", 100, "https://www.youtube.com/watch?v=T0oAlEziU5U"]
-    ],
-    "2892": [
-      "gridybidy",
-      "CH",
-      ["The Golden", 100, "https://www.youtube.com/watch?v=1gpbVKZUjYA"],
-      ["Aerial Gleam", 100, "https://www.youtube.com/watch?v=lbSaXUzJwp8"]
+    "2895": [
+      "Evs",
+      "US",
+      ["UNKNOWN", 100, ""],
+      ["Heavenly Sakupen", 100, ""]
     ]
   }
 }
