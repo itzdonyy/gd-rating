@@ -9,3 +9,7 @@
 Видео: WML
 /fulladd Victor71, Sonic Wave Rebirth, https://www.youtube.com/watch?v=5W59udOzYtU
 /try Victor71, Sonic Wave Rebirth
+
+Видео: WML
+/fulladd ChuCheUwU, Astral Divinity, https://www.youtube.com/watch?v=swSkvDY63pY
+/try ChuCheUwU, Astral Divinity
