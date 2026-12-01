@@ -1,8 +1,32 @@
 {
   "users": {
+    "322": [
+      "Lorde",
+      ["Firework", 100, "https://www.youtube.com/watch?v=pfRK8TvXKkY"]
+    ],
+    "447": [
+      "pumben",
+      ["Solar Flare", 100, "https://www.youtube.com/watch?v=z6eGPUnStM8"]
+    ],
+    "665": [
+      "Hexz",
+      ["ORDINARY", 100, "https://www.youtube.com/watch?v=BhkA4PD3wTg"]
+    ],
+    "588": [
+      "Phantomm",
+      ["Slaughterhouse", 100, "https://www.youtube.com/watch?v=jjsGCp2qtCI"]
+    ],
     "1455": [
       "AlejandroGD",
       ["Loops of Fury", 100, "https://www.youtube.com/watch?v=EsXgBU8iVTY"]
+    ],
+    "1394": [
+      "Thinman",
+      ["Sinister Silence", 100, "https://www.youtube.com/watch?v=TZJMI0JuZqI"]
+    ],
+    "2332": [
+      "Wuffels_GD",
+      ["UNKNOWN", 100, "https://www.youtube.com/watch?v=Yj0ufftQT_Y"]
     ]
   }
 }
