@@ -291,11 +291,11 @@
     "33": [
       "Sharkified",
       ["Penumbral", 100, "https://www.youtube.com/watch?v=Bp_d_yXHSIY"],
+      ["Ultra Paracosm", 100, ""],
       ["andromeda", 100, "https://www.youtube.com/watch?v=vAC-fPN81xw"],
       ["Avernus", 100, "https://www.youtube.com/watch?v=MvFMSx88dYI"],
       ["Abyss of Darkness", 100, "https://www.youtube.com/watch?v=vAeOO3LJ__Y"],
-      ["Defeated Circles", 100, "https://www.youtube.com/watch?v=fkTr9sdAtKc"],
-      ["Acheron", 100, "https://www.youtube.com/watch?v=-86PbtsEWv8"]
+      ["Defeated Circles", 100, "https://www.youtube.com/watch?v=fkTr9sdAtKc"]
     ],
     "34": [
       "whfyre",
@@ -1719,7 +1719,7 @@
     ],
     "192": [
       "Korppu",
-      ["Avernus", 100, ""],
+      ["Avernus", 100, "https://www.youtube.com/watch?v=oRgT0GDFJvw"],
       ["Kyouki", 100, "https://www.youtube.com/watch?v=XFleAJr_fQk"],
       ["Slaughterhouse", 100, "https://www.youtube.com/watch?v=T31lMLQMycM"],
       ["Sakupen Circles", 100, "https://www.youtube.com/watch?v=ampZ1VAN8Jo"],
@@ -5447,12 +5447,12 @@
     ],
     "609": [
       "ItzMira",
+      ["Haunted Ship", 100, ""],
       ["Belladonna", 100, "https://www.youtube.com/watch?v=PBBOusffN3E"],
       ["Infinite Chaos", 100, "https://www.youtube.com/watch?v=5CZJIs-JpDs"],
       ["The Yangire", 100, "https://www.youtube.com/watch?v=7mPDEwH-UpY"],
       ["Midnight", 100, "https://www.youtube.com/watch?v=CAPNFzM5CvA"],
-      ["Sinister Silence", 100, "https://www.youtube.com/watch?v=4BAn-4ie9Cc"],
-      ["Trickshot", 100, "https://www.youtube.com/watch?v=v_4xA7DQiBI"]
+      ["Sinister Silence", 100, "https://www.youtube.com/watch?v=4BAn-4ie9Cc"]
     ],
     "610": [
       "BockXO",
@@ -6898,7 +6898,7 @@
     "772": [
       "amia",
       ["Saul Goodman", 100, "https://www.youtube.com/watch?v=F8eZ3mhn37A"],
-      ["Kintetsu", 100, ""],
+      ["Kintetsu", 100, "https://www.youtube.com/watch?v=UQInX_C3lQk"],
       ["The Plunge", 100, "https://www.youtube.com/watch?v=XBB_evYx5yA"],
       ["The Wonder of You", 100, "https://www.youtube.com/watch?v=SffKMvLI9Xw"],
       ["Oblivion", 100, "https://www.youtube.com/watch?v=Ifi45ksUlEw"],
@@ -9251,8 +9251,8 @@
       ["Diabolic ClubStep", 100, "https://www.youtube.com/watch?v=wfUisHK6wd4"],
       ["Starlit Stroll", 100, "https://www.youtube.com/watch?v=a_wQnX4GAQ8"],
       ["Aerial Gleam", 100, "https://www.youtube.com/watch?v=Uzp0FPf0HcA"],
-      ["chrome hearts", 100, "https://www.youtube.com/watch?v=XBdzABvpvqI"],
-      ["Collapse", 94, "https://www.youtube.com/watch?v=89YUpqETKLE"]
+      ["Collapse", 96, ""],
+      ["chrome hearts", 100, "https://www.youtube.com/watch?v=XBdzABvpvqI"]
     ],
     "1044": [
       "Pouche",
@@ -12259,7 +12259,7 @@
       ["Crimson Planet", 100, "https://www.youtube.com/watch?v=zu922tJTGCg"]
     ],
     "1433": [
-      "houndslit",
+      "benbot",
       ["Nullscapes", 100, "https://www.youtube.com/watch?v=IWwgpcPyn_g"]
     ],
     "1434": [
