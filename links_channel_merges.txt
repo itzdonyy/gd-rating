@@ -1560,3 +1560,12 @@
     общие каналы: https://www.youtube.com/@eth3rnall
     поглощено: wml5498 (ethernall60hz), аккаунты: {'wml': [5498]}
 
+===== 2026-12-01 20:35:36 UTC: склеено групп 2, поглощено записей 2 =====
+СКЛЕЕНО В 57626 (zearonn)
+    общие каналы: https://www.youtube.com/@zearongmd
+    поглощено: wml5132 (zearonn), аккаунты: {'wml': [5132]}
+
+СКЛЕЕНО В 64195 (JEKA78)
+    общие каналы: https://www.youtube.com/@Jayvian_G16
+    поглощено: pc63739 (Jayvian), аккаунты: {'pointercrate': [63739], 'coreboard': ['main:1984']}
+
