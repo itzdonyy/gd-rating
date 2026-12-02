@@ -70250,7 +70250,12 @@
         58627
       ],
       "wml": [],
-      "coreboard": {}
+      "coreboard": {
+        "main": {
+          "id": 2904,
+          "nick": "termintort"
+        }
+      }
     },
     "channels": {
       "youtube": [
@@ -279248,7 +279253,12 @@
         44894
       ],
       "wml": [],
-      "coreboard": {}
+      "coreboard": {
+        "main": {
+          "id": 2909,
+          "nick": "Dandy Chiggins"
+        }
+      }
     },
     "channels": {
       "youtube": [
@@ -389191,12 +389201,7 @@
         69935
       ],
       "wml": [],
-      "coreboard": {
-        "main": {
-          "id": 2733,
-          "nick": "LachSimo"
-        }
-      }
+      "coreboard": {}
     },
     "channels": {
       "youtube": [
@@ -429956,6 +429961,16 @@
     "other_lists": {
       "pointercrate": [
         73623
+      ],
+      "coreboard": {},
+      "wml": []
+    }
+  },
+  "pc73625": {
+    "_name": "arixls",
+    "other_lists": {
+      "pointercrate": [
+        73625
       ],
       "coreboard": {},
       "wml": []
