@@ -93,11 +93,11 @@
     "11": [
       "Doggie",
       ["GRIEF", 100, "https://www.youtube.com/watch?v=gB8slBPlOjc"],
+      ["Thinking Space II", 68, ""],
       ["Silent clubstep", 100, "https://www.youtube.com/watch?v=ELIV5i7AmEI"],
       ["Avernus", 100, "https://www.youtube.com/watch?v=CB0xfTOC0Lk"],
       ["Abyss of Darkness", 100, "https://www.youtube.com/watch?v=N02ah82jNek"],
-      ["Acheron", 100, "https://www.youtube.com/watch?v=4ytMwX9B1Ss"],
-      ["Slaughterhouse", 100, "https://www.youtube.com/watch?v=kpcF1-QAHQc"]
+      ["Acheron", 100, "https://www.youtube.com/watch?v=4ytMwX9B1Ss"]
     ],
     "12": [
       "Nickname",
@@ -722,7 +722,7 @@
     ],
     "81": [
       "UzuDen",
-      ["Ashley Wave Trials", 100, ""],
+      ["Ashley Wave Trials", 100, "https://www.youtube.com/watch?v=L0N8V9OE6dQ"],
       ["Abyss of Darkness", 100, "https://www.youtube.com/watch?v=MHmAnI0yaj8"],
       ["Defeated Circles", 100, "https://www.youtube.com/watch?v=DPDOHUZlsUc"],
       ["Acheron", 100, "https://www.youtube.com/watch?v=ZP2cfZAYyVg"],
@@ -7785,7 +7785,8 @@
       "forewad",
       ["Every End", 100, "https://www.youtube.com/watch?v=8SQ-UgqYM3g"],
       ["Operation Evolution", 100, "https://www.youtube.com/watch?v=zlk_51YoV6Y"],
-      ["Firework", 86, "https://www.youtube.com/watch?v=9LU7FIx_Hvw"]
+      ["Firework", 86, "https://www.youtube.com/watch?v=9LU7FIx_Hvw"],
+      ["Deimos", 66, "https://www.youtube.com/watch?v=Y5SaY2LE8h0"]
     ],
     "874": [
       "Waterbound",
@@ -8120,11 +8121,11 @@
     "911": [
       "Hallow",
       ["CHIL", 100, "https://www.youtube.com/watch?v=0j-BqJnXJkc"],
+      ["BRITNEY NO SCLEARS", 100, ""],
       ["The Golden", 100, "https://www.youtube.com/watch?v=Ra1HN3lCyQo"],
       ["Shukketsu", 100, "https://www.youtube.com/watch?v=vOoLU9112R4"],
       ["Kenos", 100, "https://www.youtube.com/watch?v=aBVXYv9KcVI"],
-      ["Trueffet", 100, "https://www.youtube.com/watch?v=JEAgtK0BlOk"],
-      ["Zodiac", 100, "https://www.youtube.com/watch?v=FJOVSzDvcQU"]
+      ["Trueffet", 100, "https://www.youtube.com/watch?v=JEAgtK0BlOk"]
     ],
     "912": [
       "Fragile",
