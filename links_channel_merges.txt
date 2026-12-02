@@ -1579,3 +1579,8 @@
     общие каналы: https://www.youtube.com/@termintort
     поглощено: pc58627 (termintort), аккаунты: {'pointercrate': [58627]}
 
+===== 2026-12-02 14:47:38 UTC: склеено групп 1, поглощено записей 1 =====
+СКЛЕЕНО В 64648 (Glowclear)
+    общие каналы: https://www.youtube.com/@glowclearYT
+    поглощено: pc73535 (Glowclear), аккаунты: {'pointercrate': [73535]}
+
