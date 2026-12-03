@@ -4,12 +4,16 @@ name: cbd-videos
 #   {"users": {"<ID CoreBoard>": [["Название уровня", процент, "ссылка"], ...]}}
 # Ссылки можно вписывать вручную прямо в cbd/cbd_videos.json: пока процент рекорда тот же, они не трогаются.
 # Если процент изменился, старая ссылка убирается и ищется новая.
+#
+# Второе задание (videos-mobile): то же для МОБИЛЬНОГО CoreBoard -> mobile/cbd/cbd_videos_mobile.json.
+# Видео ищутся только на WML (без GlobalList и Pointercrate), ссылки тоже можно вписывать вручную.
+# Задания идут параллельно и друг от друга не зависят: сбой или долгий поиск в одном не мешает другому.
 
 on:
   workflow_dispatch:
     inputs:
       budget_min:
-        description: "Сколько минут максимум искать видео (остальное дойдёт в следующем запуске)"
+        description: "Сколько минут максимум искать видео в основном борде (остальное дойдёт в следующем запуске)"
         required: false
         default: "40"
   # После auto-update (он уже обновил CoreBoard-данные). Файл workflow должен лежать в основной ветке.
@@ -54,3 +58,45 @@ jobs:
         with:
           path: scripts/videocache.json
           key: videocache-${{ github.run_id }}
+
+  videos-mobile:
+    if: ${{ github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      # pip install не нужен: скрипты папки mobile/ используют только стандартную библиотеку Python.
+
+      # Кеш страниц уровней WML (запасной вариант, если страница не скачалась). Префикс общий с mobile-auto-update:
+      # свежий кеш любого из двух workflow подходит. Лимита времени и кеша "не нашлось" здесь нет: WML обходится
+      # один раз за запуск, дальше поиск идёт в памяти.
+      - name: Restore WML cache
+        uses: actions/cache/restore@v4
+        with:
+          path: mobile/scripts/wmlcache.json
+          key: wmlcache-mobile-${{ github.run_id }}
+          restore-keys: wmlcache-mobile-
+
+      - name: Run cbd-videos-mobile.py
+        run: python mobile/scripts/cbd-videos-mobile.py --commit
+
+      # Файл с причинами "почему у записи нет ссылки" в репозиторий не коммитится. Чтобы его посмотреть, скачай
+      # артефакт "cbd-videos-mobile-missing": Actions -> нужный запуск -> внизу раздел Artifacts.
+      - name: Upload missing report
+        if: ${{ always() }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: cbd-videos-mobile-missing
+          path: mobile/scripts/cbd-videos-mobile-missing.txt
+          if-no-files-found: ignore
+          retention-days: 3
+
+      - name: Save WML cache
+        if: ${{ always() && hashFiles('mobile/scripts/wmlcache.json') != '' }}
+        uses: actions/cache/save@v4
+        with:
+          path: mobile/scripts/wmlcache.json
+          key: wmlcache-mobile-${{ github.run_id }}
