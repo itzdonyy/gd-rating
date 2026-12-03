@@ -16,7 +16,7 @@
       ],
       "2860": [
         "qzerdd",
-        ["The Golden", 100, "https://www.youtube.com/watch?v=Pq6s80F5J3Y", "2026-11-21 (11 дн.)", "дата видео"]
+        ["The Golden", 100, "https://www.youtube.com/watch?v=Pq6s80F5J3Y", "2026-11-21 (12 дн.)", "дата видео"]
       ],
       "1111": [
         "cl1ck",
@@ -44,7 +44,7 @@
       ],
       "456": [
         "Za1LX",
-        ["Slaughterhouse", 75, "https://www.youtube.com/watch?v=ufGlahbE0qI", "2024-10-09 (784 дн.)", "дата видео"]
+        ["Slaughterhouse", 75, "https://www.youtube.com/watch?v=ufGlahbE0qI", "2024-10-09 (785 дн.)", "дата видео"]
       ],
       "451": [
         "pohgii",
@@ -64,7 +64,7 @@
       ],
       "685": [
         "Nobelix",
-        ["Slaughterhouse", 95, "https://www.youtube.com/watch?v=1_kFBe4osF8", "2025-05-09 (572 дн.)", "дата видео"],
+        ["Slaughterhouse", 95, "https://www.youtube.com/watch?v=1_kFBe4osF8", "2025-05-09 (573 дн.)", "дата видео"],
         ["andromeda", 57, "https://www.youtube.com/watch?v=aOKRLVvCNak", "2025-12-04 (363 дн.)", "дата видео"]
       ],
       "514": [
@@ -233,7 +233,7 @@
       "102": [
         "Slaylarius",
         ["Nullscapes", 63, "https://www.youtube.com/watch?v=nQxTYmhUAHI", "2026-07-25 (130 дн.)", "дата видео"],
-        ["Slaughterhouse", 95, "https://www.youtube.com/watch?v=KR5AdDyscrU", "2026-08-08 (116 дн.)", "дата видео"]
+        ["Slaughterhouse", 95, "https://www.youtube.com/watch?v=KR5AdDyscrU", "2026-08-08 (117 дн.)", "дата видео"]
       ],
       "262": [
         "Rodmentor",
@@ -399,7 +399,7 @@
       ],
       "1121": [
         "Weiwot",
-        ["Firework", 88, "https://youtu.be/mEWUroT32Ys", "2026-10-30 (33 дн.)", "дата видео"]
+        ["Firework", 88, "https://youtu.be/mEWUroT32Ys", "2026-10-30 (34 дн.)", "дата видео"]
       ],
       "1286": [
         "angelictouch",
@@ -412,13 +412,13 @@
       "124": [
         "steelik",
         ["Penumbral", 96, "https://www.youtube.com/watch?v=QdaMxV5a3OQ", "2026-11-02 (30 дн.)", "дата видео"]
+      ],
+      "34": [
+        "whfyre",
+        ["Every End", 61, "https://www.youtube.com/live/z3Cyb4wrXvI?si=90kngHljfTQ0TauH&t=2117", "2026-11-03 (30 дн.)", "дата видео"]
       ]
     }},
     "under_month": {"users": {
-      "34": [
-        "whfyre",
-        ["Every End", 61, "https://www.youtube.com/live/z3Cyb4wrXvI?si=90kngHljfTQ0TauH&t=2117", "2026-11-03 (29 дн.)", "дата видео"]
-      ],
       "20": [
         "ItzDexii",
         ["Tidal Wave", 73, "https://www.youtube.com/watch?v=Qiy0-b_91WY", "2026-11-04 (28 дн.)", "дата видео"]
@@ -481,7 +481,7 @@
       ],
       "865": [
         "lisyteam1230",
-        ["poocubed", 75, "https://www.youtube.com/watch?v=E_8SmMvsLGk", "2026-11-13 (19 дн.)", "дата видео"]
+        ["poocubed", 75, "https://www.youtube.com/watch?v=E_8SmMvsLGk", "2026-11-13 (20 дн.)", "дата видео"]
       ],
       "662": [
         "TRSouLess",
@@ -501,7 +501,7 @@
       ],
       "262": [
         "Rodmentor",
-        ["Thinking Space II", 77, "https://youtu.be/I1U8kJ7XDIE", "2026-11-17 (15 дн.)", "дата видео"]
+        ["Thinking Space II", 77, "https://youtu.be/I1U8kJ7XDIE", "2026-11-17 (16 дн.)", "дата видео"]
       ],
       "82": [
         "9i",
@@ -597,6 +597,10 @@
       "humptwe",
       ["Shardscapes", 100, "https://www.youtube.com/watch?v=Nh7OpCL5xd4", "2020-01-01 (2528 дн.)", "YouTube не отдал дату видео: WEB: LOGIN_REQUIRED: Sign in to confirm you’re not a bot; ANDROID: HTTPError HTTP Error 400: Bad Request; страница: YouTube просит подтвердить, что вы не бот (известна дата уровня)"],
       ["UNKNOWN", 100, "https://www.youtube.com/watch?v=udvz6OpYKcE", "2023-02-05 (1397 дн.)", "YouTube не отдал дату видео: WEB: LOGIN_REQUIRED: Sign in to confirm you’re not a bot; ANDROID: HTTPError HTTP Error 400: Bad Request; страница: YouTube просит подтвердить, что вы не бот (известна дата уровня)"]
+    ],
+    "2493": [
+      "Blinkkous",
+      ["Crimson Planet", 100, "https://youtu.be/B1kHZZZc81M", "2020-01-01 (2528 дн.)", "YouTube не отдал дату видео: WEB: LOGIN_REQUIRED: Sign in to confirm you’re not a bot; ANDROID: HTTPError HTTP Error 400: Bad Request; страница: YouTube просит подтвердить, что вы не бот (известна дата уровня)"]
     ],
     "1120": [
       "wetwer",
@@ -721,7 +725,7 @@
     ],
     "1": [
       "Zoink",
-      ["Heliopolis", 64, "https://x.com/gdzoink/status/2125761944254611854", "", "видео не с YouTube"]
+      ["Heliopolis", 68, "", "", "на CoreBoard нет ссылки на видео"]
     ],
     "38": [
       "noname228gg",
@@ -801,7 +805,7 @@
       ],
       "315": [
         "Chiikawa",
-        ["Eternal Silence", 72, "https://www.youtube.com/watch?v=pUwrz9IhAxs", "2026-09-27 (66 дн.)", "дата видео (уровня нет на глобале)"]
+        ["Eternal Silence", 72, "https://www.youtube.com/watch?v=pUwrz9IhAxs", "2026-09-27 (67 дн.)", "дата видео (уровня нет на глобале)"]
       ],
       "9": [
         "Taiago",
@@ -839,7 +843,7 @@
       ],
       "23": [
         "Serpentical",
-        ["Tunnel of Serpent", 60, "https://www.youtube.com/watch?v=s3ozJ1OcK24", "2026-11-18 (14 дн.)", "дата видео (уровня нет на глобале)"]
+        ["Tunnel of Serpent", 60, "https://www.youtube.com/watch?v=s3ozJ1OcK24", "2026-11-18 (15 дн.)", "дата видео (уровня нет на глобале)"]
       ],
       "1479": [
         "seregiusz",
