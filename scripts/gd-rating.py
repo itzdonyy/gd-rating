@@ -139,19 +139,6 @@ def load_tp():
 is_global = L.is_global  # аккаунт глобала: ID начинается с цифры (pc7, wml5 и т.п. глобалом не считаются)
 
 
-def flat_ids(x):
-    """ID аккаунта на листе из links.json. Для CoreBoard допускаем и строку "main:1", и блок
-    {"main": {"id": 1, "nick": "Zoink"}, "mobile": {...}} (или {"main": 1}) - это даёт ключи "main:1", "mobile:..."."""
-    if isinstance(x, dict):
-        out = []
-        for board, v in x.items():
-            cid = v.get("id") if isinstance(v, dict) else v
-            if cid is not None:
-                out.append(f"{board}:{cid}")
-        return out
-    return [x]
-
-
 def link_sites(entry):
     """{"pointercrate": [...], "wml": [...], ...} из записи links.json (блок other_lists; старый формат тоже понимаем:
     списки прямо в записи или голый список - это Pointercrate)."""
@@ -213,7 +200,6 @@ def load_links():
         if is_global(main_id):
             add_uniq(g["dl"], main_id)
         for site, ids in link_sites(entry).items():
-            ids = [y for x in ids for y in flat_ids(x)]
             for x in ids:
                 if site in site_map:
                     site_map[site][str(x)] = main
@@ -228,23 +214,6 @@ def load_links():
         g = grp(main)
         add_uniq(g["dl"], main)
         add_uniq(g["dl"], a)
-
-    # CoreBoard: ключ аккаунта на листе "main:<ID>" (см. list_coreboard.py). Если в links.json человека ещё нет, берём
-    # запасной вариант - coreboard_id_map.json (ID CoreBoard main-борда -> gdr_id). Иначе игрок выходил бы дважды ([CB]).
-    cb_name = next((s.name for s in L.sources() if getattr(s, "prefix", "") == "cb"), None)
-    if cb_name in site_map:
-        try:
-            idm = load_id_map()
-        except Exception as e:
-            print(f"coreboard_id_map.json: {e}")
-            idm = {}
-        added = 0
-        for cid, row in idm.items():
-            gid = row.get("gdr_id") if isinstance(row, dict) else None
-            if gid and f"main:{cid}" not in site_map[cb_name]:
-                site_map[cb_name][f"main:{cid}"] = canon0(gid)
-                added += 1
-        print(f"CoreBoard: аккаунтов связано {len(site_map[cb_name])} (из coreboard_id_map.json добавлено {added})")
 
     def canon(uid):
         uid = str(uid)
@@ -356,6 +325,75 @@ def load_board_records(owner_of, canon):
     return out
 
 
+SRC = {}  # (аккаунт, ключ уровня) -> [[источник, подробности, процент, ссылка], ...]: откуда взялась запись (файл *_sources.json)
+
+
+def note(uid, k, source, detail, pct, video=None):
+    SRC.setdefault((str(uid), str(k)), []).append([source, detail, float(pct), video or None])
+
+
+def save_sources(path, best_by, info, meta, canon, stem):
+    """Отладка: что изменилось в рейтинге с прошлого запуска workflow и откуда взялась каждая такая запись.
+    В файл попадают ТОЛЬКО новые и изменившиеся записи (change: new или changed, old - прежний процент; записи не
+    только с глобала, а любые) и пропавшие (removed: была в прошлый раз, теперь её нет). У новых и изменившихся
+    расписаны все источники: глобал, Pointercrate, другие листы, my_extras, corrections.json.
+    Прошлое состояние лежит в levelcache.json (ключ snap_<имя рейтинга>), его хранит и восстанавливает workflow.
+    Внутри одного запуска workflow сравнение идёт с прошлым ЗАПУСКОМ, а не с предыдущим вызовом gd-rating
+    (sync-extras вызывает его несколько раз). Первый запуск без снимка: сравнивать не с чем, файл пустой."""
+    now = {u: {k: float(v) for k, v in m.items()} for u, m in best_by.items() if m}
+    run = os.environ.get("GITHUB_RUN_ID") or str(time.time())  # локально каждый запуск считается новым
+    key = "snap_" + stem
+    saved = cache.get(key) or {}
+    base = saved.get("prev") if saved.get("run") == run else saved.get("cur")
+    with lock:
+        cache[key] = {"run": run, "cur": now, "prev": base}
+    save_cache()
+    if base is None:
+        path.write_text('{\n  "_note": "прошлого снимка нет (первый запуск или кеш потерян): сравнивать не с чем"\n}\n', "utf-8")
+        print(f"Источники записей -> {path.name}: прошлого снимка нет, файл пустой")
+        return
+
+    people = {}
+    for (uid, k), entries in SRC.items():
+        people.setdefault(canon(uid), {}).setdefault(k, []).extend(entries)
+    accounts = {}
+    for (uid, _k) in SRC:
+        accounts.setdefault(canon(uid), set()).add(uid)
+
+    def lvl(k):
+        return f"{(meta.get(k) or {}).get('name', k)} [{k}]"
+
+    changes = {}  # человек -> {название уровня: {...}}
+    for cu, m in now.items():
+        old = base.get(cu) or {}
+        for k, pct in m.items():
+            if k in old and abs(old[k] - pct) < 1e-9:
+                continue
+            row = {"change": "changed" if k in old else "new", "old": old.get(k), "best": pct,
+                   "sources": (people.get(cu) or {}).get(k, [])}
+            changes.setdefault(cu, {})[lvl(k)] = row
+    for cu, old in base.items():
+        for k, pct in old.items():
+            if k not in (now.get(cu) or {}):
+                changes.setdefault(cu, {})[lvl(k)] = {"change": "removed", "old": pct, "best": None, "sources": []}
+
+    blocks = []
+    for cu in sorted(changes, key=str):
+        lines = [f'  {json.dumps(cu)}: {{',
+                 f'    "nick": {json.dumps((info.get(cu) or ("?",))[0], ensure_ascii=False)},',
+                 f'    "accounts": {json.dumps(sorted(accounts.get(cu, [])), ensure_ascii=False)},',
+                 '    "records": {']
+        names = sorted(changes[cu])
+        for i, n in enumerate(names):
+            lines.append(f'      {json.dumps(n, ensure_ascii=False)}: {json.dumps(changes[cu][n], ensure_ascii=False)}'
+                         + ("," if i < len(names) - 1 else ""))
+        lines += ['    }', '  }']
+        blocks.append("\n".join(lines))
+    path.write_text("{\n" + ",\n".join(blocks) + ("\n" if blocks else "") + "}\n", "utf-8")
+    total = sum(len(v) for v in changes.values())
+    print(f"Источники записей -> {path.name}: изменилось записей {total} у {len(blocks)} игроков")
+
+
 def apply_corrections(best_by, info, canon, names):
     """Правки из corrections.json (после склейки аккаунтов, при любом --src).
     Формат: {"delete": {"users": {ID: [...]}}, "add": {"users": {...}}}, записи двух видов (можно мешать):
@@ -445,6 +483,7 @@ def apply_corrections(best_by, info, canon, names):
                 continue
             mine = best_by.setdefault(cu, {})
             mine[k] = max(mine.get(k, -1), pct)
+            note(cu, k, "corrections.json", "add (исправление завышенной записи)", pct)
             info.setdefault(cu, ("#" + cu, None))
             print(f"  add {uid} ({nick or cu}) уровень {k}: добавлено {pct:g}%")
 
@@ -991,6 +1030,7 @@ def main():
                 continue
             m = best_by.setdefault(uid, {})
             m[k] = max(m.get(k, -1), pct)
+            note(uid, k, "global", f"аккаунт {uid}", pct, video)
             if country:
                 dl_seen.add(uid)
             if uid not in info or country:
@@ -1020,6 +1060,7 @@ def main():
                     info.setdefault(uid, (pname or "?", None))
                 m = best_by.setdefault(uid, {})
                 m[k] = max(m.get(k, -1), pct)
+                note(uid, k, "pointercrate", f"демон {d['name']} (id {d['id']}, level_id {d.get('level_id')}), игрок Pointercrate {pid}", pct, video)
 
     # Другие листы из реестра (wml и т.д.): данные качает адаптер листа, уровни ищет levels.py
     list_countries = {}  # лист -> {ID аккаунта: страна}
@@ -1067,6 +1108,7 @@ def main():
                 continue
             m = best_by.setdefault(uid, {})
             m[k] = max(m.get(k, -1), float(r["p"]))
+            note(uid, k, src.name, f"аккаунт {aid}, уровень листа «{r['l']}»", float(r["p"]), r.get("v"))
 
     for uid, m in extras.items():
         # my_extras мог записать игрока как "pc<ID Pointercrate>", "wml<ID WML>" и т.п., когда линка ещё не было.
@@ -1077,6 +1119,7 @@ def main():
         b = best_by.setdefault(uid, {})
         for k, pct in m.items():
             b[k] = max(b.get(k, -1), pct)
+            note(uid, k, "my_extras", "my_extras.json", pct)
         info.setdefault(uid, ("#" + uid, None))
 
     # Склеиваем аккаунты одного человека (links.json + fix.json) после сбора всех источников
@@ -1157,6 +1200,10 @@ def main():
         save_waiting(meta, best_by, info, result, canon_id, removals, owner_of)
 
     (HERE / args.out).write_text("\n".join(line_short(r["rank"], r) for r in result), "utf-8")
+    try:
+        save_sources(HERE / (Path(args.out).stem + "_sources.json"), best_by, info, meta, canon_id, Path(args.out).stem)
+    except Exception as e:   # отладочный файл не должен ломать рейтинг
+        print(f"Файл источников не записан: {type(e).__name__}: {e}")
     print(f"Рейтинг: игроков {len(result)} -> {args.out}")
 
 
