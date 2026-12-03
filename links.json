@@ -48430,7 +48430,12 @@
         69719
       ],
       "wml": [],
-      "coreboard": {}
+      "coreboard": {
+        "main": {
+          "id": 2910,
+          "nick": "L1kees"
+        }
+      }
     },
     "channels": {
       "youtube": [
@@ -380951,7 +380956,12 @@
         68401
       ],
       "wml": [],
-      "coreboard": {}
+      "coreboard": {
+        "main": {
+          "id": 2911,
+          "nick": "bingus"
+        }
+      }
     },
     "channels": {
       "youtube": [
@@ -402007,7 +402017,12 @@
         72247
       ],
       "wml": [],
-      "coreboard": {}
+      "coreboard": {
+        "main": {
+          "id": 2912,
+          "nick": "bufet"
+        }
+      }
     },
     "channels": {
       "youtube": [
@@ -406886,6 +406901,11 @@
       ],
       "wml": [],
       "coreboard": {}
+    },
+    "channels": {
+      "youtube": [
+        "https://www.youtube.com/@kedhggd"
+      ]
     }
   },
   "pc73174": {
