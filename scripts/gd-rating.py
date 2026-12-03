@@ -150,6 +150,11 @@ def link_sites(entry):
     sites = {}
     for src in sources:
         for site, ids in src.items():
+            if isinstance(ids, dict):
+                # CoreBoard: {"main": {"id": 12, "nick": "Zoink"}, "mobile": 34} -> ["main:12", "mobile:34"], как ID аккаунтов
+                # в листе (list_coreboard.py). Без этого привязка не срабатывала, и каждый игрок борда шёл отдельной строкой [CB].
+                ids = [f"{mode}:{(i.get('id') if isinstance(i, dict) else i)}" for mode, v in ids.items()
+                       for i in (v if isinstance(v, list) else [v]) if (i.get("id") if isinstance(i, dict) else i) is not None]
             ids = ids if isinstance(ids, list) else [ids]
             sites.setdefault(site, []).extend(x for x in ids if x is not None)
     return sites
