@@ -79,6 +79,7 @@ jobs:
           name: debug-files
           path: |
             scripts/gdr.txt
+            scripts/*_sources.json
             scripts/cbd.txt
             scripts/cbd.json
             scripts/cbd_ids.json
