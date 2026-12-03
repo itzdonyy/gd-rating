@@ -616,10 +616,10 @@
       "Jerpaa",
       ["andromeda", 100, "https://www.youtube.com/watch?v=yoqY5Rzx9Us"],
       ["Avernus", 100, "https://www.youtube.com/watch?v=jCjAzEuFNR4"],
+      ["SKRTSKRTSKRTSKRT", 100, ""],
       ["Tunnel of Despair", 100, "https://www.youtube.com/watch?v=-26Rguj-5oU"],
       ["Kyouki", 100, "https://www.youtube.com/watch?v=ZfByMQHondc"],
-      ["Slaughterhouse", 100, "https://www.youtube.com/watch?v=-FpnSwBPusE"],
-      ["Sakupen Circles", 100, "https://www.youtube.com/watch?v=yibl90C5I6s"]
+      ["Slaughterhouse", 100, "https://www.youtube.com/watch?v=-FpnSwBPusE"]
     ],
     "70": [
       "Zephronox",
@@ -833,9 +833,9 @@
       ["Penumbral", 100, "https://www.youtube.com/watch?v=r56s-QJBam4"],
       ["Acheron", 100, "https://www.youtube.com/watch?v=Qfva3Zjox9g"],
       ["Slaughterhouse", 100, "https://www.youtube.com/watch?v=fQfkT2ju9Bw"],
+      ["Sevvend Clubstar", 69, ""],
       ["Deimos", 100, "https://www.youtube.com/watch?v=pkCO62XRJbY"],
-      ["Wild Roses", 100, "https://www.youtube.com/watch?v=PZv_J9BSdc4"],
-      ["Firework", 100, "https://www.youtube.com/watch?v=zSxpRBWhjBY"]
+      ["Wild Roses", 100, "https://www.youtube.com/watch?v=PZv_J9BSdc4"]
     ],
     "94": [
       "niwox",
@@ -2303,12 +2303,12 @@
     ],
     "257": [
       "DNM121",
+      ["Ultra Paracosm", 100, ""],
       ["Slaughterhouse", 100, "https://www.youtube.com/watch?v=s0VJVFgKPb8"],
       ["Sakupen Circles", 100, "https://www.youtube.com/watch?v=qseRphi2_2g"],
       ["Apocalyptic Trilogy", 100, "https://www.youtube.com/watch?v=ttKgcDfrG2c"],
       ["Calibrate", 100, "https://www.youtube.com/watch?v=uhm9DeG36B8"],
-      ["Saul Goodman", 100, "https://www.youtube.com/watch?v=QxdUsavwKH0"],
-      ["Solar Flare", 100, "https://www.youtube.com/watch?v=FMuv56RU3pI"]
+      ["Saul Goodman", 100, "https://www.youtube.com/watch?v=QxdUsavwKH0"]
     ],
     "258": [
       "Draks",
@@ -3665,12 +3665,12 @@
     ],
     "409": [
       "Улыбочку",
+      ["Anathema", 100, ""],
       ["Slaughterhouse", 100, "https://www.youtube.com/watch?v=tj6a8h3bGQ0"],
       ["KOCMOC", 100, "https://www.youtube.com/watch?v=39wi4SkRWgo"],
       ["Firework", 100, "https://www.youtube.com/watch?v=IhQ6QceM2tE"],
       ["The Yangire", 100, "https://www.youtube.com/watch?v=uaDZZnuyiRg"],
-      ["Kenos", 100, "https://www.youtube.com/watch?v=lFVbwajL0Zc"],
-      ["Hard Machine", 100, "https://www.youtube.com/watch?v=mDbM-2A4ifE"]
+      ["Kenos", 100, "https://www.youtube.com/watch?v=lFVbwajL0Zc"]
     ],
     "410": [
       "Raluca",
@@ -5343,10 +5343,10 @@
       "MrMauster",
       ["Firework", 100, "https://www.youtube.com/watch?v=n6KwfWrmAZA"],
       ["LIMBO", 100, "https://www.youtube.com/watch?v=HbGweoepInA"],
+      ["The Plunge", 100, ""],
       ["Climax", 100, "https://www.youtube.com/watch?v=krYFTBk5klU"],
       ["Tartarus", 100, "https://www.youtube.com/watch?v=Ur_ZSTyLggQ"],
-      ["Waterfall", 100, "https://www.youtube.com/watch?v=zmzlz578bwk"],
-      ["Jigsaw", 100, "https://www.youtube.com/watch?v=u54d6gAtSHY"]
+      ["Waterfall", 100, "https://www.youtube.com/watch?v=zmzlz578bwk"]
     ],
     "598": [
       "Ninde",
@@ -7158,9 +7158,9 @@
       ["Slaughterhouse", 100, "https://www.youtube.com/watch?v=B0sS81bucIw"],
       ["poocubed", 100, "https://www.youtube.com/watch?v=xhHKULKCtmw"],
       ["Midnight", 100, "https://www.youtube.com/watch?v=klLSAlKcEFc"],
+      ["SKRTSKRTSKRTSKRT", 63, ""],
       ["UNKNOWN", 100, "https://www.youtube.com/watch?v=VZaAA3Jpf9I"],
-      ["Trueffet", 100, "https://www.youtube.com/watch?v=LW16Vgx2ksc"],
-      ["Crackhead Circles", 100, "https://www.youtube.com/watch?v=fQWNZfsPz_c"]
+      ["Trueffet", 100, "https://www.youtube.com/watch?v=LW16Vgx2ksc"]
     ],
     "802": [
       "Wolvez",
@@ -21328,7 +21328,7 @@
     ],
     "2872": [
       "Xakaro",
-      ["KOCMOC", 85, "https://www.youtube.com/watch?v=d5cj21iSy8I"],
+      ["KOCMOC", 100, "https://www.youtube.com/watch?v=Iufz0-hqbEc"],
       ["The Golden", 100, "https://www.youtube.com/watch?v=KU_Ef7URX_A"],
       ["BarbarosFinaleFinale", 100, "https://www.youtube.com/watch?v=HCGC7zWkBso"]
     ],
