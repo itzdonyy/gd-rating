@@ -1584,3 +1584,12 @@
     общие каналы: https://www.youtube.com/@glowclearYT
     поглощено: pc73535 (Glowclear), аккаунты: {'pointercrate': [73535]}
 
+===== 2026-12-03 02:59:13 UTC: склеено групп 2, поглощено записей 2 =====
+СКЛЕЕНО В 26497 (Idkmynn)
+    общие каналы: https://www.youtube.com/@Idkmynn_GD
+    поглощено: wml5136 (Idkmynn), аккаунты: {'wml': [5136]}
+
+СКЛЕЕНО В 37856 (blanktehvali)
+    общие каналы: https://www.youtube.com/@blanktehvali
+    поглощено: pc73403 (Blanktehvali), аккаунты: {'pointercrate': [73403]}
+
