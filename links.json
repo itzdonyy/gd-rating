@@ -9311,7 +9311,7 @@
       "coreboard": {
         "main": {
           "id": 237,
-          "nick": "Diris:v"
+          "nick": "Diris"
         }
       }
     },
@@ -426689,6 +426689,11 @@
       ],
       "coreboard": {},
       "wml": []
+    },
+    "channels": {
+      "youtube": [
+        "https://www.youtube.com/@ChaosBlitz404"
+      ]
     }
   },
   "pc73444": {
@@ -431201,6 +431206,88 @@
     "other_lists": {
       "pointercrate": [
         73630
+      ],
+      "coreboard": {},
+      "wml": []
+    }
+  },
+  "32070": {
+    "_name": "always_egg",
+    "other_lists": {
+      "pointercrate": [],
+      "coreboard": {},
+      "wml": []
+    },
+    "channels": {
+      "youtube": [
+        "https://www.youtube.com/@alwaysegg15"
+      ]
+    }
+  },
+  "64006": {
+    "_name": "RepaSheep",
+    "other_lists": {
+      "pointercrate": [],
+      "coreboard": {},
+      "wml": []
+    },
+    "channels": {
+      "youtube": [
+        "https://www.youtube.com/@remack21341"
+      ]
+    }
+  },
+  "64259": {
+    "_name": "FiskHave",
+    "other_lists": {
+      "pointercrate": [],
+      "coreboard": {},
+      "wml": []
+    },
+    "channels": {
+      "youtube": [
+        "https://www.youtube.com/@Fisklen"
+      ]
+    }
+  },
+  "64314": {
+    "_name": "Milkyway",
+    "other_lists": {
+      "pointercrate": [],
+      "coreboard": {},
+      "wml": []
+    },
+    "channels": {
+      "youtube": [
+        "https://www.youtube.com/@mkyway"
+      ]
+    }
+  },
+  "pc73631": {
+    "_name": "⁨[BTW] Zach⁩",
+    "other_lists": {
+      "pointercrate": [
+        73631
+      ],
+      "coreboard": {},
+      "wml": []
+    }
+  },
+  "pc73632": {
+    "_name": "Evaggeloslolis",
+    "other_lists": {
+      "pointercrate": [
+        73632
+      ],
+      "coreboard": {},
+      "wml": []
+    }
+  },
+  "pc73633": {
+    "_name": "XIPHEN",
+    "other_lists": {
+      "pointercrate": [
+        73633
       ],
       "coreboard": {},
       "wml": []
