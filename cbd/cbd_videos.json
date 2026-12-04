@@ -2295,9 +2295,9 @@
     "256": [
       "SagerR",
       ["Abyss of Darkness", 100, "https://www.youtube.com/watch?v=-vae7aNSt8Q"],
+      ["Acheron", 100, ""],
       ["Firework", 100, "https://www.youtube.com/watch?v=ZEBhnFGK4Jk"],
       ["poocubed", 100, "https://www.youtube.com/watch?v=hEGl4b6PE1E"],
-      ["Acheron", 87, ""],
       ["Saul Goodman", 100, "https://www.youtube.com/watch?v=nOTO1NpR4NU"],
       ["Edge of Destiny", 100, "https://www.youtube.com/watch?v=FpBVWdywESw"]
     ],
@@ -5402,12 +5402,12 @@
     ],
     "604": [
       "TobideGD",
+      ["Calibrate", 100, "https://www.youtube.com/watch?v=aknDucBhPbg"],
       ["Saul Goodman", 100, "https://www.youtube.com/watch?v=GBxb6bzlMI0"],
       ["The Hallucination", 100, "https://www.youtube.com/watch?v=VNmLDBIk18U"],
       ["Sevvend Clubstep", 100, "https://www.youtube.com/watch?v=OWXrgYgZWSk"],
       ["Solar Flare", 100, "https://www.youtube.com/watch?v=LC2HxCiXLOo"],
-      ["Sonic Wave Infinity", 100, "https://www.youtube.com/watch?v=P3Akd3F9Xeg"],
-      ["Tartarus", 100, "https://www.youtube.com/watch?v=nlWsffYqX1I"]
+      ["walter white", 100, "https://www.youtube.com/watch?v=9GJl5EQxVEQ"]
     ],
     "605": [
       "Waffles",
@@ -21535,6 +21535,29 @@
     "2916": [
       "Nocturnis",
       ["Solar Flare", 100, "https://www.youtube.com/watch?v=tiHoXAXYyfM"]
+    ],
+    "2917": [
+      "Ermasnat",
+      ["Slaughterhouse", 83, "https://www.youtube.com/watch?v=trdrQ_YEdrQ"],
+      ["Zodiac", 100, "https://www.youtube.com/watch?v=f3uXovudQHM"]
+    ],
+    "2918": [
+      "Aluso",
+      ["UNKNOWN", 100, "https://www.youtube.com/watch?v=_ZZh6y-v_9g"],
+      ["Judgement Knights", 100, "https://www.youtube.com/watch?v=nL7EiEfubxw"]
+    ],
+    "2919": [
+      "myrhh",
+      ["NervHell", 100, ""],
+      ["DISSONANCE", 100, "https://www.youtube.com/watch?v=1j8W1i2PTqQ"],
+      ["Shardscapes", 100, "https://www.youtube.com/watch?v=l1DBCxTEsmE"],
+      ["Omega Interface", 100, "https://www.youtube.com/watch?v=1-9D72ORfnc"]
+    ],
+    "2920": [
+      "soncoregd",
+      ["Tartarus", 100, ""],
+      ["The Golden", 100, "https://www.youtube.com/watch?v=uDgChM-tyjs"],
+      ["Rigel", 100, "https://www.youtube.com/watch?v=k16VZwV8hQU"]
     ]
   }
 }
