@@ -645,8 +645,8 @@
       ["Azure Flare", 100, "https://www.youtube.com/watch?v=r6hQ5Se2i8U"],
       ["Avernus", 100, "https://www.youtube.com/watch?v=oEFB-ZrhMmM"],
       ["Slaughterhouse", 100, "https://www.youtube.com/watch?v=ayLiN4mJzYo"],
-      ["Sakupen Circles", 100, "https://www.youtube.com/watch?v=ofG2mJi9kEA"],
-      ["Acheron", 98, "https://www.youtube.com/watch?v=geugBQkuJbA"]
+      ["Firework", 100, ""],
+      ["Sakupen Circles", 100, "https://www.youtube.com/watch?v=ofG2mJi9kEA"]
     ],
     "73": [
       "Paliermu",
@@ -681,8 +681,8 @@
       ["Fiberglass", 100, ""],
       ["Subterminal Point", 100, "https://www.youtube.com/watch?v=GQrBHPYMLFk"],
       ["Deimos", 100, "https://www.youtube.com/watch?v=SIbViNjxaJM"],
-      ["Prismline", 100, "https://www.youtube.com/watch?v=NZDYAc-ZViQ"],
-      ["Voltage", 100, "https://www.youtube.com/watch?v=-bl5Lt1-sKA"]
+      ["zorin", 100, ""],
+      ["Prismline", 100, "https://www.youtube.com/watch?v=NZDYAc-ZViQ"]
     ],
     "77": [
       "zThund3r",
@@ -1758,9 +1758,9 @@
       ["Acheron", 100, "https://www.youtube.com/watch?v=HrlVPQznZz0"],
       ["Slaughterhouse", 100, "https://www.youtube.com/watch?v=XOzY7Vs2xgA"],
       ["KOCMOC", 100, "https://www.youtube.com/watch?v=hhn244r9dZI"],
+      ["Anathema", 92, ""],
       ["Firework", 100, "https://www.youtube.com/watch?v=hftnwDzzBj4"],
-      ["Sakupen Circles", 100, "https://www.youtube.com/watch?v=FjEal25CLGE"],
-      ["Sonic Wave Infinity", 100, "https://www.youtube.com/watch?v=knLnfw6XwmY"]
+      ["Sakupen Circles", 100, "https://www.youtube.com/watch?v=FjEal25CLGE"]
     ],
     "197": [
       "cobrablitz",
@@ -5403,11 +5403,11 @@
     "604": [
       "TobideGD",
       ["Saul Goodman", 100, "https://www.youtube.com/watch?v=GBxb6bzlMI0"],
+      ["The Hallucination", 100, "https://www.youtube.com/watch?v=VNmLDBIk18U"],
       ["Sevvend Clubstep", 100, "https://www.youtube.com/watch?v=OWXrgYgZWSk"],
       ["Solar Flare", 100, "https://www.youtube.com/watch?v=LC2HxCiXLOo"],
-      ["Tartarus", 100, "https://www.youtube.com/watch?v=nlWsffYqX1I"],
-      ["The Golden", 100, "https://www.youtube.com/watch?v=_CTNyWPCAxw"],
-      ["azure blast", 100, "https://www.youtube.com/watch?v=UdHpoD3SLmM"]
+      ["Sonic Wave Infinity", 100, "https://www.youtube.com/watch?v=P3Akd3F9Xeg"],
+      ["Tartarus", 100, "https://www.youtube.com/watch?v=nlWsffYqX1I"]
     ],
     "605": [
       "Waffles",
@@ -6272,12 +6272,12 @@
     ],
     "702": [
       "GameFoxGD",
+      ["Saul Goodman", 100, "https://www.youtube.com/watch?v=m3P0lmDEfow"],
       ["Edge of Destiny", 100, "https://www.youtube.com/watch?v=Mw5Zn8GPqJI"],
       ["Solar Flare", 100, "https://www.youtube.com/watch?v=v17MEgebnQw"],
       ["Mayhem", 100, "https://www.youtube.com/watch?v=JSdZ9I0ezxY"],
       ["Sonic Wave Infinity", 100, "https://www.youtube.com/watch?v=aAdQhVvroq8"],
-      ["Tartarus", 100, "https://www.youtube.com/watch?v=iZCgV3iUuVI"],
-      ["The Golden", 100, "https://www.youtube.com/watch?v=wtOLBfUVNUY"]
+      ["Tartarus", 100, "https://www.youtube.com/watch?v=iZCgV3iUuVI"]
     ],
     "703": [
       "azlyni",
@@ -6444,7 +6444,7 @@
     "721": [
       "Liamkn08",
       ["Slaughterhouse", 100, "https://www.youtube.com/watch?v=xC3BiIq03ms"],
-      ["KOCMOC", 82, "https://www.youtube.com/watch?v=qBbSjvu3OeM"],
+      ["KOCMOC", 100, ""],
       ["Midnight", 100, "https://www.youtube.com/watch?v=PSMk6XJlsGk"],
       ["UNKNOWN", 100, "https://www.youtube.com/watch?v=AwEJG3LsXGk"],
       ["Shukketsu", 100, "https://www.youtube.com/watch?v=fwD-_uesnnU"],
@@ -6630,11 +6630,11 @@
     "742": [
       "temakiler",
       ["Firework", 100, "https://www.youtube.com/watch?v=2q7y7syeJuM"],
+      ["The Hallucination", 100, "https://www.youtube.com/watch?v=yoennMCv0Ew"],
       ["LIMBO", 100, "https://www.youtube.com/watch?v=ANVylZEjVa0"],
       ["Acheron", 62, "https://www.youtube.com/watch?v=No-Iq_cuPU8"],
       ["The Golden", 100, "https://www.youtube.com/watch?v=3gnITzXM_1M"],
-      ["Oblivion", 100, "https://www.youtube.com/watch?v=PbQpp7Bqm1Q"],
-      ["Aerial Gleam", 100, "https://www.youtube.com/watch?v=AKsSLKgyINA"]
+      ["Oblivion", 100, "https://www.youtube.com/watch?v=PbQpp7Bqm1Q"]
     ],
     "743": [
       "Aldaren",
@@ -7032,9 +7032,9 @@
     ],
     "787": [
       "jolpaa",
+      ["Sacrifice", 100, "https://www.youtube.com/watch?v=iSdNvx9v8Bg"],
       ["Edge of Destiny", 100, "https://www.youtube.com/watch?v=eNw7sGfCJqc"],
       ["The Yangire", 100, "https://www.youtube.com/watch?v=6gvFF8qoWfs"],
-      ["Sacrifice", 78, "https://www.youtube.com/watch?v=EhqeKsZ9XZ4"],
       ["Jigsaw", 100, "https://www.youtube.com/watch?v=qLJcQP18whY"],
       ["paranoia", 100, "https://www.youtube.com/watch?v=iprP3S1tol4"],
       ["Axinie", 100, "https://www.youtube.com/watch?v=m2j_cHYgMfU"]
@@ -8217,8 +8217,8 @@
       ["Between Duality", 100, "https://www.youtube.com/watch?v=6GmgrmOz3QQ"],
       ["Trickshot", 100, "https://www.youtube.com/watch?v=K1cMbrtWqvY"],
       ["Sanctity", 100, "https://www.youtube.com/watch?v=TsbPuyoJDa8"],
-      ["Verdant Landscape", 100, "https://www.youtube.com/watch?v=NgKWfHnotyI"],
-      ["Oblivion", 100, "https://www.youtube.com/watch?v=i_GsoJNBB4Q"]
+      ["Terminal Rampancy", 100, "https://www.youtube.com/watch?v=fHSnasDBUAs"],
+      ["Verdant Landscape", 100, "https://www.youtube.com/watch?v=NgKWfHnotyI"]
     ],
     "923": [
       "DuckOfSxness",
@@ -18898,6 +18898,7 @@
       "Deywshawn",
       ["poocubed", 100, "https://www.youtube.com/watch?v=Ht3B5p6JM9o"],
       ["Midnight", 100, "https://www.youtube.com/watch?v=ydgkgxz_tDE"],
+      ["UNKNOWN", 100, "https://www.youtube.com/watch?v=IlWNm9F4bwk"],
       ["paranoia", 100, "https://www.youtube.com/watch?v=K5fLC9jMNkA"]
     ],
     "2366": [
@@ -21523,6 +21524,17 @@
       "bufet",
       ["Sanctity", 100, "https://www.youtube.com/watch?v=PEK1MrTYi_8"],
       ["Oblivion", 100, "https://www.youtube.com/watch?v=IG_SsqnPjj4"]
+    ],
+    "2913": [
+      "zCrystalGD",
+      ["Loops of Fury", 100, ""],
+      ["Rigel", 100, ""],
+      ["Twilight", 100, ""],
+      ["Amalgam", 100, ""]
+    ],
+    "2916": [
+      "Nocturnis",
+      ["Solar Flare", 100, ""]
     ]
   }
 }
