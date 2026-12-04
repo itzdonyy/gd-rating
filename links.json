@@ -97363,7 +97363,12 @@
         72169
       ],
       "wml": [],
-      "coreboard": {}
+      "coreboard": {
+        "main": {
+          "id": 2913,
+          "nick": "zCrystalGD"
+        }
+      }
     },
     "channels": {
       "youtube": [
@@ -110596,7 +110601,8 @@
     },
     "channels": {
       "youtube": [
-        "https://www.youtube.com/@Diag_ncf"
+        "https://www.youtube.com/@Diag_ncf",
+        "https://www.youtube.com/@FachiGMD"
       ]
     }
   },
@@ -194367,7 +194373,8 @@
     "channels": {
       "youtube": [
         "https://www.youtube.com/@FrxncyExtra",
-        "https://www.youtube.com/@frxncygd"
+        "https://www.youtube.com/@frxncygd",
+        "https://www.youtube.com/@RealFrxncyGD"
       ]
     }
   },
@@ -314474,26 +314481,6 @@
       "coreboard": {}
     }
   },
-  "pc56381": {
-    "_name": "[IQB7] envyixy",
-    "other_lists": {
-      "pointercrate": [
-        56381
-      ],
-      "wml": [],
-      "coreboard": {
-        "main": {
-          "id": 1463,
-          "nick": "envyixy"
-        }
-      }
-    },
-    "channels": {
-      "youtube": [
-        "https://www.youtube.com/@envyixy"
-      ]
-    }
-  },
   "pc56384": {
     "_name": "sockondeeznuts",
     "other_lists": {
@@ -422613,7 +422600,12 @@
         73309
       ],
       "wml": [],
-      "coreboard": {}
+      "coreboard": {
+        "main": {
+          "id": 2916,
+          "nick": "Nocturnis"
+        }
+      }
     },
     "channels": {
       "youtube": [
@@ -431288,6 +431280,59 @@
     "other_lists": {
       "pointercrate": [
         73633
+      ],
+      "coreboard": {},
+      "wml": []
+    }
+  },
+  "67747": {
+    "_name": "envy",
+    "other_lists": {
+      "pointercrate": [
+        56381
+      ],
+      "coreboard": {
+        "main": {
+          "id": 1463,
+          "nick": "envyixy"
+        }
+      },
+      "wml": []
+    },
+    "channels": {
+      "youtube": [
+        "https://www.youtube.com/@envyixy"
+      ]
+    }
+  },
+  "67748": {
+    "_name": "Insxne97",
+    "other_lists": {
+      "pointercrate": [],
+      "coreboard": {},
+      "wml": []
+    },
+    "channels": {
+      "youtube": [
+        "https://www.youtube.com/@Insxne97"
+      ]
+    }
+  },
+  "pc73634": {
+    "_name": "TheCreature",
+    "other_lists": {
+      "pointercrate": [
+        73634
+      ],
+      "coreboard": {},
+      "wml": []
+    }
+  },
+  "pc73641": {
+    "_name": "Notaeg",
+    "other_lists": {
+      "pointercrate": [
+        73641
       ],
       "coreboard": {},
       "wml": []
