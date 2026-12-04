@@ -4940,12 +4940,12 @@
     ],
     "552": [
       "Cleyck",
+      ["Slaughterhouse", 100, ""],
       ["poocubed", 100, "https://www.youtube.com/watch?v=6eiV9ZfW5aM"],
       ["Acheron", 89, "https://t.me/rcgdrating/4390"],
       ["Sevvend Clubstep", 100, "https://www.youtube.com/watch?v=GFRX0T7PRKU"],
       ["Climax", 100, "https://www.youtube.com/watch?v=WMS7nJXHk6w"],
-      ["Oblivion", 100, "https://www.youtube.com/watch?v=Ac4e_FkrEKM"],
-      ["THE ROCK HOUSE", 100, "https://www.youtube.com/watch?v=ZrAI_-U49Xo"]
+      ["Oblivion", 100, "https://www.youtube.com/watch?v=Ac4e_FkrEKM"]
     ],
     "553": [
       "ImJuls",
@@ -9334,9 +9334,9 @@
     ],
     "1053": [
       "blessedandro",
+      ["Firework", 100, ""],
       ["NervHell", 100, "https://www.youtube.com/watch?v=mFf6lWsRzxA"],
       ["Delta", 100, "https://www.youtube.com/watch?v=4dlOwzIPgE8"],
-      ["Firework", 88, ""],
       ["The Golden", 100, "https://www.youtube.com/watch?v=WUU3Qdjd1aA"],
       ["NEUTRA", 100, "https://www.youtube.com/watch?v=-iSZJJaZu80"],
       ["Judgement Knights", 100, "https://www.youtube.com/watch?v=-cexaaoCTOE"]
@@ -14233,10 +14233,10 @@
       "Kafpu",
       ["Midnight", 100, "https://www.youtube.com/watch?v=_p1_ILpt2iM"],
       ["Trickshot", 100, "https://www.youtube.com/watch?v=x5gLfF0s9hk"],
+      ["The Wonder of You", 100, "https://www.youtube.com/watch?v=3IF0kbxYZmk"],
       ["Sky Shredder", 100, "https://www.youtube.com/watch?v=_nNiImkMWzk"],
       ["ConClusion", 100, "https://www.youtube.com/watch?v=KOoSMmYm-kY"],
-      ["Cognition", 100, "https://www.youtube.com/watch?v=_vuLISmOEqA"],
-      ["Coral Cave", 100, "https://www.youtube.com/watch?v=Yj3WZOwl21U"]
+      ["Cognition", 100, "https://www.youtube.com/watch?v=_vuLISmOEqA"]
     ],
     "1685": [
       "Dephy",
@@ -18944,7 +18944,8 @@
       ["Jesse Pinkman", 100, "https://www.youtube.com/watch?v=54fUDNUUQBY"]
     ],
     "2372": [
-      "GD_kid(NL)",
+      "GD_kid",
+      ["The Golden", 100, "https://www.youtube.com/watch?v=Ebb3JYdxuN0"],
       ["Oblivion", 100, "https://www.youtube.com/watch?v=PGDimypGbMQ"],
       ["Shukketsu", 100, "https://www.youtube.com/watch?v=7U8HI2J1INc"],
       ["shimmer", 100, "https://www.youtube.com/watch?v=NsGBXI_jv2g"]
@@ -20055,6 +20056,7 @@
     "2543": [
       "BanglaDash",
       ["Shukketsu", 100, "https://www.youtube.com/watch?v=lNW3OocdGdg"],
+      ["IRIS", 100, "https://www.youtube.com/watch?v=EjVQOjnzpno"],
       ["Trotil", 100, "https://www.youtube.com/watch?v=3pY5ZYbKmPM"],
       ["shimmer", 100, "https://www.youtube.com/watch?v=JLmHgIIGUIw"],
       ["Cognition", 100, "https://www.youtube.com/watch?v=wnS3_wZMQSU"]
@@ -20474,6 +20476,7 @@
     ],
     "2608": [
       "NonCuber",
+      ["Critical Heat", 100, "https://www.youtube.com/watch?v=AmBGs18qzIg"],
       ["Aerial Gleam", 100, "https://www.youtube.com/watch?v=z-Vgu_VkL0Y"],
       ["Widestep", 100, "https://www.youtube.com/watch?v=u52oMseQRiw"],
       ["shimmer", 100, "https://www.youtube.com/watch?v=GGgbZaraXnc"],
@@ -20991,8 +20994,8 @@
     ],
     "2779": [
       "latenightpiss",
-      ["LIMBO", 100, "https://www.youtube.com/watch?v=gv6zbKPVsc8"],
-      ["NervHell", 76, "https://www.youtube.com/watch?v=s9Kmw9N5WMY"]
+      ["NervHell", 100, ""],
+      ["LIMBO", 100, "https://www.youtube.com/watch?v=gv6zbKPVsc8"]
     ],
     "2802": [
       "zFreza",
@@ -21228,7 +21231,8 @@
     "2851": [
       "zBloff",
       ["The Wonder of You", 100, "https://www.youtube.com/watch?v=_CbIoG0ulT4"],
-      ["The Golden", 100, "https://www.youtube.com/watch?v=HICzer4atZ8"]
+      ["The Golden", 100, "https://www.youtube.com/watch?v=HICzer4atZ8"],
+      ["Heavenly Sakupen", 100, "https://www.youtube.com/watch?v=tF6xHisdW7g"]
     ],
     "2852": [
       "PowShadowPSH",
