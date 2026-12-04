@@ -1,21 +1,16 @@
 {
   "users": {
-    "2913": [
-      "Hollow",
-      null,
-      ["Voltage", 100, ""]
+    "2917": [
+      "Ermasnat",
+      "RO",
+      ["Slaughterhouse", 83, "https://www.youtube.com/watch?v=trdrQ_YEdrQ"],
+      ["Zodiac", 100, "https://www.youtube.com/watch?v=f3uXovudQHM"]
     ],
-    "2914": [
-      "YPerm",
-      "MA",
-      ["NETWORK", 100, ""],
-      ["Cold Sweat", 100, "https://www.youtube.com/watch?v=-Qv14BECpS8"],
-      ["Gloxinia", 100, ""]
-    ],
-    "2915": [
-      "Nocturnis",
-      "FR",
-      ["Solar Flare", 100, "https://www.youtube.com/watch?v=tiHoXAXYyfM"]
+    "2918": [
+      "Aluso",
+      "PL",
+      ["UNKNOWN", 100, "https://www.youtube.com/watch?v=_ZZh6y-v_9g"],
+      ["Judgement Knights", 100, "https://www.youtube.com/watch?v=nL7EiEfubxw"]
     ]
   }
 }
