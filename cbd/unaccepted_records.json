@@ -12,7 +12,7 @@
       ],
       "1921": [
         "Kiruu",
-        ["Every End", 100, "https://www.youtube.com/watch?v=T6u6iFQ1iEQ", "2026-11-21 (12 дн.)", "дата видео"]
+        ["Every End", 100, "https://www.youtube.com/watch?v=T6u6iFQ1iEQ", "2026-11-21 (13 дн.)", "дата видео"]
       ],
       "2860": [
         "qzerdd",
@@ -36,7 +36,7 @@
     "over_month": {"users": {
       "618": [
         "Tuggy",
-        ["Slaughterhouse", 90, "https://www.youtube.com/watch?v=zebjJujQxkE", "2022-12-21 (1443 дн.)", "дата видео"]
+        ["Slaughterhouse", 90, "https://www.youtube.com/watch?v=zebjJujQxkE", "2022-12-21 (1444 дн.)", "дата видео"]
       ],
       "793": [
         "frol1k",
@@ -91,7 +91,7 @@
       ],
       "1102": [
         "qAz123",
-        ["Through The Gates", 93, "https://youtu.be/pKGhBxPv12E", "2025-08-10 (480 дн.)", "дата видео"]
+        ["Through The Gates", 93, "https://youtu.be/pKGhBxPv12E", "2025-08-10 (481 дн.)", "дата видео"]
       ],
       "338": [
         "VERTOP",
@@ -216,7 +216,7 @@
       ],
       "888": [
         "JTYYY",
-        ["Deimos", 92, "https://www.youtube.com/watch?v=HR12PFElL38", "2026-06-28 (158 дн.)", "дата видео"]
+        ["Deimos", 92, "https://www.youtube.com/watch?v=HR12PFElL38", "2026-06-28 (159 дн.)", "дата видео"]
       ],
       "555": [
         "Thisisfcp",
@@ -237,7 +237,7 @@
       ],
       "262": [
         "Rodmentor",
-        ["BOOBAWAMBA", 54, "https://www.youtube.com/watch?v=rzh4EMeCCrM", "2026-07-26 (130 дн.)", "дата видео"]
+        ["BOOBAWAMBA", 54, "https://www.youtube.com/watch?v=rzh4EMeCCrM", "2026-07-26 (131 дн.)", "дата видео"]
       ],
       "993": [
         "Dystire",
@@ -298,7 +298,7 @@
       ],
       "334": [
         "stylez",
-        ["Menace", 85, "https://www.youtube.com/watch?v=_M_xgUhYOTc&t=14s", "2026-09-11 (83 дн.)", "дата видео"]
+        ["Menace", 85, "https://www.youtube.com/watch?v=_M_xgUhYOTc&t=14s", "2026-09-11 (84 дн.)", "дата видео"]
       ],
       "2825": [
         "Nik1le",
@@ -520,7 +520,7 @@
   "unknown_date": {"users": {
     "72": [
       "Diamond",
-      ["Firework", 100, "https://youtu.be/qMQVXQTLwIA", "2020-01-01 (2529 дн.)", "YouTube не отдал дату видео: WEB: LOGIN_REQUIRED: Sign in to confirm you’re not a bot; ANDROID: HTTPError HTTP Error 400: Bad Request; страница: YouTube просит подтвердить, что вы не бот (известна дата уровня)"]
+      ["Firework", 100, "https://youtu.be/qMQVXQTLwIA", "2020-01-01 (2529 дн.)", "YouTube не отдал дату видео: WEB: LOGIN_REQUIRED: Sign in to confirm you’re not a bot; ANDROID: HTTPError HTTP Error 400: Bad Request; страница: HTTPError HTTP Error 429: Too Many Requests (известна дата уровня)"]
     ],
     "74": [
       "GreenZz",
@@ -528,7 +528,7 @@
     ],
     "124": [
       "steelik",
-      ["Abyss of Darkness", 98, "https://www.youtube.com/watch?v=rb1QkYNt960", "2020-01-01 (2529 дн.)", "YouTube не отдал дату видео: WEB: LOGIN_REQUIRED: Sign in to confirm you’re not a bot; ANDROID: HTTPError HTTP Error 400: Bad Request; страница: YouTube просит подтвердить, что вы не бот (известна дата уровня)"]
+      ["Abyss of Darkness", 98, "https://www.youtube.com/watch?v=rb1QkYNt960", "2020-01-01 (2529 дн.)", "YouTube не отдал дату видео: WEB: LOGIN_REQUIRED: Sign in to confirm you're human; ANDROID: HTTPError HTTP Error 400: Bad Request; страница: HTTPError HTTP Error 429: Too Many Requests (известна дата уровня)"]
     ],
     "162": [
       "og",
@@ -570,11 +570,11 @@
     ],
     "781": [
       "EfzEnn",
-      ["Firework", 74, "https://youtu.be/A8qn9N0Nrrg?si=49PXEZZ_3uhbtGNu", "2020-01-01 (2529 дн.)", "YouTube не отдал дату видео: WEB: LOGIN_REQUIRED: Sign in to confirm you’re not a bot; ANDROID: HTTPError HTTP Error 400: Bad Request; страница: YouTube просит подтвердить, что вы не бот (известна дата уровня)"]
+      ["Firework", 74, "https://youtu.be/A8qn9N0Nrrg?si=49PXEZZ_3uhbtGNu", "2020-01-01 (2529 дн.)", "YouTube не отдал дату видео: WEB: LOGIN_REQUIRED: Sign in to confirm you’re not a bot; ANDROID: HTTPError HTTP Error 400: Bad Request; страница: HTTPError HTTP Error 429: Too Many Requests (известна дата уровня)"]
     ],
     "883": [
       "Tami",
-      ["Abyss of Darkness", 77, "https://www.youtube.com/watch?v=fJ3Agelk_ro", "2020-01-01 (2529 дн.)", "YouTube не отдал дату видео: WEB: LOGIN_REQUIRED: Sign in to confirm you’re not a bot; ANDROID: HTTPError HTTP Error 400: Bad Request; страница: YouTube просит подтвердить, что вы не бот (известна дата уровня)"],
+      ["Abyss of Darkness", 77, "https://www.youtube.com/watch?v=fJ3Agelk_ro", "2020-01-01 (2529 дн.)", "YouTube не отдал дату видео: WEB: LOGIN_REQUIRED: Sign in to confirm you’re not a bot; ANDROID: HTTPError HTTP Error 400: Bad Request; страница: HTTPError HTTP Error 429: Too Many Requests (известна дата уровня)"],
       ["poocubed", 88, "https://t.me/tgktami/3001", "2022-11-01 (1494 дн.)", "видео не с YouTube (известна дата уровня)"]
     ],
     "961": [
@@ -591,12 +591,12 @@
     ],
     "1709": [
       "humptwe",
-      ["Shardscapes", 100, "https://www.youtube.com/watch?v=Nh7OpCL5xd4", "2020-01-01 (2529 дн.)", "YouTube не отдал дату видео: WEB: LOGIN_REQUIRED: Sign in to confirm you’re not a bot; ANDROID: HTTPError HTTP Error 400: Bad Request; страница: YouTube просит подтвердить, что вы не бот (известна дата уровня)"],
-      ["UNKNOWN", 100, "https://www.youtube.com/watch?v=udvz6OpYKcE", "2023-02-05 (1398 дн.)", "YouTube не отдал дату видео: WEB: LOGIN_REQUIRED: Sign in to confirm you're human; ANDROID: HTTPError HTTP Error 400: Bad Request; страница: YouTube просит подтвердить, что вы не бот (известна дата уровня)"]
+      ["Shardscapes", 100, "https://www.youtube.com/watch?v=Nh7OpCL5xd4", "2020-01-01 (2529 дн.)", "YouTube не отдал дату видео: WEB: LOGIN_REQUIRED: Sign in to confirm you’re not a bot; ANDROID: HTTPError HTTP Error 400: Bad Request; страница: HTTPError HTTP Error 429: Too Many Requests (известна дата уровня)"],
+      ["UNKNOWN", 100, "https://www.youtube.com/watch?v=udvz6OpYKcE", "2023-02-05 (1398 дн.)", "YouTube не отдал дату видео: WEB: LOGIN_REQUIRED: Sign in to confirm you’re not a bot; ANDROID: HTTPError HTTP Error 400: Bad Request; страница: HTTPError HTTP Error 429: Too Many Requests (известна дата уровня)"]
     ],
     "2493": [
       "Blinkkous",
-      ["Crimson Planet", 100, "https://youtu.be/B1kHZZZc81M", "2020-01-01 (2529 дн.)", "YouTube не отдал дату видео: WEB: LOGIN_REQUIRED: Sign in to confirm you’re not a bot; ANDROID: HTTPError HTTP Error 400: Bad Request; страница: YouTube просит подтвердить, что вы не бот (известна дата уровня)"]
+      ["Crimson Planet", 100, "https://youtu.be/B1kHZZZc81M", "2020-01-01 (2529 дн.)", "YouTube не отдал дату видео: WEB: LOGIN_REQUIRED: Sign in to confirm you’re not a bot; ANDROID: HTTPError HTTP Error 400: Bad Request; страница: HTTPError HTTP Error 429: Too Many Requests (известна дата уровня)"]
     ],
     "1120": [
       "wetwer",
@@ -612,7 +612,7 @@
     ],
     "1142": [
       "Kr1ziz",
-      ["Edge of Destiny", 79, "https://youtu.be/Udu-cZ15XGU", "2023-03-13 (1362 дн.)", "YouTube не отдал дату видео: WEB: LOGIN_REQUIRED: Sign in to confirm you’re not a bot; ANDROID: HTTPError HTTP Error 400: Bad Request; страница: YouTube просит подтвердить, что вы не бот (известна дата уровня)"]
+      ["Edge of Destiny", 79, "https://youtu.be/Udu-cZ15XGU", "2023-03-13 (1362 дн.)", "YouTube не отдал дату видео: WEB: LOGIN_REQUIRED: Sign in to confirm you’re not a bot; ANDROID: HTTPError HTTP Error 400: Bad Request; страница: HTTPError HTTP Error 429: Too Many Requests (известна дата уровня)"]
     ],
     "1172": [
       "Imbeemed",
@@ -624,7 +624,7 @@
     ],
     "300": [
       "GuitGuit",
-      ["KOCMOC", 100, "https://youtu.be/yW9TZyGHLOs", "2023-06-01 (1282 дн.)", "YouTube не отдал дату видео: WEB: LOGIN_REQUIRED: Sign in to confirm you’re not a bot; ANDROID: HTTPError HTTP Error 400: Bad Request; страница: YouTube просит подтвердить, что вы не бот (известна дата уровня)"]
+      ["KOCMOC", 100, "https://youtu.be/yW9TZyGHLOs", "2023-06-01 (1282 дн.)", "YouTube не отдал дату видео: WEB: LOGIN_REQUIRED: Sign in to confirm you’re not a bot; ANDROID: HTTPError HTTP Error 400: Bad Request; страница: HTTPError HTTP Error 429: Too Many Requests (известна дата уровня)"]
     ],
     "721": [
       "Liamkn08",
@@ -652,7 +652,7 @@
     ],
     "751": [
       "ArtCZzz",
-      ["Crackhead Circles", 100, "https://www.youtube.com/watch?v=7ACqcvt3QSY", "2023-11-04 (1126 дн.)", "YouTube не отдал дату видео: WEB: LOGIN_REQUIRED: Private video; ANDROID: HTTPError HTTP Error 400: Bad Request; страница: на странице видео нет даты (видео удалено или закрыто) (известна дата уровня)"]
+      ["Crackhead Circles", 100, "https://www.youtube.com/watch?v=7ACqcvt3QSY", "2023-11-04 (1126 дн.)", "YouTube не отдал дату видео: WEB: LOGIN_REQUIRED: Private video; ANDROID: HTTPError HTTP Error 400: Bad Request; страница: HTTPError HTTP Error 429: Too Many Requests (известна дата уровня)"]
     ],
     "196": [
       "RaeveZ",
@@ -672,16 +672,16 @@
     ],
     "491": [
       "Electrical",
-      ["andromeda", 100, "https://www.youtube.com/watch?v=mi-3zK0JT8A", "2025-01-28 (674 дн.)", "YouTube не отдал дату видео: WEB: LOGIN_REQUIRED: Sign in to confirm you’re not a bot; ANDROID: HTTPError HTTP Error 400: Bad Request; страница: YouTube просит подтвердить, что вы не бот (известна дата уровня)"]
+      ["andromeda", 100, "https://www.youtube.com/watch?v=mi-3zK0JT8A", "2025-01-28 (674 дн.)", "YouTube не отдал дату видео: WEB: LOGIN_REQUIRED: Sign in to confirm you’re not a bot; ANDROID: HTTPError HTTP Error 400: Bad Request; страница: HTTPError HTTP Error 429: Too Many Requests (известна дата уровня)"]
     ],
     "11": [
       "Doggie",
-      ["Thinking Space II", 68, "", "2025-05-25 (557 дн.)", "на CoreBoard нет ссылки на видео (известна дата уровня)"],
-      ["i n j u r y", 100, "https://www.youtube.com/watch?v=vV_IzkpM58w", "", "YouTube не отдал дату видео: WEB: LOGIN_REQUIRED: Sign in to confirm you’re not a bot; ANDROID: HTTPError HTTP Error 400: Bad Request; страница: YouTube просит подтвердить, что вы не бот"]
+      ["Thinking Space II", 73, "https://youtu.be/ycaY5W3JM44", "2025-05-25 (557 дн.)", "YouTube не отдал дату видео: WEB: LOGIN_REQUIRED: Sign in to confirm you’re not a bot; ANDROID: HTTPError HTTP Error 400: Bad Request; страница: HTTPError HTTP Error 429: Too Many Requests (известна дата уровня)"],
+      ["i n j u r y", 100, "https://www.youtube.com/watch?v=vV_IzkpM58w", "", "YouTube не отдал дату видео: WEB: LOGIN_REQUIRED: Sign in to confirm you’re not a bot; ANDROID: HTTPError HTTP Error 400: Bad Request; страница: HTTPError HTTP Error 429: Too Many Requests"]
     ],
     "2880": [
       "kotyarachik",
-      ["Heavenly Sakupen", 100, "https://youtu.be/0sjl62-Hfqo", "2026-01-21 (316 дн.)", "YouTube не отдал дату видео: WEB: LOGIN_REQUIRED: Sign in to confirm you’re not a bot; ANDROID: HTTPError HTTP Error 400: Bad Request; страница: YouTube просит подтвердить, что вы не бот (известна дата уровня)"]
+      ["Heavenly Sakupen", 100, "https://youtu.be/0sjl62-Hfqo", "2026-01-21 (316 дн.)", "YouTube не отдал дату видео: WEB: LOGIN_REQUIRED: Sign in to confirm you’re not a bot; ANDROID: HTTPError HTTP Error 400: Bad Request; страница: HTTPError HTTP Error 429: Too Many Requests (известна дата уровня)"]
     ],
     "911": [
       "Hallow",
@@ -689,7 +689,7 @@
     ],
     "2616": [
       "bobtdr",
-      ["BRITNEY NO SCLEARS", 100, "https://www.youtube.com/watch?v=7bGVksbOmwI", "2026-01-21 (316 дн.)", "YouTube не отдал дату видео: WEB: LOGIN_REQUIRED: Sign in to confirm you’re not a bot; ANDROID: HTTPError HTTP Error 400: Bad Request; страница: YouTube просит подтвердить, что вы не бот (известна дата уровня)"]
+      ["BRITNEY NO SCLEARS", 100, "https://www.youtube.com/watch?v=7bGVksbOmwI", "2026-01-21 (316 дн.)", "YouTube не отдал дату видео: WEB: LOGIN_REQUIRED: Sign in to confirm you’re not a bot; ANDROID: HTTPError HTTP Error 400: Bad Request; страница: HTTPError HTTP Error 429: Too Many Requests (известна дата уровня)"]
     ],
     "79": [
       "Komet01",
@@ -697,12 +697,12 @@
     ],
     "138": [
       "cudby",
-      ["Penumbral", 100, "https://youtu.be/fD09QpTVhY8", "2026-03-30 (248 дн.)", "YouTube не отдал дату видео: WEB: LOGIN_REQUIRED: Sign in to confirm you’re not a bot; ANDROID: HTTPError HTTP Error 400: Bad Request; страница: YouTube просит подтвердить, что вы не бот (известна дата уровня)"]
+      ["Penumbral", 100, "https://youtu.be/fD09QpTVhY8", "2026-03-30 (248 дн.)", "YouTube не отдал дату видео: WEB: LOGIN_REQUIRED: Sign in to confirm you’re not a bot; ANDROID: HTTPError HTTP Error 400: Bad Request; страница: HTTPError HTTP Error 429: Too Many Requests (известна дата уровня)"]
     ],
     "76": [
       "Cuatrocientos",
-      ["zorin", 100, "https://youtu.be/CmXOXUbXMrs", "2026-04-23 (224 дн.)", "YouTube не отдал дату видео: WEB: LOGIN_REQUIRED: Sign in to confirm you’re not a bot; ANDROID: HTTPError HTTP Error 400: Bad Request; страница: YouTube просит подтвердить, что вы не бот (известна дата уровня)"],
-      ["Fiberglass", 100, "https://youtu.be/Y-9fjRo8oKg", "2026-11-30 (3 дн.)", "YouTube не отдал дату видео: WEB: LOGIN_REQUIRED: Sign in to confirm you’re not a bot; ANDROID: HTTPError HTTP Error 400: Bad Request; страница: YouTube просит подтвердить, что вы не бот (известна дата уровня)"]
+      ["zorin", 100, "https://youtu.be/CmXOXUbXMrs", "2026-04-23 (224 дн.)", "YouTube не отдал дату видео: WEB: LOGIN_REQUIRED: Sign in to confirm you’re not a bot; ANDROID: HTTPError HTTP Error 400: Bad Request; страница: HTTPError HTTP Error 429: Too Many Requests (известна дата уровня)"],
+      ["Fiberglass", 100, "https://youtu.be/Y-9fjRo8oKg", "2026-11-30 (3 дн.)", "YouTube не отдал дату видео: WEB: LOGIN_REQUIRED: Sign in to confirm you’re not a bot; ANDROID: HTTPError HTTP Error 400: Bad Request; страница: HTTPError HTTP Error 429: Too Many Requests (известна дата уровня)"]
     ],
     "110": [
       "itzhealer",
@@ -710,15 +710,15 @@
     ],
     "26": [
       "Cryostaz",
-      ["Green Bullet", 86, "https://youtu.be/mmadCtOHSNU", "2026-07-25 (132 дн.)", "YouTube не отдал дату видео: WEB: LOGIN_REQUIRED: Sign in to confirm you’re not a bot; ANDROID: HTTPError HTTP Error 400: Bad Request; страница: YouTube просит подтвердить, что вы не бот (известна дата уровня)"]
+      ["Green Bullet", 86, "https://youtu.be/mmadCtOHSNU", "2026-07-25 (132 дн.)", "YouTube не отдал дату видео: WEB: LOGIN_REQUIRED: Sign in to confirm you’re not a bot; ANDROID: HTTPError HTTP Error 400: Bad Request; страница: HTTPError HTTP Error 429: Too Many Requests (известна дата уровня)"]
     ],
     "257": [
       "DNM121",
-      ["Ultra Paracosm", 100, "https://youtu.be/nogaOKyKqXc", "2026-08-04 (121 дн.)", "YouTube не отдал дату видео: WEB: LOGIN_REQUIRED: Sign in to confirm you’re not a bot; ANDROID: HTTPError HTTP Error 400: Bad Request; страница: YouTube просит подтвердить, что вы не бот (известна дата уровня)"]
+      ["Ultra Paracosm", 100, "https://youtu.be/nogaOKyKqXc", "2026-08-04 (121 дн.)", "YouTube не отдал дату видео: WEB: LOGIN_REQUIRED: Sign in to confirm you’re not a bot; ANDROID: HTTPError HTTP Error 400: Bad Request; страница: HTTPError HTTP Error 429: Too Many Requests (известна дата уровня)"]
     ],
     "609": [
       "ItzMira",
-      ["Haunted Ship", 100, "https://youtu.be/7beu2UNH3CU", "2026-08-17 (108 дн.)", "YouTube не отдал дату видео: WEB: LOGIN_REQUIRED: Sign in to confirm you’re not a bot; ANDROID: HTTPError HTTP Error 400: Bad Request; страница: YouTube просит подтвердить, что вы не бот (известна дата уровня)"]
+      ["Haunted Ship", 100, "https://youtu.be/7beu2UNH3CU", "2026-08-17 (108 дн.)", "YouTube не отдал дату видео: WEB: LOGIN_REQUIRED: Sign in to confirm you’re not a bot; ANDROID: HTTPError HTTP Error 400: Bad Request; страница: HTTPError HTTP Error 429: Too Many Requests (известна дата уровня)"]
     ],
     "86": [
       "Kaza",
@@ -726,23 +726,23 @@
     ],
     "216": [
       "geodom",
-      ["Fiberglass", 100, "https://www.youtube.com/watch?v=qq1asTLNgqo", "2026-11-30 (3 дн.)", "YouTube не отдал дату видео: WEB: LOGIN_REQUIRED: Sign in to confirm you’re not a bot; ANDROID: HTTPError HTTP Error 400: Bad Request; страница: YouTube просит подтвердить, что вы не бот (известна дата уровня)"]
+      ["Fiberglass", 100, "https://www.youtube.com/watch?v=qq1asTLNgqo", "2026-11-30 (3 дн.)", "YouTube не отдал дату видео: WEB: LOGIN_REQUIRED: Sign in to confirm you’re not a bot; ANDROID: HTTPError HTTP Error 400: Bad Request; страница: HTTPError HTTP Error 429: Too Many Requests (известна дата уровня)"]
     ],
     "268": [
       "Meyrist",
-      ["Fiberglass", 100, "https://youtu.be/0_N1_Est7fU", "2026-11-30 (3 дн.)", "YouTube не отдал дату видео: WEB: LOGIN_REQUIRED: Sign in to confirm you’re not a bot; ANDROID: HTTPError HTTP Error 400: Bad Request; страница: YouTube просит подтвердить, что вы не бот (известна дата уровня)"]
+      ["Fiberglass", 100, "https://youtu.be/0_N1_Est7fU", "2026-11-30 (3 дн.)", "YouTube не отдал дату видео: WEB: LOGIN_REQUIRED: Sign in to confirm you’re not a bot; ANDROID: HTTPError HTTP Error 400: Bad Request; страница: HTTPError HTTP Error 429: Too Many Requests (известна дата уровня)"]
     ],
     "285": [
       "Trixsm",
-      ["Fiberglass", 100, "https://youtu.be/r45irAoOKAQ", "2026-11-30 (3 дн.)", "YouTube не отдал дату видео: WEB: LOGIN_REQUIRED: Sign in to confirm you’re not a bot; ANDROID: HTTPError HTTP Error 400: Bad Request; страница: YouTube просит подтвердить, что вы не бот (известна дата уровня)"]
+      ["Fiberglass", 100, "https://youtu.be/r45irAoOKAQ", "2026-11-30 (3 дн.)", "YouTube не отдал дату видео: WEB: LOGIN_REQUIRED: Sign in to confirm you're human; ANDROID: HTTPError HTTP Error 400: Bad Request; страница: HTTPError HTTP Error 429: Too Many Requests (известна дата уровня)"]
     ],
     "304": [
       "Hels",
-      ["Fiberglass", 100, "https://youtu.be/fFazE3axL2o", "2026-11-30 (3 дн.)", "YouTube не отдал дату видео: WEB: LOGIN_REQUIRED: Sign in to confirm you’re not a bot; ANDROID: HTTPError HTTP Error 400: Bad Request; страница: YouTube просит подтвердить, что вы не бот (известна дата уровня)"]
+      ["Fiberglass", 100, "https://youtu.be/fFazE3axL2o", "2026-11-30 (3 дн.)", "YouTube не отдал дату видео: WEB: LOGIN_REQUIRED: Sign in to confirm you’re not a bot; ANDROID: HTTPError HTTP Error 400: Bad Request; страница: HTTPError HTTP Error 429: Too Many Requests (известна дата уровня)"]
     ],
     "1952": [
       "Xem",
-      ["Fiberglass", 100, "https://youtu.be/jrFoCKpQe7U", "2026-11-30 (3 дн.)", "YouTube не отдал дату видео: WEB: LOGIN_REQUIRED: Sign in to confirm you’re not a bot; ANDROID: HTTPError HTTP Error 400: Bad Request; страница: YouTube просит подтвердить, что вы не бот (известна дата уровня)"]
+      ["Fiberglass", 100, "https://youtu.be/jrFoCKpQe7U", "2026-11-30 (3 дн.)", "YouTube не отдал дату видео: WEB: LOGIN_REQUIRED: Sign in to confirm you’re not a bot; ANDROID: HTTPError HTTP Error 400: Bad Request; страница: HTTPError HTTP Error 429: Too Many Requests (известна дата уровня)"]
     ],
     "1": [
       "Zoink",
@@ -759,19 +759,19 @@
     ],
     "93": [
       "kirce",
-      ["Sevvend Clubstar", 69, "https://youtu.be/-WTMToYRPes", "", "YouTube не отдал дату видео: WEB: LOGIN_REQUIRED: Sign in to confirm you’re not a bot; ANDROID: HTTPError HTTP Error 400: Bad Request; страница: YouTube просит подтвердить, что вы не бот"]
+      ["Sevvend Clubstar", 69, "https://youtu.be/-WTMToYRPes", "", "YouTube не отдал дату видео: WEB: LOGIN_REQUIRED: Sign in to confirm you’re not a bot; ANDROID: HTTPError HTTP Error 400: Bad Request; страница: HTTPError HTTP Error 429: Too Many Requests"]
     ],
     "98": [
       "dewbbs",
-      ["Silent Circles (Starchman)", 86, "https://youtu.be/Smejt8yS_Us", "", "YouTube не отдал дату видео: WEB: LOGIN_REQUIRED: Sign in to confirm you’re not a bot; ANDROID: HTTPError HTTP Error 400: Bad Request; страница: YouTube просит подтвердить, что вы не бот"]
+      ["Silent Circles (Starchman)", 86, "https://youtu.be/Smejt8yS_Us", "", "YouTube не отдал дату видео: WEB: LOGIN_REQUIRED: Sign in to confirm you’re not a bot; ANDROID: HTTPError HTTP Error 400: Bad Request; страница: HTTPError HTTP Error 429: Too Many Requests"]
     ],
     "214": [
       "GGonop",
-      ["Labyrinth", 100, "https://youtu.be/jNQVG9iZPGo", "", "YouTube не отдал дату видео: WEB: LOGIN_REQUIRED: Sign in to confirm you’re not a bot; ANDROID: HTTPError HTTP Error 400: Bad Request; страница: YouTube просит подтвердить, что вы не бот"]
+      ["Labyrinth", 100, "https://youtu.be/jNQVG9iZPGo", "", "YouTube не отдал дату видео: WEB: LOGIN_REQUIRED: Sign in to confirm you’re not a bot; ANDROID: HTTPError HTTP Error 400: Bad Request; страница: HTTPError HTTP Error 429: Too Many Requests"]
     ],
     "234": [
       "midgatal",
-      ["True Innards", 100, "https://www.youtube.com/watch?v=YFjt-ocwFTM&t=4s", "", "YouTube не отдал дату видео: WEB: LOGIN_REQUIRED: Sign in to confirm you’re not a bot; ANDROID: HTTPError HTTP Error 400: Bad Request; страница: YouTube просит подтвердить, что вы не бот"]
+      ["True Innards", 100, "https://www.youtube.com/watch?v=YFjt-ocwFTM&t=4s", "", "YouTube не отдал дату видео: WEB: LOGIN_REQUIRED: Sign in to confirm you’re not a bot; ANDROID: HTTPError HTTP Error 400: Bad Request; страница: HTTPError HTTP Error 429: Too Many Requests"]
     ],
     "238": [
       "Timy",
@@ -779,27 +779,27 @@
     ],
     "410": [
       "Raluca",
-      ["Abocto", 100, "https://youtu.be/sy70OO_zUJQ", "", "YouTube не отдал дату видео: WEB: LOGIN_REQUIRED: Sign in to confirm you’re not a bot; ANDROID: HTTPError HTTP Error 400: Bad Request; страница: YouTube просит подтвердить, что вы не бот"]
+      ["Abocto", 100, "https://youtu.be/sy70OO_zUJQ", "", "YouTube не отдал дату видео: WEB: LOGIN_REQUIRED: Sign in to confirm you’re not a bot; ANDROID: HTTPError HTTP Error 400: Bad Request; страница: HTTPError HTTP Error 429: Too Many Requests"]
     ],
     "498": [
       "Laurendi",
-      ["Lost in Time 2", 82, "https://www.youtube.com/watch?v=X_OYN4Z_B0E", "", "YouTube не отдал дату видео: WEB: LOGIN_REQUIRED: Sign in to confirm you’re not a bot; ANDROID: HTTPError HTTP Error 400: Bad Request; страница: YouTube просит подтвердить, что вы не бот"]
+      ["Lost in Time 2", 82, "https://www.youtube.com/watch?v=X_OYN4Z_B0E", "", "YouTube не отдал дату видео: WEB: LOGIN_REQUIRED: Sign in to confirm you’re not a bot; ANDROID: HTTPError HTTP Error 400: Bad Request; страница: HTTPError HTTP Error 429: Too Many Requests"]
     ],
     "632": [
       "Dan2D",
-      ["Bellatrix", 100, "https://youtu.be/PbPa-NAIYYw?is=z8hXCdJRo5Eg06AG", "", "YouTube не отдал дату видео: WEB: LOGIN_REQUIRED: Sign in to confirm you’re not a bot; ANDROID: HTTPError HTTP Error 400: Bad Request; страница: YouTube просит подтвердить, что вы не бот"]
+      ["Bellatrix", 100, "https://youtu.be/PbPa-NAIYYw?is=z8hXCdJRo5Eg06AG", "", "YouTube не отдал дату видео: WEB: LOGIN_REQUIRED: Sign in to confirm you’re not a bot; ANDROID: HTTPError HTTP Error 400: Bad Request; страница: HTTPError HTTP Error 429: Too Many Requests"]
     ],
     "746": [
       "Magmeta",
-      ["Abocto", 100, "https://www.youtube.com/watch?v=YwZlto88FVg", "", "YouTube не отдал дату видео: WEB: LOGIN_REQUIRED: Sign in to confirm you’re not a bot; ANDROID: HTTPError HTTP Error 400: Bad Request; страница: YouTube просит подтвердить, что вы не бот"]
+      ["Abocto", 100, "https://www.youtube.com/watch?v=YwZlto88FVg", "", "YouTube не отдал дату видео: WEB: LOGIN_REQUIRED: Sign in to confirm you’re not a bot; ANDROID: HTTPError HTTP Error 400: Bad Request; страница: HTTPError HTTP Error 429: Too Many Requests"]
     ],
     "801": [
       "Sailers",
-      ["SKRTSKRTSKRTSKRT", 63, "https://youtu.be/bOYffSPlYE0", "", "YouTube не отдал дату видео: WEB: LOGIN_REQUIRED: Sign in to confirm you’re not a bot; ANDROID: HTTPError HTTP Error 400: Bad Request; страница: YouTube просит подтвердить, что вы не бот"]
+      ["SKRTSKRTSKRTSKRT", 63, "https://youtu.be/bOYffSPlYE0", "", "YouTube не отдал дату видео: WEB: LOGIN_REQUIRED: Sign in to confirm you’re not a bot; ANDROID: HTTPError HTTP Error 400: Bad Request; страница: HTTPError HTTP Error 429: Too Many Requests"]
     ],
     "2358": [
       "Yammy",
-      ["blight", 100, "https://www.youtube.com/watch?v=XB7VfbRSRFc", "", "YouTube не отдал дату видео: WEB: LOGIN_REQUIRED: Sign in to confirm you’re not a bot; ANDROID: HTTPError HTTP Error 400: Bad Request; страница: YouTube просит подтвердить, что вы не бот"]
+      ["blight", 100, "https://www.youtube.com/watch?v=XB7VfbRSRFc", "", "YouTube не отдал дату видео: WEB: LOGIN_REQUIRED: Sign in to confirm you’re not a bot; ANDROID: HTTPError HTTP Error 400: Bad Request; страница: HTTPError HTTP Error 429: Too Many Requests"]
     ]
   }},
   "not_in_global": {
@@ -826,7 +826,7 @@
       ],
       "166": [
         "Dezstro",
-        ["Silent Oppenheimer", 67, "https://www.youtube.com/watch?v=OWllYlnojCs", "2026-04-30 (217 дн.)", "дата видео (уровня нет на глобале)"]
+        ["Silent Oppenheimer", 67, "https://www.youtube.com/watch?v=OWllYlnojCs", "2026-04-30 (218 дн.)", "дата видео (уровня нет на глобале)"]
       ],
       "121": [
         "Zeronium",
