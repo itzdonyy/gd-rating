@@ -1,3 +1,7 @@
 Видео: WML
+/fulladd NiQSaIL, ADOMANIA, https://www.youtube.com/watch?v=6JL7BtSqTGA
+/try NiQSaIL, ADOMANIA
+
+Видео: WML
 /fulladd Bolnine, Celestial Force, https://www.youtube.com/watch?v=VjBhz-yJups
 /try Bolnine, Celestial Force
