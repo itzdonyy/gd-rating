@@ -330,6 +330,13 @@ def load_board_records(owner_of, canon):
     return out
 
 
+def mobile_board(src, aid):
+    """CoreBoard: аккаунты mobile-борда (mobile:N) в этот рейтинг не входят. У мобильного борда свои уровни: названия те же,
+    что у основных (Voltage, NETWORK...), но это ДРУГИЕ уровни, а у записей CoreBoard нет ID в игре, чтобы их различить.
+    Раньше такие записи попадали на одноимённые уровни глобала (и игроки вылезали в cbd/missing_players.json)."""
+    return src.name == "coreboard" and str(aid).startswith("mobile:")
+
+
 SRC = {}  # (аккаунт, ключ уровня) -> [[источник, подробности, процент, ссылка], ...]: откуда взялась запись (файл *_sources.json)
 
 
@@ -1082,6 +1089,8 @@ def main():
             continue
         countries = list_countries.setdefault(src.name, {})
         for aid, pl in data["players"].items():
+            if mobile_board(src, aid):
+                continue
             main_id = owner_of(src.name, aid)
             uid = main_id or src.prefix + aid  # человек из links.json или игрок листа без линка
             nick = src.display_nick(pl["n"]) or pl["n"]
@@ -1093,6 +1102,8 @@ def main():
         found = {}  # (название, ID уровня листа) -> ключ уровня или None; одно название может быть у разных уровней
         for r in data["records"]:
             aid = str(r["a"])
+            if mobile_board(src, aid):
+                continue
             main_id = owner_of(src.name, aid)
             uid = main_id or src.prefix + aid
             iid = r.get("i")
@@ -1213,3 +1224,4 @@ def main():
 
 
 main()
+
