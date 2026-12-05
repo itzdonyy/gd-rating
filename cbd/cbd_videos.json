@@ -1451,8 +1451,8 @@
       "og",
       ["Eternal Silence", 51, ""],
       ["Silent clubstep", 100, "https://www.youtube.com/watch?v=cqPIRlv_kko"],
+      ["Abyss of Darkness", 100, ""],
       ["Slaughterhouse", 100, "https://www.youtube.com/watch?v=ESEPKQAaq-8"],
-      ["Abyss of Darkness", 97, ""],
       ["Sakupen Circles", 100, "https://www.youtube.com/watch?v=8mvmbS5TKW4"],
       ["Acheron", 98, "https://www.youtube.com/watch?v=03wL3gBD3YE"]
     ],
@@ -2860,10 +2860,10 @@
       "Staixz",
       ["Kyouki", 100, "https://www.youtube.com/watch?v=CS-k3IaA9wQ"],
       ["poocubed", 100, "https://www.youtube.com/watch?v=oKG0zyhbm2c"],
+      ["Saul Goodman", 100, "https://www.youtube.com/watch?v=jjFNV8k1MY0"],
       ["Sevvend Clubstep", 100, "https://www.youtube.com/watch?v=8oFw5bl5iUM"],
       ["Solar Flare", 100, "https://www.youtube.com/watch?v=sliUUndaBTI"],
-      ["Slaughterhouse", 92, "https://www.youtube.com/watch?v=FkwtUMPfgDc"],
-      ["Climax", 100, "https://www.youtube.com/watch?v=XlOD3PaGLq8"]
+      ["Slaughterhouse", 92, "https://www.youtube.com/watch?v=FkwtUMPfgDc"]
     ],
     "320": [
       "itorio",
@@ -5894,8 +5894,8 @@
       ["Operation Evolution", 100, "https://www.youtube.com/watch?v=kQAKN1l1JlY"],
       ["SARYYX NEVER CLEAR", 100, "https://www.youtube.com/watch?v=HPdccZZQano"],
       ["THE JET ENGINE", 100, "https://www.youtube.com/watch?v=xab5kK0Rshs"],
-      ["Viprin UFO", 100, "https://www.youtube.com/watch?v=WHS353Q_17A"],
-      ["limbo but uwu ig idk", 100, "https://www.youtube.com/watch?v=LoZH3ztCFhY"]
+      ["TrakineS", 100, "https://www.youtube.com/watch?v=AqGpk8ML0pM"],
+      ["Viprin UFO", 100, "https://www.youtube.com/watch?v=WHS353Q_17A"]
     ],
     "660": [
       "Mixasuspa",
@@ -6944,10 +6944,10 @@
       "Nequit",
       ["MINUSdry", 100, "https://www.youtube.com/watch?v=lM-R0d98Nc8"],
       ["Sevvend Clubstep", 100, "https://www.youtube.com/watch?v=KkP3ML3fz9o"],
+      ["Solar Flare", 100, "https://www.youtube.com/watch?v=lgvj6M0wIfA"],
       ["The Wonder of You", 100, "https://www.youtube.com/watch?v=ZpLz13O7STM"],
       ["Natural Disaster", 100, "https://www.youtube.com/watch?v=p2XE4her_Mk"],
-      ["Oblivion", 100, "https://www.youtube.com/watch?v=aHCMKiqCC6s"],
-      ["Aerial Gleam", 100, "https://www.youtube.com/watch?v=7HlikNhsQCQ"]
+      ["Oblivion", 100, "https://www.youtube.com/watch?v=aHCMKiqCC6s"]
     ],
     "778": [
       "Videant",
@@ -9466,8 +9466,8 @@
     ],
     "1068": [
       "naiut",
+      ["KOCMOC", 100, "https://www.youtube.com/watch?v=ar7JHaIz3A0"],
       ["Sakupen Circles", 100, "https://www.youtube.com/watch?v=jwUa0vtsXyU"],
-      ["KOCMOC", 76, "https://youtu.be/b4UoGsy-76M"],
       ["UNKNOWN", 100, "https://www.youtube.com/watch?v=X05ESwxsAtY"],
       ["Aerial Gleam", 100, "https://www.youtube.com/watch?v=lpRzyrHmdKk"],
       ["Cobwebs", 100, "https://www.youtube.com/watch?v=RkVXXe6CXUU"]
@@ -10713,8 +10713,8 @@
     ],
     "1226": [
       "ioneix",
-      ["Tartarus", 100, "https://www.youtube.com/watch?v=eyCLTZqLbiE"],
-      ["Firework", 87, "https://www.youtube.com/watch?v=aeuv3xSYa0I"]
+      ["Firework", 100, ""],
+      ["Tartarus", 100, "https://www.youtube.com/watch?v=eyCLTZqLbiE"]
     ],
     "1227": [
       "Sergalix",
@@ -10935,6 +10935,7 @@
     ],
     "1263": [
       "Alehon",
+      ["Firework", 100, "https://www.youtube.com/watch?v=7ygLOi7KiXE"],
       ["Trueffet", 100, "https://www.youtube.com/watch?v=xgwGE8-AKtg"],
       ["Zodiac", 100, "https://www.youtube.com/watch?v=ykCD0zduPSo"],
       ["Cold Sweat", 100, "https://www.youtube.com/watch?v=BJRL6O5Vj8w"],
@@ -11009,6 +11010,7 @@
     ],
     "1274": [
       "White",
+      ["Climax", 100, "https://www.youtube.com/watch?v=dkh14SsDJDc"],
       ["Slaughterhouse", 59, "https://www.youtube.com/watch?v=Q6zAzbqE1_8"],
       ["Renevant", 100, "https://www.youtube.com/watch?v=NYRyx0uQF3c"],
       ["shimmer", 100, "https://www.youtube.com/watch?v=QhuPj5FEEdM"],
@@ -12112,12 +12114,12 @@
     ],
     "1417": [
       "CZOPIKS",
+      ["Solar Flare", 100, "https://www.youtube.com/watch?v=bEJJmPdY-5Q"],
       ["UNKNOWN", 100, "https://www.youtube.com/watch?v=rK8yZxdAEHc"],
       ["The Golden", 100, "https://www.youtube.com/watch?v=Ci7iI583qwQ"],
       ["Kenos", 100, "https://www.youtube.com/watch?v=-2In3VZ9jxs"],
       ["Aerial Gleam", 100, "https://www.youtube.com/watch?v=wnO6qAJrwtg"],
-      ["Trueffet", 100, "https://www.youtube.com/watch?v=lBxnvEnoii4"],
-      ["Zodiac", 100, "https://www.youtube.com/watch?v=Asl8E8as_MQ"]
+      ["Trueffet", 100, "https://www.youtube.com/watch?v=lBxnvEnoii4"]
     ],
     "1418": [
       "Castro 13GD",
@@ -14117,6 +14119,7 @@
     ],
     "1669": [
       "Kroks",
+      ["NervHell", 100, "https://www.youtube.com/watch?v=rTmUY9fhR_o"],
       ["poocubed", 100, "https://www.youtube.com/watch?v=t7iEEk9u-xU"],
       ["Waterfall", 100, "https://www.youtube.com/watch?v=1fUdJh845y0"],
       ["NEUTRA", 100, "https://www.youtube.com/watch?v=7XGMnXUClkI"]
@@ -14965,7 +14968,8 @@
     "1778": [
       "Soletti",
       ["Edge of Destiny", 100, "https://www.youtube.com/watch?v=eimF7jy5eDo"],
-      ["Slaughterhouse", 93, "https://www.youtube.com/watch?v=Z7yGQioLAFI"]
+      ["Slaughterhouse", 93, "https://www.youtube.com/watch?v=Z7yGQioLAFI"],
+      ["Solar Flare", 100, "https://www.youtube.com/watch?v=wiocBrwz-9M"]
     ],
     "1779": [
       "Brad",
@@ -21591,6 +21595,17 @@
     "2924": [
       "lonex",
       ["Slaughterhouse", 94, "https://www.youtube.com/watch?v=rTlsQq7ae3E"]
+    ],
+    "2925": [
+      "zLGsuS",
+      ["Slaughterhouse", 100, "https://www.youtube.com/watch?v=sCzX-KXG1-I"],
+      ["Fragile", 100, "https://www.youtube.com/watch?v=pq7E7Yu9v0g"],
+      ["Cold Sweat", 100, "https://www.youtube.com/watch?v=bkhvpIgtksI"]
+    ],
+    "2926": [
+      "Shine",
+      ["Climax", 100, "https://www.youtube.com/watch?v=kbCK0cSLrkU"],
+      ["Verdant Landscape", 100, "https://www.youtube.com/watch?v=WTDhN4cZUnA"]
     ]
   }
 }
