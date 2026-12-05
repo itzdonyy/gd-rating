@@ -1603,3 +1603,8 @@
     общие каналы: https://www.youtube.com/@Luxzium
     поглощено: pc73593 (Luxzium), аккаунты: {'pointercrate': [73593]}
 
+===== 2026-12-05 01:55:19 UTC: склеено групп 1, поглощено записей 1 =====
+СКЛЕЕНО В 64339 (MeikoDahob)
+    общие каналы: https://www.youtube.com/@nicoledahob
+    поглощено: pc68842 (MeikoDahob), аккаунты: {'pointercrate': [68842]}
+
