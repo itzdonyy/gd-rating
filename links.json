@@ -118119,7 +118119,12 @@
         65201
       ],
       "wml": [],
-      "coreboard": {}
+      "coreboard": {
+        "main": {
+          "id": 2928,
+          "nick": "httpspeytonw"
+        }
+      }
     },
     "channels": {
       "youtube": [
@@ -402558,7 +402563,12 @@
       "wml": [
         2608
       ],
-      "coreboard": {}
+      "coreboard": {
+        "main": {
+          "id": 2927,
+          "nick": "Poison"
+        }
+      }
     },
     "channels": {
       "youtube": [
@@ -429626,6 +429636,11 @@
       ],
       "coreboard": {},
       "wml": []
+    },
+    "channels": {
+      "youtube": [
+        "https://www.youtube.com/@Zzyzx71"
+      ]
     }
   },
   "pc73579": {
@@ -432951,6 +432966,94 @@
     "other_lists": {
       "pointercrate": [
         73676
+      ],
+      "coreboard": {},
+      "wml": []
+    }
+  },
+  "64638": {
+    "_name": "Takko supremo",
+    "other_lists": {
+      "pointercrate": [],
+      "coreboard": {},
+      "wml": []
+    },
+    "channels": {
+      "youtube": [
+        "https://www.youtube.com/@esqueleto_de_mentira"
+      ]
+    }
+  },
+  "64639": {
+    "_name": "AWVo",
+    "other_lists": {
+      "pointercrate": [],
+      "coreboard": {},
+      "wml": []
+    },
+    "channels": {
+      "youtube": [
+        "https://www.youtube.com/@awvoyt"
+      ]
+    }
+  },
+  "64649": {
+    "_name": "fabripan",
+    "other_lists": {
+      "pointercrate": [],
+      "coreboard": {},
+      "wml": []
+    },
+    "channels": {
+      "youtube": [
+        "https://www.youtube.com/@fabripan08"
+      ]
+    }
+  },
+  "64650": {
+    "_name": "Plumpotato",
+    "other_lists": {
+      "pointercrate": [],
+      "coreboard": {},
+      "wml": []
+    },
+    "channels": {
+      "youtube": [
+        "https://www.youtube.com/@plumpotato5642"
+      ]
+    }
+  },
+  "64651": {
+    "_name": "avalique",
+    "other_lists": {
+      "pointercrate": [],
+      "coreboard": {},
+      "wml": []
+    },
+    "channels": {
+      "youtube": [
+        "https://www.youtube.com/@aavalik"
+      ]
+    }
+  },
+  "64659": {
+    "_name": "uncyami",
+    "other_lists": {
+      "pointercrate": [],
+      "coreboard": {},
+      "wml": []
+    },
+    "channels": {
+      "youtube": [
+        "https://www.youtube.com/@biguncyami"
+      ]
+    }
+  },
+  "pc73677": {
+    "_name": "AtlasKay",
+    "other_lists": {
+      "pointercrate": [
+        73677
       ],
       "coreboard": {},
       "wml": []
