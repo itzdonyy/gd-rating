@@ -5,8 +5,8 @@
       ["The Wonder of You", 100, "https://www.youtube.com/watch?v=r7WHrTXchyM"],
       ["Oblivion", 100, "https://www.youtube.com/watch?v=UIDTKG3g8no"],
       ["Shukketsu", 100, "https://www.youtube.com/watch?v=QMF-_1ppBZQ"],
-      ["The Golden", 78, "https://www.youtube.com/watch?v=bKU5FhnAdbA"],
       ["ATOMIC CANNON Mk III", 100, "https://www.youtube.com/watch?v=f7uPcLxKVps"],
+      ["The Golden", 78, "https://www.youtube.com/watch?v=bKU5FhnAdbA"],
       ["Trueffet", 100, "https://www.youtube.com/watch?v=nmiImTFtRu8"]
     ],
     "2": [
@@ -41,9 +41,9 @@
       ["Judgement Knights", 100, "https://www.youtube.com/watch?v=cf8wZYA3-lw"],
       ["Axinie", 100, "https://www.youtube.com/watch?v=qx3ZiQIIc6g"],
       ["Time Lapse", 100, ""],
-      ["The Wonder of You", 55, "https://www.youtube.com/watch?v=yETrGAWrKNM"],
       ["Sky Shredder", 100, "https://www.youtube.com/watch?v=NDEeKaxcGuc"],
-      ["shimmer", 100, "https://www.youtube.com/watch?v=YeZoM3jJEqA"]
+      ["shimmer", 100, "https://www.youtube.com/watch?v=YeZoM3jJEqA"],
+      ["The Wonder of You", 55, "https://www.youtube.com/watch?v=yETrGAWrKNM"]
     ],
     "6": [
       "TopzeraYT",
@@ -57,9 +57,9 @@
     "7": [
       "Zafsa",
       ["ETERNALtheory", 92, ""],
+      ["Starlight Summit", 100, "https://www.youtube.com/watch?v=FaRDrdeImHg"],
       ["UNKNOWN", 71, ""],
       ["Sonic Wave Infinity", 58, "https://www.youtube.com/watch?v=7gXvsK7ONSs"],
-      ["Starlight Summit", 100, "https://www.youtube.com/watch?v=FaRDrdeImHg"],
       ["Phasmvola", 100, "https://www.youtube.com/watch?v=k-asTXwgkII"],
       ["SUPERHATEMEWORLD", 94, ""]
     ],
@@ -169,14 +169,14 @@
       ["Sigma", 100, "https://www.youtube.com/watch?v=k-WrHoaKkIo"],
       ["Jesse Pinkman", 100, "https://www.youtube.com/watch?v=JSylL1BoxF0"],
       ["Aronia", 100, "https://www.youtube.com/watch?v=SXTAoR0XSVk"],
-      ["Zodiac", 56, ""]
+      ["ATOMIC CANNON", 100, "https://www.youtube.com/watch?v=A3D-oeXqDek"]
     ],
     "20": [
       "Coheton",
       ["Shukketsu", 95, "https://www.youtube.com/watch?v=41JVUvw2w8Y"],
       ["Crimson Planet", 100, "https://www.youtube.com/watch?v=B_KsTmOcmAo"],
-      ["Fragile", 61, ""],
       ["Aronia", 100, "https://www.youtube.com/watch?v=2n-EA-BmazU"],
+      ["Fragile", 61, ""],
       ["ATOMIC CANNON", 100, "https://www.youtube.com/watch?v=gUsHu2LSULo"],
       ["Shutdown", 100, "https://www.youtube.com/watch?v=bHLZo6rwboI"]
     ],
@@ -273,8 +273,8 @@
     "31": [
       "Stilius",
       ["Cognition", 100, "https://www.youtube.com/watch?v=QcIZOHwaZio"],
-      ["Aerial Gleam", 56, "https://www.youtube.com/watch?v=sM_fIPZ10_E"],
       ["Knights of Thunder", 100, "https://www.youtube.com/watch?v=carueG6_MGU"],
+      ["Aerial Gleam", 56, "https://www.youtube.com/watch?v=sM_fIPZ10_E"],
       ["Fog", 100, "https://www.youtube.com/watch?v=uxYgq1HeoGw"],
       ["The Yandere", 100, "https://www.youtube.com/watch?v=F_4QBIg2fYg"],
       ["Aquatic Auroras", 100, "https://www.youtube.com/watch?v=pRO8CVTBPUU"]
@@ -304,7 +304,7 @@
       ["Cognition", 100, "https://www.youtube.com/watch?v=tw9AmjlUY6M"],
       ["Knights of Thunder", 100, "https://www.youtube.com/watch?v=2VcdmT15AK0"],
       ["Molten Core", 100, "https://www.youtube.com/watch?v=I5qhfyCcKG0"],
-      ["ConClusion", 55, "https://www.youtube.com/watch?v=mb9h9Q7WgPk"]
+      ["Chromatic Haze", 100, "https://www.youtube.com/watch?v=KVxNh7p2IPc"]
     ],
     "35": [
       "CosmoReator",
@@ -378,13 +378,13 @@
     "43": [
       "bemj80",
       ["Oblivion", 100, "https://www.youtube.com/watch?v=AXw1I3UJe6E"],
-      ["Trueffet", 74, "https://www.youtube.com/watch?v=6cRn5Uk9gI0"],
-      ["Cognition", 100, "https://www.youtube.com/watch?v=J3czjuBZOeU"]
+      ["Cognition", 100, "https://www.youtube.com/watch?v=J3czjuBZOeU"],
+      ["Trueffet", 74, "https://www.youtube.com/watch?v=6cRn5Uk9gI0"]
     ],
     "44": [
       "DashY",
-      ["Fragile", 61, ""],
       ["Aronia", 100, "https://www.youtube.com/watch?v=_xqB5oxeX4U"],
+      ["Fragile", 61, ""],
       ["Arctic Lights", 100, "https://www.youtube.com/watch?v=eBPNEqxvylY"],
       ["Hyper Paracosm", 100, "https://www.youtube.com/watch?v=XEZpwELytAE"],
       ["Devil Vortex", 100, "https://www.youtube.com/watch?v=i4lr2g3GYXQ"],
@@ -481,8 +481,8 @@
       ["Sonic Wave Rebirth", 100, "https://www.youtube.com/watch?v=ob5J9va0nxQ"],
       ["Sonic Wave", 100, "https://www.youtube.com/watch?v=niJJ3AVhNh8"],
       ["Friday Vortex", 100, "https://www.youtube.com/watch?v=ourX3SpOq08"],
-      ["Cold Sweat", 61, "https://www.youtube.com/watch?v=227GdGObLHw"],
-      ["Generic Wave", 100, "https://www.youtube.com/watch?v=Ny3Zdn08qlQ"]
+      ["Generic Wave", 100, "https://www.youtube.com/watch?v=Ny3Zdn08qlQ"],
+      ["Cold Sweat", 61, "https://www.youtube.com/watch?v=227GdGObLHw"]
     ],
     "56": [
       "Alkaline",
@@ -616,8 +616,8 @@
       ["xo", 100, "https://www.youtube.com/watch?v=eXbAmu84Cmk"],
       ["Budding Roses", 100, "https://www.youtube.com/watch?v=-roIdFSAi-U"],
       ["Diamond Disco", 100, "https://www.youtube.com/watch?v=D1hG1DVbJPk"],
-      ["Bloodlust", 60, "https://www.youtube.com/watch?v=UZRi8KgiYE4"],
-      ["Retention Rush", 100, "https://www.youtube.com/watch?v=-WEznfHjq2k"]
+      ["Retention Rush", 100, "https://www.youtube.com/watch?v=-WEznfHjq2k"],
+      ["Bloodlust", 60, "https://www.youtube.com/watch?v=UZRi8KgiYE4"]
     ],
     "72": [
       "SeaWolfMikes",
@@ -668,8 +668,8 @@
       "Demonbeater17",
       ["Cold Sweat", 100, "https://www.youtube.com/watch?v=hS9FXUeHP1A"],
       ["Wasureta", 100, "https://www.youtube.com/watch?v=Pn_kp81k7U8"],
-      ["qoUEO", 42, "https://www.youtube.com/watch?v=p6cwNk2SIVg"],
       ["Requiem", 100, "https://www.youtube.com/watch?v=ryGCCF2lKeA"],
+      ["qoUEO", 42, "https://www.youtube.com/watch?v=p6cwNk2SIVg"],
       ["untitled unmastered", 76, ""],
       ["Black Blizzard", 100, "https://www.youtube.com/watch?v=mGKB9tVcv4k"]
     ],
@@ -728,9 +728,9 @@
     ],
     "85": [
       "paranoia",
-      ["Lithium", 61, "https://www.youtube.com/watch?v=BLBJPQwGYhg"],
       ["X84", 100, "https://www.youtube.com/watch?v=8znXT_8sBo4"],
       ["Ghoul", 100, "https://www.youtube.com/watch?v=2eKLL1KHTG8"],
+      ["Lithium", 61, "https://www.youtube.com/watch?v=BLBJPQwGYhg"],
       ["Retention Rush", 100, "https://www.youtube.com/watch?v=-vXKGflAoYo"],
       ["aether", 100, "https://www.youtube.com/watch?v=fa1oA0lnrOA"],
       ["IMAPHONE", 100, "https://www.youtube.com/watch?v=me7rMQhibuA"]
