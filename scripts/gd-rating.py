@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
-"""Рейтинг по геометрическому среднему 6 лучших записей (меньше = лучше).
-100% = h (место уровня); иначе f = h*a*(T/c)^(ln(b/a)/ln(T/t)), T и t из levels_tp.json (только с GitHub).
+"""Рейтинг по степенному среднему (степень -1/3) 6 лучших записей (меньше = лучше).
+100% = h (место уровня); иначе f = h*a*(T/c)^(ln(b/a)/ln(T/t)), a = 2, b = 3 + 8/sqrt(h), T и t из levels_tp.json (только с GitHub).
 Источники: глобал (всегда), pointercrate, другие листы из реестра (сейчас wml), my_extras.
 
   gd-rating.py --src pointercrate,wml --out gdr_gl_pc_wml.txt --waiting     (sync-extras)
@@ -32,7 +32,9 @@ DL = "https://api.demonlist.org/"
 PC = "https://pointercrate.com/api/"
 RAW = "https://raw.githubusercontent.com/gl-ext/gl-ext/main/"
 OTHER = "other_lists"  # блок аккаунтов человека на других листах в links.json
-A, B = 2, 4
+A = 2                    # стоимость записи на T% равна h*A
+B0, B1 = 3, 8            # b = B0 + B1/sqrt(h): стоимость записи на t% равна h*b (h - место уровня)
+MEAN_POWER = -1 / 3      # степень среднего степенного по N лучшим записям
 N = 6                    # сколько лучших записей берём
 CAP = 300.0              # стоимость записи строго меньше этого значения; недостающие добираются им
 CAP_PLACE = 300.0        # проверяем уровни выше этого места (само место не берётся)
@@ -106,11 +108,13 @@ def score(h, c, T, t):
         return h
     if not (t < T) or c < t or c <= 0:
         return None
-    return h * A * (T / c) ** (math.log(B / A) / math.log(T / t))
+    b = B0 + B1 / math.sqrt(h)
+    return h * A * (T / c) ** (math.log(b / A) / math.log(T / t))
 
 
-def geo_mean(values):
-    return math.exp(sum(math.log(x) for x in values) / len(values))
+def power_mean(values, p=MEAN_POWER):
+    """Среднее степенное степени p (p = -1/3): (сумма x^p / n)^(1/p). Все x > 0."""
+    return (sum(x ** p for x in values) / len(values)) ** (1 / p)
 
 
 # ---------- файлы репозитория ----------
@@ -895,7 +899,7 @@ def save_waiting(meta, best_by, info, result, canon_id, removals, owner_of):
         """Очки человека по набору его лучших записей: как в result (топ-N, недостающие добираются cap)."""
         fs = [r[0] for r in top_of(best)]
         fs += [CAP] * (N - len(fs))
-        return geo_mean(fs)
+        return power_mean(fs)
 
     by_person = {}  # главный ID человека -> {ID аккаунта глобала: [(ID уровня, процент, видео)]}
     for lvl_id, recs in waiting_raw.items():
@@ -1205,7 +1209,7 @@ def main():
             top.append({"level": "-", "place": None, "percent": None, "f": CAP, "special": False})
         name, country = info[uid]
         name = f"{name}{L.tag_of(uid)}"  # человека нет в глобале: помечаем, откуда он ([PC], [WML], ...)
-        result.append({"id": uid, "name": name, "country": country, "score": geo_mean([r["f"] for r in top]), "records": top})
+        result.append({"id": uid, "name": name, "country": country, "score": power_mean([r["f"] for r in top]), "records": top})
 
     result.sort(key=lambda r: r["score"])
     for i, r in enumerate(result, 1):
@@ -1224,4 +1228,3 @@ def main():
 
 
 main()
-
