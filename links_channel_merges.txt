@@ -1626,3 +1626,12 @@
     общие каналы: https://www.youtube.com/@gmdzeroxreal
     поглощено: pc67006 (gmdzerox), аккаунты: {'pointercrate': [67006]}
 
+===== 2026-12-06 19:24:44 UTC: склеено групп 2, поглощено записей 2 =====
+СКЛЕЕНО В 50133 (gdaidenn)
+    общие каналы: https://www.youtube.com/@gdaidenn
+    поглощено: pc71720 (gdaidenn), аккаунты: {'pointercrate': [71720], 'coreboard': ['main:3021']}
+
+СКЛЕЕНО В 66067 (Pxlishgmd)
+    общие каналы: https://www.youtube.com/@Pxlish
+    поглощено: pc62368 (Pxlish), аккаунты: {'pointercrate': [62368], 'coreboard': ['main:843']}
+
