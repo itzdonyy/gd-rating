@@ -4,8 +4,8 @@
       "Zoink",
       ["GRIEF", 100, "https://www.youtube.com/watch?v=u9VhabpSs44"],
       ["Artemis 13", 100, "https://www.youtube.com/watch?v=FgjOM0ef1N8"],
+      ["Heliopolis", 80, ""],
       ["Society", 100, "https://www.youtube.com/watch?v=PU1MhluMrEI"],
-      ["Heliopolis", 69, ""],
       ["Thinking Space II", 100, "https://www.youtube.com/watch?v=CELNmHwln_c"],
       ["Amethyst", 100, "https://www.youtube.com/watch?v=x3Sof3yGJ5Y"]
     ],
@@ -121,10 +121,10 @@
       "weyolll3",
       ["Tidal Wave", 100, "https://www.youtube.com/watch?v=V4RiH7Jwgf8"],
       ["Antarctic Lights", 100, "https://www.youtube.com/watch?v=Z1snChQCzX4"],
+      ["The Bloop", 100, ""],
       ["Subsuming Vortex", 100, "https://www.youtube.com/watch?v=oso6-DfDdN0"],
       ["Ultra Paracosm", 100, "https://www.youtube.com/watch?v=a8dMZWL8FVg"],
-      ["Avernus", 100, "https://www.youtube.com/watch?v=e4D9jIV68HU"],
-      ["Spectre", 100, "https://www.youtube.com/watch?v=1ozophj8epk"]
+      ["Avernus", 100, "https://www.youtube.com/watch?v=e4D9jIV68HU"]
     ],
     "15": [
       "zLevii",
@@ -1188,8 +1188,8 @@
     ],
     "133": [
       "lua",
+      ["Quanteuse processing", 100, ""],
       ["Ultra Paracosm", 100, "https://www.youtube.com/watch?v=bCG6pUFx-Gs"],
-      ["Quanteuse processing", 89, "https://www.youtube.com/watch?v=FydEPWMIK8A"],
       ["Slaughterhouse", 100, "https://www.youtube.com/watch?v=1B0ZfLST97o"],
       ["poocubed", 100, "https://www.youtube.com/watch?v=CJqQiQa8sXg"],
       ["Fracture", 100, "https://www.youtube.com/watch?v=QwoR6DKkn0I"],
@@ -9403,7 +9403,7 @@
     ],
     "1061": [
       "fgoi",
-      ["poocubed", 100, ""],
+      ["poocubed", 100, "https://www.youtube.com/watch?v=BxqodOjlJBs"],
       ["Edge of Destiny", 100, "https://www.youtube.com/watch?v=l-a43ZRDzQs"],
       ["Tartarus", 100, "https://www.youtube.com/watch?v=cfZHIqnyoLQ"],
       ["The Golden", 100, "https://www.youtube.com/watch?v=kv28ZprQ0Ks"],
