@@ -10,8 +10,8 @@ place, T и t берутся из mobile/levels_mobile.json (его делает
   игрок  - ID его аккаунта на WML (одно число на человека, ник может меняться);
   уровень - число из levels_mobile.json (1, 2, 3...).
 mobile/coreboard_id_map.json (ID на CoreBoard -> ник и WML-ID) этот скрипт ведёт сам, ТОЛЬКО для тех, кто есть в cbd.txt (--check-cbd): ник как на
-CoreBoard, gdr_id = ID аккаунта на WML. Пропавших из cbd он убирает. Ники, которые на WML написаны иначе, дописываются руками прямо
-в карту: {"любой номер": {"nick": "ник на CoreBoard", "gdr_id": "WML-ID"}} (без номера впиши любой свободный). Без cbd.txt файл не меняется.
+CoreBoard, gdr_id = ID аккаунта на WML. Пропавших из cbd он убирает. WML-ID игрока берётся из links.json
+(https://raw.githubusercontent.com/ksojeweu/gd-rating/refs/heads/main/links.json): other_lists.coreboard.mobile.id = ID CoreBoard, other_lists.wml = WML-ID. Без cbd.txt файл не меняется.
 Названия уровней, которые на WML отличаются от CoreBoard, задаются в mobile/level_aliases.json:
   {"название на WML": "название на CoreBoard"}.
 
@@ -44,6 +44,7 @@ import lists_core as L  # noqa: E402
 import wml as site  # noqa: E402
 
 A, B = 2, 4
+LINKS_URL = "https://raw.githubusercontent.com/ksojeweu/gd-rating/refs/heads/main/links.json"
 FLAG_RE = re.compile(r"^(?:[\U0001F1E6-\U0001F1FF]{2}|[\U0001F3F3\U0001F3F4]\uFE0F?)\s*")
 
 ap = argparse.ArgumentParser(description="Рейтинг мобильной доски по WML")
@@ -55,6 +56,7 @@ ap.add_argument("--list-conc", type=int, default=3, help="сколько стр�
 ap.add_argument("--list-ttl", type=int, default=7 * 86400, help="не используется (страницы уровней считаются свежими 15 минут)")
 ap.add_argument("--extras", default=str(DATA / "my_extras.json"), help="my_extras.json: записи CoreBoard, которых нет на WML; идут в gdr_full.*")
 ap.add_argument("--check-cbd", default="", help="файл cbd.txt: сверить наши очки с очками CoreBoard")
+ap.add_argument("--links", default=LINKS_URL, help="links.json расширения (URL или путь к файлу): по нему ID мобильного CoreBoard -> WML-ID")
 ap.add_argument("--out-dir", default=str(HERE), help="куда писать gdr.txt и остальное (по умолчанию scripts/)")
 args = ap.parse_args()
 N = args.n
@@ -87,6 +89,50 @@ def read_json(path, default):
         return json.loads(Path(path).read_text("utf-8"))
     except (OSError, ValueError):
         return default
+
+
+def load_links(source):
+    """links.json: {"<глобал-ID>": {"other_lists": {"wml": [WML-ID], "coreboard": {"mobile": {"id": ID CoreBoard, "nick": ...}}}}}.
+    Возвращает {ID мобильного CoreBoard: WML-ID}. Не скачался и нет файла: пустой словарь (карта тогда держится на прежних парах)."""
+    text = None
+    if source and Path(source).exists():
+        text = Path(source).read_text("utf-8")
+    elif source:
+        import time
+        import urllib.request
+        for attempt in range(1, 4):
+            try:
+                req = urllib.request.Request(source, headers={"User-Agent": "Mozilla/5.0"})
+                with urllib.request.urlopen(req, timeout=30) as resp:
+                    text = resp.read().decode("utf-8")
+                break
+            except Exception as error:  # noqa: BLE001
+                print(f"  links.json: попытка {attempt}/3 не удалась ({error})")
+                time.sleep(2 * attempt)
+    try:
+        raw = json.loads(text) if text else None
+    except ValueError as error:
+        print(f"  links.json: не разобрался ({error})")
+        raw = None
+    if not isinstance(raw, dict):
+        print("  ВНИМАНИЕ: links.json недоступен, WML-ID берутся из прежней карты и по нику")
+        return {}
+    out, clash = {}, []
+    for gid, entry in raw.items():
+        ol = (entry.get("other_lists") if isinstance(entry, dict) else None) or {}
+        mob = ((ol.get("coreboard") or {}).get("mobile") or {}).get("id")
+        wml = [str(w).strip() for w in (ol.get("wml") or []) if str(w).strip()]
+        if mob is None or not str(mob).strip().isdigit() or not wml:
+            continue
+        mob = str(mob).strip()
+        if mob in out and out[mob] != wml[0]:
+            clash.append(f"ID CoreBoard {mob}: WML {out[mob]} и {wml[0]} (глобал {gid})")
+            continue
+        out[mob] = wml[0]
+    print(f"links.json: игроков с мобильным CoreBoard и WML: {len(out)}")
+    for c in clash[:5]:
+        print("  ВНИМАНИЕ: один ID CoreBoard у разных WML-аккаунтов, взят первый: " + c)
+    return out
 
 
 # ---------- уровни ----------
@@ -167,7 +213,8 @@ if unresolved:
 
 # ---------- coreboard_id_map.json: {ID на CoreBoard: {"nick": ник, "gdr_id": ID аккаунта на WML}} ----------
 # Это единственный файл с ID игроков (ids_mobile.json больше нет). Ник берётся как на CoreBoard (из cbd.txt), gdr_id = WML-ID.
-# Уже записанная в карте пара ник -> WML-ID главнее (так можно поправить руками). Новые ники из cbd ищутся среди игроков WML.
+# WML-ID берётся из links.json расширения (--links): coreboard.mobile.id там = ID игрока на CoreBoard, other_lists.wml = WML-ID.
+# Нет игрока в links.json: прежняя пара из этой карты, и только потом поиск по нику среди игроков WML. Поправить пару = поправить links.json.
 # Ключ карты = ID игрока на CoreBoard (его пишет в [скобках] cbd.txt coreboard-parse.py из ссылок вида /player/123). ID есть у каждого
 # игрока cbd; gdr_id пустой, пока на WML не нашёлся. Если игрок сменил ник, а ID тот же, WML-ID переходит к нему по ID.
 # Выпавшие из cbd убираются. Если в строке cbd.txt вдруг нет ID, игрок получает свой номер после самого большого (запасной вариант).
@@ -191,60 +238,69 @@ if args.check_cbd and Path(args.check_cbd).exists():
 if not cbd_nicks:
     print("coreboard_id_map.json: cbd.txt не передан или пустой (--check-cbd), файл не изменён")
 else:
-    taken, num_by_nick, nums = {}, {}, set()   # нормализованный ник -> WML-ID; ник -> номер в карте; занятые номера
+    links = load_links(args.links)           # ID мобильного CoreBoard -> WML-ID (главный источник)
+    num_by_nick, nums, old_by_num = {}, set(), {}
     for key, row in cur_map.items():
-        if not (isinstance(row, dict) and row.get("nick") and str(key).strip().isdigit()):
+        if not (isinstance(row, dict) and str(key).strip().isdigit()):
             continue
-        nk = levelsearch.normalize(FLAG_RE.sub("", str(row["nick"])))
-        num_by_nick.setdefault(nk, str(key).strip())
-        nums.add(int(str(key).strip()))
+        k = str(key).strip()
+        nums.add(int(k))
+        if row.get("nick"):
+            num_by_nick.setdefault(levelsearch.normalize(FLAG_RE.sub("", str(row["nick"]))), k)
         if row.get("gdr_id"):
-            taken.setdefault(nk, str(row["gdr_id"]).strip())
-    old_nicks = set(num_by_nick)
-    gdr_by_num = {str(k).strip(): str(r["gdr_id"]).strip() for k, r in cur_map.items()
-                  if isinstance(r, dict) and r.get("gdr_id") and str(k).strip().isdigit()}
-    inherited = 0
-    for nk, num in cbd_num.items():          # ник сменился, ID тот же: WML-ID остаётся у игрока
-        if nk not in taken and num in gdr_by_num:
-            taken[nk] = gdr_by_num[num]
-            inherited += 1
-    added, clashes = 0, []
+            old_by_num[k] = str(row["gdr_id"]).strip()
+    # запасной вариант: ник на WML -> WML-ID (только там, где нет ни links.json, ни прежней пары)
+    wml_by_nick = {}
     for aid, pl in sorted(data["players"].items(), key=lambda kv: (kv[1].get("r") is None, kv[1].get("r") or 0)):
-        nick = src.display_nick(pl["n"]) or pl["n"]
-        nk = levelsearch.normalize(nick)
-        if nk not in cbd_nicks:
-            continue
-        if nk not in taken:
-            taken[nk] = str(aid)
-            added += 1
-        elif taken[nk] != str(aid) and nk in old_nicks:
-            clashes.append(f"{nick}: в карте WML-ID {taken[nk]}, на WML ID {aid}")
-    # Ключ = ID CoreBoard из cbd.txt. Нет ID в строке: прежний номер игрока в карте, иначе следующий после самого большого.
+        wml_by_nick.setdefault(levelsearch.normalize(src.display_nick(pl["n"]) or pl["n"]), str(aid))
     all_nums = nums | {int(v) for v in cbd_num.values()}
     next_num = max(all_nums or {0}) + 1
     new_map, no_id = {}, 0
+    how_cnt, changed = {"links.json": 0, "прежняя пара": 0, "ник на WML": 0}, []
     for nk, nick in cbd_nicks.items():
-        num = cbd_num.get(nk) or num_by_nick.get(nk)
+        real = cbd_num.get(nk)                   # ID CoreBoard с сайта
+        num = real or num_by_nick.get(nk)
         if num is None:
             num, next_num, no_id = str(next_num), next_num + 1, no_id + 1
-        new_map[num] = {"nick": nick, "gdr_id": taken.get(nk, "")}
+        old = old_by_num.get(num, "")
+        wid = links.get(real) if real else None
+        if wid:
+            how = "links.json"
+            if old and old != wid:
+                changed.append(f"{nick} (CoreBoard {num}): в карте было WML {old}, links.json даёт {wid}")
+        elif old:
+            wid, how = old, "прежняя пара"
+        else:
+            wid, how = wml_by_nick.get(nk, ""), "ник на WML"
+        if wid:
+            how_cnt[how] += 1
+        new_map[num] = {"nick": nick, "gdr_id": wid}
     new_map = dict(sorted(new_map.items(), key=lambda kv: int(kv[0])))
     removed = len({k for k in map(str, nums) if k not in new_map})
+    dup = {}
+    for num, row in new_map.items():
+        if row["gdr_id"]:
+            dup.setdefault(row["gdr_id"], []).append(f'{row["nick"]} ({num})')
     if new_map != cur_map:
         tmp = map_path.with_suffix(".json.tmp")
         tmp.write_text(json.dumps(new_map, ensure_ascii=False, indent=1) + "\n", "utf-8")
         tmp.replace(map_path)
-    print(f"coreboard_id_map.json: игроков {len(new_map)} (в cbd {len(cbd_nicks)}), WML-ID дописано {added}, по ID при смене ника {inherited}, убрано {removed}")
+    print(f"coreboard_id_map.json: игроков {len(new_map)} (в cbd {len(cbd_nicks)}), WML-ID: "
+          + ", ".join(f"{k} {v}" for k, v in how_cnt.items()) + f", убрано {removed}")
     if no_id:
         print(f"  ВНИМАНИЕ: в cbd.txt нет ID CoreBoard у {no_id} игроков, выданы свои номера (проверь coreboard-parse.py и ссылки на игроков)")
-    missing = [n for k, n in cbd_nicks.items() if k not in taken]
+    missing = [r["nick"] for r in new_map.values() if not r["gdr_id"]]
     if missing:
-        print(f"  в cbd есть, а WML-ID нет (на WML такого ника нет, впиши в карту руками \"gdr_id\"): {len(missing)}, первые 5: "
-              + ", ".join(missing[:5]))
-    if clashes:
-        print(f"  ВНИМАНИЕ: ник уже привязан к другому WML-ID у {len(clashes)} игроков (в карте оставлен прежний), первые 5:")
-        for c in clashes[:5]:
+        print(f"  нет WML-ID (нет в links.json, на WML такого ника нет): {len(missing)}, первые 5: " + ", ".join(missing[:5]))
+    if changed:
+        print(f"  WML-ID заменён по links.json у {len(changed)} игроков, первые 5:")
+        for c in changed[:5]:
             print("    " + c)
+    dups = {w: v for w, v in dup.items() if len(v) > 1}
+    if dups:
+        print(f"  ВНИМАНИЕ: один WML-ID у нескольких игроков CoreBoard: {len(dups)}, первые 5:")
+        for w, v in list(dups.items())[:5]:
+            print(f"    WML {w}: " + ", ".join(v))
 
 # ---------- очки ----------
 def rate(bests):
