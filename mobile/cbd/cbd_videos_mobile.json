@@ -31,8 +31,8 @@
       "Maxister",
       ["The Golden", 100, "https://www.youtube.com/watch?v=jWmCypv7dhU"],
       ["Sonic Wave Infinity", 100, "https://www.youtube.com/watch?v=kkfxBXGxSec"],
+      ["Aerial Gleam", 100, ""],
       ["Trotil", 100, "https://www.youtube.com/watch?v=mThyV12hj1Y"],
-      ["Aerial Gleam", 79, "https://www.youtube.com/watch?v=TxwkyjgLf2c"],
       ["Omega Interface", 100, "https://www.youtube.com/watch?v=D61ejhPqGh0"],
       ["untitled unmastered", 100, "https://www.youtube.com/watch?v=lEgXu3pdEhs"]
     ],
@@ -43,7 +43,7 @@
       ["Time Lapse", 100, ""],
       ["Sky Shredder", 100, "https://www.youtube.com/watch?v=NDEeKaxcGuc"],
       ["shimmer", 100, "https://www.youtube.com/watch?v=YeZoM3jJEqA"],
-      ["The Wonder of You", 55, "https://www.youtube.com/watch?v=yETrGAWrKNM"]
+      ["IRIS", 99, ""]
     ],
     "6": [
       "TopzeraYT",
@@ -202,7 +202,7 @@
       "YPerm",
       ["Gloxinia", 100, "https://www.youtube.com/watch?v=i8h2J7S1jrM"],
       ["Cold Sweat", 100, "https://www.youtube.com/watch?v=-Qv14BECpS8"],
-      ["network", 100, "https://www.youtube.com/watch?v=_uFYC-z4byg"],
+      ["network (VanDerVals)", 100, "https://www.youtube.com/watch?v=_uFYC-z4byg"],
       ["Gracefully", 100, "https://www.youtube.com/watch?v=0Tbv_5tNBmY"],
       ["Fog", 100, "https://www.youtube.com/watch?v=BrrjAltsWyM"],
       ["Loochiverse", 100, "https://www.youtube.com/watch?v=AS-hU3WAHH4"]
@@ -696,7 +696,7 @@
       ["ATOMIC CANNON", 100, "https://www.youtube.com/watch?v=3Q8LI1M7OEg"],
       ["X84", 100, "https://www.youtube.com/watch?v=fTH-nyq69Cs"],
       ["X0", 100, "https://www.youtube.com/watch?v=TtvOj5nqZMs"],
-      ["GONER", 100, ""],
+      ["GONER", 100, "https://www.youtube.com/watch?v=nIxXoegsXWI"],
       ["Kuzureta", 100, "https://www.youtube.com/watch?v=0LjRzgvLjz4"],
       ["Chromatic Haze", 100, "https://www.youtube.com/watch?v=kHi5-cntGGQ"]
     ],
@@ -1586,6 +1586,7 @@
     "212": [
       "extreme_0nly",
       ["Video", 100, "https://www.youtube.com/watch?v=e48TIJOyI_g"],
+      ["Kuzureta", 100, "https://www.youtube.com/watch?v=KoQRzGQatcw"],
       ["Freedom08", 100, "https://www.youtube.com/watch?v=IsQPfY1D3CQ"],
       ["Black Blizzard", 100, "https://www.youtube.com/watch?v=J4LhEst4oig"],
       ["Blade of Justice", 100, "https://www.youtube.com/watch?v=cB3JOpOU-Tk"]
