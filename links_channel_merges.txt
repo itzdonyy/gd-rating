@@ -1635,3 +1635,8 @@
     общие каналы: https://www.youtube.com/@Pxlish
     поглощено: pc62368 (Pxlish), аккаунты: {'pointercrate': [62368], 'coreboard': ['main:843']}
 
+===== 2026-12-07 13:48:40 UTC: склеено групп 1, поглощено записей 1 =====
+СКЛЕЕНО В 19724 (Lampovich)
+    общие каналы: https://www.youtube.com/@ItzLampa
+    поглощено: wml5367 (ItzLampa), аккаунты: {'wml': [5367]}
+
