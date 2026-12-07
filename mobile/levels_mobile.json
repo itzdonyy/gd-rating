@@ -64,7 +64,7 @@
     "Sank": {"place": 62, "name": "Sank", "T": 56.0, "t": 95.0, "wml": 62, "wml_name": "Sank", "gd_id": 112351854},
     "CITRA": {"place": 63, "name": "CITRA", "T": 72.0, "t": 97.0, "wml": 63, "wml_name": "CITRA", "gd_id": 80966089},
     "Sazerix": {"place": 64, "name": "Sazerix", "T": 52.0, "t": 82.0, "wml": 64, "wml_name": "Sazerix", "gd_id": 86787878},
-    "network": {"place": 65, "name": "network", "T": 55.0, "t": 94.0, "wml": 65, "wml_name": "network", "gd_id": 90400834},
+    "network (VanDerVals)": {"place": 65, "name": "network (VanDerVals)", "T": 55.0, "t": 94.0, "wml": 65, "wml_name": "network", "gd_id": 90400834},
     "Spacial Rend": {"place": 66, "name": "Spacial Rend", "T": 55.0, "t": 92.0, "wml": 66, "wml_name": "Spacial Rend", "gd_id": 40292513},
     "Gracefully": {"place": 67, "name": "Gracefully", "T": 58.0, "t": 96.0, "wml": 67, "wml_name": "Gracefully", "gd_id": 88226064},
     "Disordered Stars": {"place": 68, "name": "Disordered Stars", "T": 55.0, "t": 99.0, "wml": 68, "wml_name": "Disordered Stars", "gd_id": 131712402},
