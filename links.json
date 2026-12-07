@@ -76367,46 +76367,6 @@
       ]
     }
   },
-  "7991": {
-    "_name": "Gamemode1H",
-    "other_lists": {
-      "pointercrate": [
-        70987
-      ],
-      "wml": [
-        3529,
-        239,
-        973,
-        1001,
-        1974,
-        2380,
-        2388,
-        2892,
-        3558,
-        5022,
-        5077,
-        5262
-      ],
-      "coreboard": {
-        "mobile": {
-          "id": 204,
-          "nick": "Selina"
-        }
-      }
-    },
-    "channels": {
-      "youtube": [
-        "https://www.youtube.com/@ivan.relme2",
-        "https://www.youtube.com/@Ivan_Mihailick",
-        "https://www.youtube.com/@Diegodasher8",
-        "https://www.youtube.com/@fakefogdplayer",
-        "https://www.youtube.com/@cat_gd",
-        "https://www.youtube.com/@NoverlL",
-        "https://www.youtube.com/@coralinsects",
-        "https://www.youtube.com/@Covararails"
-      ]
-    }
-  },
   "7993": {
     "_name": "chiokunn",
     "other_lists": {
