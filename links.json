@@ -9667,10 +9667,16 @@
       "pointercrate": [
         55961
       ],
-      "wml": [],
+      "wml": [
+        5572
+      ],
       "coreboard": {
         "main": {
           "id": 1140,
+          "nick": "ksojeweu"
+        },
+        "mobile": {
+          "id": 248,
           "nick": "ksojeweu"
         }
       }
@@ -174708,6 +174714,11 @@
       "pointercrate": [],
       "wml": [],
       "coreboard": {}
+    },
+    "channels": {
+      "youtube": [
+        "https://www.youtube.com/@crQssf1x"
+      ]
     }
   },
   "46172": {
@@ -431279,6 +431290,11 @@
       ],
       "coreboard": {},
       "wml": []
+    },
+    "channels": {
+      "youtube": [
+        "https://www.youtube.com/@Berbest_ok"
+      ]
     }
   },
   "pc73617": {
@@ -434307,6 +434323,81 @@
     "other_lists": {
       "pointercrate": [
         73714
+      ],
+      "coreboard": {},
+      "wml": []
+    }
+  },
+  "253": {
+    "_name": "fallaq",
+    "other_lists": {
+      "pointercrate": [],
+      "coreboard": {},
+      "wml": []
+    },
+    "channels": {
+      "youtube": [
+        "https://www.youtube.com/@f4llaq"
+      ]
+    }
+  },
+  "31355": {
+    "_name": "kostya73k",
+    "other_lists": {
+      "pointercrate": [],
+      "coreboard": {},
+      "wml": []
+    },
+    "channels": {
+      "youtube": [
+        "https://www.youtube.com/@Kryvex-g2p"
+      ]
+    }
+  },
+  "64900": {
+    "_name": "proffez",
+    "other_lists": {
+      "pointercrate": [],
+      "coreboard": {},
+      "wml": []
+    },
+    "channels": {
+      "youtube": [
+        "https://www.youtube.com/@ProFFez"
+      ]
+    }
+  },
+  "64909": {
+    "_name": "Vizzitka",
+    "other_lists": {
+      "pointercrate": [],
+      "coreboard": {},
+      "wml": []
+    },
+    "channels": {
+      "youtube": [
+        "https://www.youtube.com/@Vizzitka89"
+      ]
+    }
+  },
+  "64931": {
+    "_name": "nemesisprime24",
+    "other_lists": {
+      "pointercrate": [],
+      "coreboard": {},
+      "wml": []
+    },
+    "channels": {
+      "youtube": [
+        "https://www.youtube.com/@Polar1s_SP0607"
+      ]
+    }
+  },
+  "pc73715": {
+    "_name": "leyvora",
+    "other_lists": {
+      "pointercrate": [
+        73715
       ],
       "coreboard": {},
       "wml": []
