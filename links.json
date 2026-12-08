@@ -434402,5 +434402,45 @@
       "coreboard": {},
       "wml": []
     }
+  },
+  "pc73716": {
+    "_name": "NotBouncer",
+    "other_lists": {
+      "pointercrate": [
+        73716
+      ],
+      "coreboard": {},
+      "wml": []
+    }
+  },
+  "pc73717": {
+    "_name": "PalicoGG",
+    "other_lists": {
+      "pointercrate": [
+        73717
+      ],
+      "coreboard": {},
+      "wml": []
+    }
+  },
+  "pc73718": {
+    "_name": "Synchronized",
+    "other_lists": {
+      "pointercrate": [
+        73718
+      ],
+      "coreboard": {},
+      "wml": []
+    }
+  },
+  "pc73719": {
+    "_name": "Mörskä",
+    "other_lists": {
+      "pointercrate": [
+        73719
+      ],
+      "coreboard": {},
+      "wml": []
+    }
   }
 }
