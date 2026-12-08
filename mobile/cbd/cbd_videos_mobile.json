@@ -1288,7 +1288,8 @@
       "BENeNsik",
       ["ADOMANIA", 100, "https://www.youtube.com/watch?v=C7Gu5R-jkwE"],
       ["Quantum Processing", 100, "https://www.youtube.com/watch?v=JwIRSPQO8aA"],
-      ["Autumn", 100, "https://www.youtube.com/watch?v=n3ZhuLhkV2c"]
+      ["Autumn", 100, "https://www.youtube.com/watch?v=n3ZhuLhkV2c"],
+      ["Ouroboros Startpos 2", 100, ""]
     ],
     "161": [
       "Lotus",
@@ -1742,6 +1743,10 @@
     "247": [
       "dolphyx",
       ["Cold Sweat", 100, "https://www.youtube.com/watch?v=y-jZJv_U2MQ"]
+    ],
+    "248": [
+      "ksojeweu",
+      ["Lithium", 57, "https://www.youtube.com/watch?v=8vpm4uA8XcY"]
     ]
   }
 }
