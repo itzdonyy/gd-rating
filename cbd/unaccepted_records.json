@@ -1,6 +1,11 @@
 {
   "full_in_global": {
-    "over_month": {"users": {}},
+    "over_month": {"users": {
+      "2372": [
+        "GD_kid",
+        ["Shukketsu", 100, "https://www.youtube.com/watch?v=7U8HI2J1INc", "2026-06-18 (172 дн.)", "дата видео"]
+      ]
+    }},
     "under_month": {"users": {
       "1104": [
         "vaflya",
@@ -8,7 +13,7 @@
       ],
       "321": [
         "lovemycorpse",
-        ["Acheron", 100, "https://www.youtube.com/watch?v=x0t7CNA-TlM", "2026-11-09 (27 дн.)", "дата видео"]
+        ["Acheron", 100, "https://www.youtube.com/watch?v=x0t7CNA-TlM", "2026-11-09 (28 дн.)", "дата видео"]
       ],
       "1921": [
         "Kiruu",
@@ -48,7 +53,7 @@
       ],
       "451": [
         "pohgii",
-        ["Avernus", 57, "https://www.youtube.com/watch?v=6eEPFRl6M2k", "2025-02-19 (655 дн.)", "дата видео"]
+        ["Avernus", 57, "https://www.youtube.com/watch?v=6eEPFRl6M2k", "2025-02-19 (656 дн.)", "дата видео"]
       ],
       "225": [
         "Adri420",
@@ -78,7 +83,7 @@
       ],
       "481": [
         "sunix.",
-        ["Acheron", 76, "https://www.youtube.com/watch?v=2fqglOGANIk", "2025-05-31 (555 дн.)", "дата видео"]
+        ["Acheron", 76, "https://www.youtube.com/watch?v=2fqglOGANIk", "2025-05-31 (556 дн.)", "дата видео"]
       ],
       "57": [
         "Whizkid05",
@@ -109,8 +114,8 @@
       "98": [
         "dewbbs",
         ["Silent clubstep", 72, "https://www.youtube.com/watch?v=ZgXFWc4E35c", "2025-10-19 (414 дн.)", "дата видео"],
-        ["Sakupen circles (Nick24)", 66, "https://www.youtube.com/watch?v=tSdyc2OeKzo", "2026-02-22 (288 дн.)", "дата уровня"],
-        ["Ashley Wave Trials", 77, "https://www.youtube.com/watch?v=wYLs1iGyLYI&t=2s", "2026-06-02 (188 дн.)", "дата уровня"]
+        ["Sakupen circles (Nick24)", 66, "https://www.youtube.com/watch?v=tSdyc2OeKzo", "2026-02-22 (289 дн.)", "дата уровня"],
+        ["Ashley Wave Trials", 77, "https://www.youtube.com/watch?v=wYLs1iGyLYI&t=2s", "2026-06-02 (189 дн.)", "дата уровня"]
       ],
       "675": [
         "dmsens",
@@ -122,7 +127,7 @@
       ],
       "306": [
         "seels",
-        ["Subsuming Vortex", 80, "https://www.youtube.com/watch?v=879SGPBhSNI", "2025-12-14 (357 дн.)", "дата уровня"]
+        ["Subsuming Vortex", 80, "https://www.youtube.com/watch?v=879SGPBhSNI", "2025-12-14 (358 дн.)", "дата уровня"]
       ],
       "1196": [
         "R",
@@ -142,7 +147,7 @@
       ],
       "728": [
         "fiumba",
-        ["Defeated Circles", 45, "https://www.youtube.com/watch?v=oC1T_FITNIA", "2026-02-17 (293 дн.)", "дата видео"]
+        ["Defeated Circles", 45, "https://www.youtube.com/watch?v=oC1T_FITNIA", "2026-02-17 (294 дн.)", "дата видео"]
       ],
       "1078": [
         "vatkad",
@@ -151,16 +156,16 @@
       ],
       "1003": [
         "cardy",
-        ["Sakupen circles (Nick24)", 66, "https://www.youtube.com/watch?v=zI6ZZrubenQ", "2026-02-22 (288 дн.)", "дата уровня"]
+        ["Sakupen circles (Nick24)", 66, "https://www.youtube.com/watch?v=zI6ZZrubenQ", "2026-02-22 (289 дн.)", "дата уровня"]
       ],
       "172": [
         "Tihra",
-        ["Sakupen circles (Nick24)", 66, "https://www.youtube.com/watch?v=jINEjpIEC8o", "2026-02-26 (283 дн.)", "дата видео"],
+        ["Sakupen circles (Nick24)", 66, "https://www.youtube.com/watch?v=jINEjpIEC8o", "2026-02-26 (284 дн.)", "дата видео"],
         ["Silent clubstep", 76, "https://www.youtube.com/watch?v=igl_t8-2jiU", "2026-09-12 (86 дн.)", "дата видео"]
       ],
       "1085": [
         "enthu",
-        ["Acheron", 62, "https://youtu.be/sd4MTa9eONs", "2026-02-28 (282 дн.)", "дата видео"]
+        ["Acheron", 62, "https://youtu.be/sd4MTa9eONs", "2026-02-28 (283 дн.)", "дата видео"]
       ],
       "385": [
         "Deez",
@@ -180,7 +185,7 @@
       ],
       "308": [
         "АБУБУБАБУДЖАК",
-        ["Slaughterhouse", 95, "https://www.youtube.com/watch?v=6svI0H-jP98", "2026-05-03 (217 дн.)", "дата видео"]
+        ["Slaughterhouse", 95, "https://www.youtube.com/watch?v=6svI0H-jP98", "2026-05-03 (218 дн.)", "дата видео"]
       ],
       "219": [
         "LOL123",
@@ -192,7 +197,7 @@
       ],
       "674": [
         "zontex",
-        ["Sevvend Clubstep", 89, "https://www.youtube.com/watch?v=ZyFoisX2n-Y", "2026-06-05 (184 дн.)", "дата видео"]
+        ["Sevvend Clubstep", 89, "https://www.youtube.com/watch?v=ZyFoisX2n-Y", "2026-06-05 (185 дн.)", "дата видео"]
       ],
       "869": [
         "mrekk",
@@ -220,7 +225,7 @@
       ],
       "182": [
         "Sm1leX",
-        ["Silent clubstep", 62, "https://www.youtube.com/watch?v=TnB7o1g2mIs", "2026-07-04 (155 дн.)", "дата видео"]
+        ["Silent clubstep", 62, "https://www.youtube.com/watch?v=TnB7o1g2mIs", "2026-07-04 (156 дн.)", "дата видео"]
       ],
       "540": [
         "lsdlsdlsdlsd",
@@ -228,7 +233,7 @@
       ],
       "102": [
         "Slaylarius",
-        ["Nullscapes", 63, "https://www.youtube.com/watch?v=nQxTYmhUAHI", "2026-07-25 (134 дн.)", "дата видео"]
+        ["Nullscapes", 63, "https://www.youtube.com/watch?v=nQxTYmhUAHI", "2026-07-25 (135 дн.)", "дата видео"]
       ],
       "262": [
         "Rodmentor",
@@ -248,7 +253,7 @@
       ],
       "31": [
         "Cursed",
-        ["Thinking Space II", 71, "https://www.youtube.com/watch?v=H83uOfkd2RQ", "2026-08-03 (125 дн.)", "дата видео"]
+        ["Thinking Space II", 71, "https://www.youtube.com/watch?v=H83uOfkd2RQ", "2026-08-03 (126 дн.)", "дата видео"]
       ],
       "423": [
         "WozertWW",
@@ -256,23 +261,23 @@
       ],
       "811": [
         "strderrr",
-        ["Slaughterhouse", 93, "https://www.youtube.com/watch?v=ItYf3OT-19Q", "2026-08-16 (113 дн.)", "дата видео"]
+        ["Slaughterhouse", 93, "https://www.youtube.com/watch?v=ItYf3OT-19Q", "2026-08-16 (114 дн.)", "дата видео"]
       ],
       "591": [
         "FinnyP515",
-        ["Slaughterhouse", 93, "https://www.youtube.com/watch?v=GLlAkftd33k", "2026-08-16 (112 дн.)", "дата видео"]
+        ["Slaughterhouse", 93, "https://www.youtube.com/watch?v=GLlAkftd33k", "2026-08-16 (113 дн.)", "дата видео"]
       ],
       "586": [
         "Syzygy",
-        ["Snowbound", 82, "https://www.youtube.com/watch?v=fmqZ1yh4kz8", "2026-08-19 (109 дн.)", "дата видео"]
+        ["Snowbound", 82, "https://www.youtube.com/watch?v=fmqZ1yh4kz8", "2026-08-19 (110 дн.)", "дата видео"]
       ],
       "270": [
         "TrollFaceGaming",
-        ["Silent clubstep", 76, "https://www.youtube.com/watch?v=2nusDqCeQms", "2026-08-20 (109 дн.)", "дата видео"]
+        ["Silent clubstep", 76, "https://www.youtube.com/watch?v=2nusDqCeQms", "2026-08-20 (110 дн.)", "дата видео"]
       ],
       "479": [
         "Anro",
-        ["Nullscapes", 57, "https://www.youtube.com/watch?v=hc55r9jCaRs", "2026-08-21 (107 дн.)", "дата видео"]
+        ["Nullscapes", 57, "https://www.youtube.com/watch?v=hc55r9jCaRs", "2026-08-21 (108 дн.)", "дата видео"]
       ],
       "951": [
         "WhiteCaten",
@@ -289,8 +294,8 @@
       ],
       "422": [
         "nikabri",
-        ["Acheron", 83, "https://www.youtube.com/watch?v=I00QOxUu8DU", "2026-09-09 (88 дн.)", "дата видео"],
-        ["Slaughterhouse", 75, "https://www.youtube.com/watch?v=YfmSlzAkTJo", "2026-11-04 (32 дн.)", "дата видео"]
+        ["Acheron", 83, "https://www.youtube.com/watch?v=I00QOxUu8DU", "2026-09-09 (89 дн.)", "дата видео"],
+        ["Slaughterhouse", 75, "https://www.youtube.com/watch?v=YfmSlzAkTJo", "2026-11-04 (33 дн.)", "дата видео"]
       ],
       "334": [
         "stylez",
@@ -302,7 +307,7 @@
       ],
       "902": [
         "metis",
-        ["Abyss of Darkness", 89, "https://www.youtube.com/watch?v=hUgu_UT6TNY", "2026-09-15 (82 дн.)", "дата видео"]
+        ["Abyss of Darkness", 89, "https://www.youtube.com/watch?v=hUgu_UT6TNY", "2026-09-15 (83 дн.)", "дата видео"]
       ],
       "577": [
         "Maihem",
@@ -310,11 +315,11 @@
       ],
       "436": [
         "unwill",
-        ["Slaughterhouse", 93, "https://www.youtube.com/watch?v=ZVwpe-a5lhc", "2026-09-23 (75 дн.)", "дата видео"]
+        ["Slaughterhouse", 93, "https://www.youtube.com/watch?v=ZVwpe-a5lhc", "2026-09-23 (76 дн.)", "дата видео"]
       ],
       "44": [
         "DeividG",
-        ["Thinking Space II", 77, "https://www.youtube.com/watch?v=_YUBSubzGOU", "2026-09-23 (74 дн.)", "дата видео"]
+        ["Thinking Space II", 77, "https://www.youtube.com/watch?v=_YUBSubzGOU", "2026-09-23 (75 дн.)", "дата видео"]
       ],
       "1146": [
         "Kitgd",
@@ -322,7 +327,7 @@
       ],
       "569": [
         "untise",
-        ["Slaughterhouse", 90, "https://www.youtube.com/watch?v=s2N2XwFEtY0", "2026-09-24 (73 дн.)", "дата видео"]
+        ["Slaughterhouse", 90, "https://www.youtube.com/watch?v=s2N2XwFEtY0", "2026-09-24 (74 дн.)", "дата видео"]
       ],
       "1262": [
         "Noobikgd",
@@ -338,16 +343,16 @@
       ],
       "520": [
         "Hellcat",
-        ["poocubed", 92, "https://www.youtube.com/watch?v=MU7-Ma9rxh4", "2026-10-05 (62 дн.)", "дата видео"]
+        ["poocubed", 92, "https://www.youtube.com/watch?v=MU7-Ma9rxh4", "2026-10-05 (63 дн.)", "дата видео"]
       ],
       "7": [
         "SerVax",
-        ["Green Bullet", 91, "https://www.youtube.com/live/srZeJx2DYBE?si=uQ98_yKWUMaJcHm0&t=6199", "2026-10-08 (59 дн.)", "дата видео"],
+        ["Green Bullet", 91, "https://www.youtube.com/live/srZeJx2DYBE?si=uQ98_yKWUMaJcHm0&t=6199", "2026-10-08 (60 дн.)", "дата видео"],
         ["Amethyst", 69, "https://www.youtube.com/watch?v=AyrGJ-VGoeY", "2026-11-02 (35 дн.)", "дата видео"]
       ],
       "403": [
         "Mystery",
-        ["Abyss of Darkness", 77, "https://www.youtube.com/watch?v=SNkM15qnlDI", "2026-10-10 (58 дн.)", "дата видео"]
+        ["Abyss of Darkness", 77, "https://www.youtube.com/watch?v=SNkM15qnlDI", "2026-10-10 (59 дн.)", "дата видео"]
       ],
       "709": [
         "Zaro7",
@@ -355,11 +360,11 @@
       ],
       "663": [
         "Crispynuggs",
-        ["Slaughterhouse", 60, "https://www.youtube.com/watch?v=lcAR2_7tS9g", "2026-10-16 (52 дн.)", "дата видео"]
+        ["Slaughterhouse", 60, "https://www.youtube.com/watch?v=lcAR2_7tS9g", "2026-10-16 (53 дн.)", "дата видео"]
       ],
       "544": [
         "garbag",
-        ["Nullscapes", 59, "https://www.youtube.com/watch?v=hDRiCta4hLA", "2026-10-16 (51 дн.)", "дата видео"]
+        ["Nullscapes", 59, "https://www.youtube.com/watch?v=hDRiCta4hLA", "2026-10-16 (52 дн.)", "дата видео"]
       ],
       "774": [
         "Insert Cringe",
@@ -383,7 +388,7 @@
       ],
       "240": [
         "RainGMD",
-        ["andromeda", 73, "https://www.youtube.com/watch?v=IWZ-inACXwE", "2026-10-29 (39 дн.)", "дата видео"]
+        ["andromeda", 73, "https://www.youtube.com/watch?v=IWZ-inACXwE", "2026-10-29 (40 дн.)", "дата видео"]
       ],
       "1121": [
         "Weiwot",
@@ -391,7 +396,7 @@
       ],
       "1286": [
         "angelictouch",
-        ["poocubed", 71, "https://youtu.be/H0QA9M0IOeo", "2026-10-31 (36 дн.)", "дата видео"]
+        ["poocubed", 71, "https://youtu.be/H0QA9M0IOeo", "2026-10-31 (37 дн.)", "дата видео"]
       ],
       "399": [
         "playlino",
@@ -411,11 +416,11 @@
       ],
       "286": [
         "RicoLP",
-        ["Spectre", 85, "https://www.youtube.com/watch?v=ODg0DD-WkSY&t=7s", "2026-11-04 (32 дн.)", "дата видео"]
+        ["Spectre", 85, "https://www.youtube.com/watch?v=ODg0DD-WkSY&t=7s", "2026-11-04 (33 дн.)", "дата видео"]
       ],
       "916": [
         "Carlos",
-        ["Firework", 65, "https://www.youtube.com/watch?v=K9GeT7bZfnI", "2026-11-04 (32 дн.)", "дата видео"]
+        ["Firework", 65, "https://www.youtube.com/watch?v=K9GeT7bZfnI", "2026-11-04 (33 дн.)", "дата видео"]
       ],
       "1295": [
         "rgaix6fm",
@@ -435,14 +440,14 @@
       ],
       "83": [
         "monodynamics",
-        ["Antarctic Lights", 67, "https://www.youtube.com/watch?v=IhfUuiasAdo", "2026-11-06 (30 дн.)", "дата видео"]
+        ["Antarctic Lights", 67, "https://www.youtube.com/watch?v=IhfUuiasAdo", "2026-11-06 (31 дн.)", "дата видео"]
+      ],
+      "1020": [
+        "Lingherr",
+        ["Tunnel of Despair", 71, "https://www.youtube.com/watch?v=2pRWxHPiEWU", "2026-11-07 (30 дн.)", "дата видео"]
       ]
     }},
     "under_month": {"users": {
-      "1020": [
-        "Lingherr",
-        ["Tunnel of Despair", 71, "https://www.youtube.com/watch?v=2pRWxHPiEWU", "2026-11-07 (29 дн.)", "дата видео"]
-      ],
       "1143": [
         "mido",
         ["Slaughterhouse", 64, "https://youtu.be/zljf8EJ46z4", "2026-11-09 (28 дн.)", "дата видео"]
@@ -465,11 +470,11 @@
       ],
       "662": [
         "TRSouLess",
-        ["Deimos", 87, "https://www.youtube.com/watch?v=CqlouDIuqP4", "2026-11-13 (23 дн.)", "дата видео"]
+        ["Deimos", 87, "https://www.youtube.com/watch?v=CqlouDIuqP4", "2026-11-13 (24 дн.)", "дата видео"]
       ],
       "366": [
         "Wavyy",
-        ["Thinking Space II", 82, "https://youtu.be/JrIDa0KlvBU", "2026-11-15 (21 дн.)", "дата видео"]
+        ["Thinking Space II", 82, "https://youtu.be/JrIDa0KlvBU", "2026-11-15 (22 дн.)", "дата видео"]
       ],
       "368": [
         "PixelGqmer",
@@ -485,7 +490,7 @@
       ],
       "174": [
         "Tazik",
-        ["Old Orochi", 55, "https://www.youtube.com/watch?v=vajn_ncnkSs", "2026-11-19 (17 дн.)", "дата видео"]
+        ["Old Orochi", 55, "https://www.youtube.com/watch?v=vajn_ncnkSs", "2026-11-19 (18 дн.)", "дата видео"]
       ],
       "124": [
         "steelik",
@@ -493,200 +498,199 @@
       ],
       "982": [
         "Striker",
-        ["Penumbral", 71, "https://www.youtube.com/watch?v=hKZoETRc0i8", "2026-11-23 (13 дн.)", "дата видео"]
+        ["Penumbral", 71, "https://www.youtube.com/watch?v=hKZoETRc0i8", "2026-11-23 (14 дн.)", "дата видео"]
       ]
     }}
   },
   "unknown_date": {"users": {
     "72": [
       "Diamond",
-      ["Firework", 100, "https://youtu.be/qMQVXQTLwIA", "2020-01-01 (2532 дн.)", "YouTube не отдал дату видео: WEB: LOGIN_REQUIRED: Sign in to confirm you’re not a bot; ANDROID: HTTPError HTTP Error 400: Bad Request; страница: YouTube просит подтвердить, что вы не бот (известна дата уровня)"]
+      ["Firework", 100, "https://youtu.be/qMQVXQTLwIA", "2020-01-01 (2533 дн.)", "YouTube не отдал дату видео: WEB: LOGIN_REQUIRED: Sign in to confirm you’re not a bot; ANDROID: HTTPError HTTP Error 400: Bad Request; страница: YouTube просит подтвердить, что вы не бот (известна дата уровня)"]
     ],
     "74": [
       "GreenZz",
-      ["Abyss of Darkness", 89, "", "2020-01-01 (2532 дн.)", "на CoreBoard нет ссылки на видео (известна дата уровня)"]
+      ["Abyss of Darkness", 89, "", "2020-01-01 (2533 дн.)", "на CoreBoard нет ссылки на видео (известна дата уровня)"]
     ],
     "124": [
       "steelik",
-      ["Abyss of Darkness", 98, "https://www.youtube.com/watch?v=rb1QkYNt960", "2020-01-01 (2532 дн.)", "YouTube не отдал дату видео: WEB: LOGIN_REQUIRED: Sign in to confirm you’re not a bot; ANDROID: HTTPError HTTP Error 400: Bad Request; страница: YouTube просит подтвердить, что вы не бот (известна дата уровня)"]
+      ["Abyss of Darkness", 98, "https://www.youtube.com/watch?v=rb1QkYNt960", "2020-01-01 (2533 дн.)", "YouTube не отдал дату видео: WEB: LOGIN_REQUIRED: Sign in to confirm you’re not a bot; ANDROID: HTTPError HTTP Error 400: Bad Request; страница: YouTube просит подтвердить, что вы не бот (известна дата уровня)"]
     ],
     "296": [
       "ad3usgmd",
-      ["Silent clubstep", 64, "https://www.youtube.com/watch?v=pYXidKy6rV4", "2020-01-01 (2532 дн.)", "YouTube не отдал дату видео: WEB: LOGIN_REQUIRED: Private video; ANDROID: HTTPError HTTP Error 400: Bad Request; страница: на странице видео нет даты (видео удалено или закрыто) (известна дата уровня)"]
+      ["Silent clubstep", 64, "https://www.youtube.com/watch?v=pYXidKy6rV4", "2020-01-01 (2533 дн.)", "YouTube не отдал дату видео: WEB: LOGIN_REQUIRED: Private video; ANDROID: HTTPError HTTP Error 400: Bad Request; страница: на странице видео нет даты (видео удалено или закрыто) (известна дата уровня)"]
     ],
     "378": [
       "delver",
-      ["Acheron", 94, "https://t.me/rcgdrating/4086", "2020-01-01 (2532 дн.)", "видео не с YouTube (известна дата уровня)"]
+      ["Acheron", 94, "https://t.me/rcgdrating/4086", "2020-01-01 (2533 дн.)", "видео не с YouTube (известна дата уровня)"]
     ],
     "388": [
       "Flik",
-      ["Slaughterhouse", 81, "https://t.me/flikgmd/1302", "2020-01-01 (2532 дн.)", "видео не с YouTube (известна дата уровня)"]
+      ["Slaughterhouse", 81, "https://t.me/flikgmd/1302", "2020-01-01 (2533 дн.)", "видео не с YouTube (известна дата уровня)"]
     ],
     "396": [
       "Bladed",
-      ["Acheron", 96, "https://discord.com/channels/395654171422097420/396433111245914112/1551649994476495004", "2020-01-01 (2532 дн.)", "видео не с YouTube (известна дата уровня)"],
-      ["Silent clubstep", 66, "https://discord.com/channels/395654171422097420/396433111245914112/1573573753638621226", "2020-01-01 (2532 дн.)", "видео не с YouTube (известна дата уровня)"]
+      ["Acheron", 96, "https://discord.com/channels/395654171422097420/396433111245914112/1551649994476495004", "2020-01-01 (2533 дн.)", "видео не с YouTube (известна дата уровня)"],
+      ["Silent clubstep", 66, "https://discord.com/channels/395654171422097420/396433111245914112/1573573753638621226", "2020-01-01 (2533 дн.)", "видео не с YouTube (известна дата уровня)"]
     ],
     "399": [
       "playlino",
-      ["Abyss of Darkness", 77, "https://www.youtube.com/watch?v=qv2STUSi5Uw", "2020-01-01 (2532 дн.)", "YouTube не отдал дату видео: WEB: LOGIN_REQUIRED: Sign in to confirm you’re not a bot; ANDROID: HTTPError HTTP Error 400: Bad Request; страница: YouTube просит подтвердить, что вы не бот (известна дата уровня)"]
+      ["Abyss of Darkness", 77, "https://www.youtube.com/watch?v=qv2STUSi5Uw", "2020-01-01 (2533 дн.)", "YouTube не отдал дату видео: WEB: LOGIN_REQUIRED: Sign in to confirm you’re not a bot; ANDROID: HTTPError HTTP Error 400: Bad Request; страница: YouTube просит подтвердить, что вы не бот (известна дата уровня)"]
     ],
     "454": [
       "spokeagny04",
-      ["Slaughterhouse", 75, "https://t.me/spokken1337/4923", "2020-01-01 (2532 дн.)", "видео не с YouTube (известна дата уровня)"]
+      ["Slaughterhouse", 75, "https://t.me/spokken1337/4923", "2020-01-01 (2533 дн.)", "видео не с YouTube (известна дата уровня)"]
     ],
     "464": [
       "Nizelix",
-      ["Firework", 100, "", "2020-01-01 (2532 дн.)", "на CoreBoard нет ссылки на видео (известна дата уровня)"]
+      ["Firework", 100, "", "2020-01-01 (2533 дн.)", "на CoreBoard нет ссылки на видео (известна дата уровня)"]
     ],
     "552": [
       "Cleyck",
-      ["Acheron", 89, "https://t.me/rcgdrating/4390", "2020-01-01 (2532 дн.)", "видео не с YouTube (известна дата уровня)"],
-      ["Slaughterhouse", 100, "", "2020-01-01 (2532 дн.)", "на CoreBoard нет ссылки на видео (известна дата уровня)"]
+      ["Acheron", 89, "https://t.me/rcgdrating/4390", "2020-01-01 (2533 дн.)", "видео не с YouTube (известна дата уровня)"],
+      ["Slaughterhouse", 100, "", "2020-01-01 (2533 дн.)", "на CoreBoard нет ссылки на видео (известна дата уровня)"]
     ],
     "698": [
       "Pe3oHaHc",
-      ["Firework", 96, "", "2020-01-01 (2532 дн.)", "на CoreBoard нет ссылки на видео (известна дата уровня)"]
+      ["Firework", 96, "", "2020-01-01 (2533 дн.)", "на CoreBoard нет ссылки на видео (известна дата уровня)"]
     ],
     "781": [
       "EfzEnn",
-      ["Firework", 74, "https://youtu.be/A8qn9N0Nrrg?si=49PXEZZ_3uhbtGNu", "2020-01-01 (2532 дн.)", "YouTube не отдал дату видео: WEB: LOGIN_REQUIRED: Sign in to confirm you’re not a bot; ANDROID: HTTPError HTTP Error 400: Bad Request; страница: YouTube просит подтвердить, что вы не бот (известна дата уровня)"]
+      ["Firework", 74, "https://youtu.be/A8qn9N0Nrrg?si=49PXEZZ_3uhbtGNu", "2020-01-01 (2533 дн.)", "YouTube не отдал дату видео: WEB: LOGIN_REQUIRED: Sign in to confirm you’re not a bot; ANDROID: HTTPError HTTP Error 400: Bad Request; страница: YouTube просит подтвердить, что вы не бот (известна дата уровня)"]
     ],
     "883": [
       "Tami",
-      ["Abyss of Darkness", 77, "https://www.youtube.com/watch?v=fJ3Agelk_ro", "2020-01-01 (2532 дн.)", "YouTube не отдал дату видео: WEB: LOGIN_REQUIRED: Sign in to confirm you’re not a bot; ANDROID: HTTPError HTTP Error 400: Bad Request; страница: YouTube просит подтвердить, что вы не бот (известна дата уровня)"],
-      ["poocubed", 88, "https://t.me/tgktami/3001", "2022-11-01 (1497 дн.)", "видео не с YouTube (известна дата уровня)"]
+      ["Abyss of Darkness", 77, "https://www.youtube.com/watch?v=fJ3Agelk_ro", "2020-01-01 (2533 дн.)", "YouTube не отдал дату видео: WEB: LOGIN_REQUIRED: Sign in to confirm you’re not a bot; ANDROID: HTTPError HTTP Error 400: Bad Request; страница: YouTube просит подтвердить, что вы не бот (известна дата уровня)"],
+      ["poocubed", 88, "https://t.me/tgktami/3001", "2022-11-01 (1498 дн.)", "видео не с YouTube (известна дата уровня)"]
     ],
     "961": [
       "Faneria",
-      ["Acheron", 92, "https://t.me/faneria_tg/1826", "2020-01-01 (2532 дн.)", "видео не с YouTube (известна дата уровня)"]
+      ["Acheron", 92, "https://t.me/faneria_tg/1826", "2020-01-01 (2533 дн.)", "видео не с YouTube (известна дата уровня)"]
     ],
     "1053": [
       "blessedandro",
-      ["Firework", 100, "", "2020-01-01 (2532 дн.)", "на CoreBoard нет ссылки на видео (известна дата уровня)"]
+      ["Firework", 100, "", "2020-01-01 (2533 дн.)", "на CoreBoard нет ссылки на видео (известна дата уровня)"]
     ],
     "1065": [
       "Luminovsky",
-      ["Firework", 94, "https://t.me/rcgdrating/2623", "2020-01-01 (2532 дн.)", "видео не с YouTube (известна дата уровня)"]
+      ["Firework", 94, "https://t.me/rcgdrating/2623", "2020-01-01 (2533 дн.)", "видео не с YouTube (известна дата уровня)"]
     ],
     "1585": [
       "AJXPRO",
-      ["Sakupen Circles", 70, "https://www.youtube.com/watch?v=vt8LbsU0nRQ", "2020-01-01 (2532 дн.)", "YouTube не отдал дату видео: WEB: LOGIN_REQUIRED: Sign in to confirm you’re not a bot; ANDROID: HTTPError HTTP Error 400: Bad Request; страница: YouTube просит подтвердить, что вы не бот (известна дата уровня)"],
-      ["Slaughterhouse", 100, "https://www.youtube.com/watch?v=VdzsEqmd7q8", "2020-01-01 (2532 дн.)", "YouTube не отдал дату видео: WEB: LOGIN_REQUIRED: Sign in to confirm you’re not a bot; ANDROID: HTTPError HTTP Error 400: Bad Request; страница: YouTube просит подтвердить, что вы не бот (известна дата уровня)"],
-      ["Sonic Wave Infinity", 100, "https://www.youtube.com/watch?v=9qIDMcKKXE8", "2020-01-01 (2532 дн.)", "YouTube не отдал дату видео: WEB: LOGIN_REQUIRED: Sign in to confirm you’re not a bot; ANDROID: HTTPError HTTP Error 400: Bad Request; страница: YouTube просит подтвердить, что вы не бот (известна дата уровня)"],
-      ["UNKNOWN", 100, "https://www.youtube.com/watch?v=f5TCwTe11G8", "2023-02-05 (1401 дн.)", "YouTube не отдал дату видео: WEB: LOGIN_REQUIRED: Sign in to confirm you’re not a bot; ANDROID: HTTPError HTTP Error 400: Bad Request; страница: YouTube просит подтвердить, что вы не бот (известна дата уровня)"],
-      ["Edge of Destiny", 100, "https://www.youtube.com/watch?v=YtP1BcpYrMo", "2023-03-13 (1365 дн.)", "YouTube не отдал дату видео: WEB: LOGIN_REQUIRED: Sign in to confirm you’re not a bot; ANDROID: HTTPError HTTP Error 400: Bad Request; страница: YouTube просит подтвердить, что вы не бот (известна дата уровня)"],
-      ["Heavenly Sakupen", 100, "https://www.youtube.com/watch?v=krgSMZV3RlI", "2026-01-21 (319 дн.)", "YouTube не отдал дату видео: WEB: LOGIN_REQUIRED: Sign in to confirm you’re not a bot; ANDROID: HTTPError HTTP Error 400: Bad Request; страница: YouTube просит подтвердить, что вы не бот (известна дата уровня)"]
+      ["Sakupen Circles", 70, "https://www.youtube.com/watch?v=vt8LbsU0nRQ", "2020-01-01 (2533 дн.)", "YouTube не отдал дату видео: WEB: LOGIN_REQUIRED: Sign in to confirm you’re not a bot; ANDROID: HTTPError HTTP Error 400: Bad Request; страница: YouTube просит подтвердить, что вы не бот (известна дата уровня)"],
+      ["Slaughterhouse", 100, "https://www.youtube.com/watch?v=VdzsEqmd7q8", "2020-01-01 (2533 дн.)", "YouTube не отдал дату видео: WEB: LOGIN_REQUIRED: Sign in to confirm you’re not a bot; ANDROID: HTTPError HTTP Error 400: Bad Request; страница: YouTube просит подтвердить, что вы не бот (известна дата уровня)"],
+      ["Sonic Wave Infinity", 100, "https://www.youtube.com/watch?v=9qIDMcKKXE8", "2020-01-01 (2533 дн.)", "YouTube не отдал дату видео: WEB: LOGIN_REQUIRED: Sign in to confirm you’re not a bot; ANDROID: HTTPError HTTP Error 400: Bad Request; страница: YouTube просит подтвердить, что вы не бот (известна дата уровня)"],
+      ["UNKNOWN", 100, "https://www.youtube.com/watch?v=f5TCwTe11G8", "2023-02-05 (1402 дн.)", "YouTube не отдал дату видео: WEB: LOGIN_REQUIRED: Sign in to confirm you’re not a bot; ANDROID: HTTPError HTTP Error 400: Bad Request; страница: YouTube просит подтвердить, что вы не бот (известна дата уровня)"],
+      ["Edge of Destiny", 100, "https://www.youtube.com/watch?v=YtP1BcpYrMo", "2023-03-13 (1366 дн.)", "YouTube не отдал дату видео: WEB: LOGIN_REQUIRED: Sign in to confirm you’re not a bot; ANDROID: HTTPError HTTP Error 400: Bad Request; страница: YouTube просит подтвердить, что вы не бот (известна дата уровня)"],
+      ["Heavenly Sakupen", 100, "https://www.youtube.com/watch?v=krgSMZV3RlI", "2026-01-21 (320 дн.)", "YouTube не отдал дату видео: WEB: LOGIN_REQUIRED: Sign in to confirm you’re not a bot; ANDROID: HTTPError HTTP Error 400: Bad Request; страница: YouTube просит подтвердить, что вы не бот (известна дата уровня)"]
     ],
     "1709": [
       "humptwe",
-      ["Shardscapes", 100, "https://www.youtube.com/watch?v=Nh7OpCL5xd4", "2020-01-01 (2532 дн.)", "YouTube не отдал дату видео: WEB: LOGIN_REQUIRED: Sign in to confirm you’re not a bot; ANDROID: HTTPError HTTP Error 400: Bad Request; страница: YouTube просит подтвердить, что вы не бот (известна дата уровня)"],
-      ["UNKNOWN", 100, "https://www.youtube.com/watch?v=udvz6OpYKcE", "2023-02-05 (1401 дн.)", "YouTube не отдал дату видео: WEB: LOGIN_REQUIRED: Sign in to confirm you’re not a bot; ANDROID: HTTPError HTTP Error 400: Bad Request; страница: YouTube просит подтвердить, что вы не бот (известна дата уровня)"]
+      ["Shardscapes", 100, "https://www.youtube.com/watch?v=Nh7OpCL5xd4", "2020-01-01 (2533 дн.)", "YouTube не отдал дату видео: WEB: LOGIN_REQUIRED: Sign in to confirm you’re not a bot; ANDROID: HTTPError HTTP Error 400: Bad Request; страница: YouTube просит подтвердить, что вы не бот (известна дата уровня)"],
+      ["UNKNOWN", 100, "https://www.youtube.com/watch?v=udvz6OpYKcE", "2023-02-05 (1402 дн.)", "YouTube не отдал дату видео: WEB: LOGIN_REQUIRED: Sign in to confirm you’re not a bot; ANDROID: HTTPError HTTP Error 400: Bad Request; страница: YouTube просит подтвердить, что вы не бот (известна дата уровня)"]
     ],
     "1715": [
       "chaseqwe",
-      ["Slaughterhouse", 81, "https://www.youtube.com/watch?v=nN00jBBsN0E", "2020-01-01 (2532 дн.)", "YouTube не отдал дату видео: WEB: LOGIN_REQUIRED: Sign in to confirm you're human; ANDROID: HTTPError HTTP Error 400: Bad Request; страница: YouTube просит подтвердить, что вы не бот (известна дата уровня)"]
+      ["Slaughterhouse", 81, "https://www.youtube.com/watch?v=nN00jBBsN0E", "2020-01-01 (2533 дн.)", "YouTube не отдал дату видео: WEB: LOGIN_REQUIRED: Sign in to confirm you’re not a bot; ANDROID: HTTPError HTTP Error 400: Bad Request; страница: YouTube просит подтвердить, что вы не бот (известна дата уровня)"]
     ],
     "2154": [
       "tomy766103",
-      ["Tartarus", 100, "https://www.youtube.com/watch?v=6XMqiGS8GoY", "2020-01-01 (2532 дн.)", "YouTube не отдал дату видео: WEB: ERROR: Video unavailable; ANDROID: HTTPError HTTP Error 400: Bad Request; страница: на странице видео нет даты (видео удалено или закрыто) (известна дата уровня)"],
-      ["Zodiac", 100, "https://www.youtube.com/watch?v=6YgMOWrT278", "2020-01-01 (2532 дн.)", "YouTube не отдал дату видео: WEB: ERROR: Video unavailable; ANDROID: HTTPError HTTP Error 400: Bad Request; страница: на странице видео нет даты (видео удалено или закрыто) (известна дата уровня)"],
-      ["Levigo", 100, "https://www.youtube.com/watch?v=R5N5W3z9jWs", "2024-02-07 (1034 дн.)", "YouTube не отдал дату видео: WEB: ERROR: Video unavailable; ANDROID: HTTPError HTTP Error 400: Bad Request; страница: на странице видео нет даты (видео удалено или закрыто) (известна дата уровня)"]
+      ["Tartarus", 100, "https://www.youtube.com/watch?v=6XMqiGS8GoY", "2020-01-01 (2533 дн.)", "YouTube не отдал дату видео: WEB: ERROR: Video unavailable; ANDROID: HTTPError HTTP Error 400: Bad Request; страница: на странице видео нет даты (видео удалено или закрыто) (известна дата уровня)"],
+      ["Zodiac", 100, "https://www.youtube.com/watch?v=6YgMOWrT278", "2020-01-01 (2533 дн.)", "YouTube не отдал дату видео: WEB: ERROR: Video unavailable; ANDROID: HTTPError HTTP Error 400: Bad Request; страница: на странице видео нет даты (видео удалено или закрыто) (известна дата уровня)"],
+      ["Levigo", 100, "https://www.youtube.com/watch?v=R5N5W3z9jWs", "2024-02-07 (1035 дн.)", "YouTube не отдал дату видео: WEB: ERROR: Video unavailable; ANDROID: HTTPError HTTP Error 400: Bad Request; страница: на странице видео нет даты (видео удалено или закрыто) (известна дата уровня)"]
     ],
     "2372": [
       "GD_kid",
-      ["Oblivion", 100, "https://www.youtube.com/watch?v=PGDimypGbMQ", "2020-01-01 (2532 дн.)", "YouTube не отдал дату видео: WEB: LOGIN_REQUIRED: Sign in to confirm you’re not a bot; ANDROID: HTTPError HTTP Error 400: Bad Request; страница: YouTube просит подтвердить, что вы не бот (известна дата уровня)"],
-      ["Shukketsu", 100, "https://www.youtube.com/watch?v=7U8HI2J1INc", "2020-01-01 (2532 дн.)", "YouTube не отдал дату видео: WEB: LOGIN_REQUIRED: Sign in to confirm you’re not a bot; ANDROID: HTTPError HTTP Error 400: Bad Request; страница: YouTube просит подтвердить, что вы не бот (известна дата уровня)"],
-      ["The Golden", 100, "https://www.youtube.com/watch?v=Ebb3JYdxuN0", "2020-01-01 (2532 дн.)", "YouTube не отдал дату видео: WEB: LOGIN_REQUIRED: Sign in to confirm you’re not a bot; ANDROID: HTTPError HTTP Error 400: Bad Request; страница: YouTube просит подтвердить, что вы не бот (известна дата уровня)"],
-      ["shimmer", 100, "https://www.youtube.com/watch?v=NsGBXI_jv2g", "2023-10-21 (1143 дн.)", "YouTube не отдал дату видео: WEB: LOGIN_REQUIRED: Sign in to confirm you’re not a bot; ANDROID: HTTPError HTTP Error 400: Bad Request; страница: YouTube просит подтвердить, что вы не бот (известна дата уровня)"]
+      ["Oblivion", 100, "https://www.youtube.com/watch?v=PGDimypGbMQ", "2020-01-01 (2533 дн.)", "YouTube не отдал дату видео: WEB: LOGIN_REQUIRED: Sign in to confirm you’re not a bot; ANDROID: HTTPError HTTP Error 400: Bad Request; страница: YouTube просит подтвердить, что вы не бот (известна дата уровня)"],
+      ["The Golden", 100, "https://www.youtube.com/watch?v=Ebb3JYdxuN0", "2020-01-01 (2533 дн.)", "YouTube не отдал дату видео: WEB: LOGIN_REQUIRED: Sign in to confirm you’re not a bot; ANDROID: HTTPError HTTP Error 400: Bad Request; страница: YouTube просит подтвердить, что вы не бот (известна дата уровня)"],
+      ["shimmer", 100, "https://www.youtube.com/watch?v=NsGBXI_jv2g", "2023-10-21 (1144 дн.)", "YouTube не отдал дату видео: WEB: LOGIN_REQUIRED: Sign in to confirm you’re not a bot; ANDROID: HTTPError HTTP Error 400: Bad Request; страница: YouTube просит подтвердить, что вы не бот (известна дата уровня)"]
     ],
     "2493": [
       "Blinkkous",
-      ["Crimson Planet", 100, "https://youtu.be/B1kHZZZc81M", "2020-01-01 (2532 дн.)", "YouTube не отдал дату видео: WEB: LOGIN_REQUIRED: Sign in to confirm you’re not a bot; ANDROID: HTTPError HTTP Error 400: Bad Request; страница: YouTube просит подтвердить, что вы не бот (известна дата уровня)"]
+      ["Crimson Planet", 100, "https://youtu.be/B1kHZZZc81M", "2020-01-01 (2533 дн.)", "YouTube не отдал дату видео: WEB: LOGIN_REQUIRED: Sign in to confirm you’re not a bot; ANDROID: HTTPError HTTP Error 400: Bad Request; страница: YouTube просит подтвердить, что вы не бот (известна дата уровня)"]
     ],
     "2920": [
       "soncoregd",
-      ["Tartarus", 100, "https://youtu.be/eAiprnFYNpc", "2020-01-01 (2532 дн.)", "YouTube не отдал дату видео: WEB: LOGIN_REQUIRED: Sign in to confirm you’re not a bot; ANDROID: HTTPError HTTP Error 400: Bad Request; страница: YouTube просит подтвердить, что вы не бот (известна дата уровня)"]
+      ["Tartarus", 100, "https://youtu.be/eAiprnFYNpc", "2020-01-01 (2533 дн.)", "YouTube не отдал дату видео: WEB: LOGIN_REQUIRED: Sign in to confirm you’re not a bot; ANDROID: HTTPError HTTP Error 400: Bad Request; страница: YouTube просит подтвердить, что вы не бот (известна дата уровня)"]
     ],
     "1120": [
       "wetwer",
-      ["poocubed", 98, "https://t.me/wetwerrealm/2247", "2022-11-01 (1497 дн.)", "видео не с YouTube (известна дата уровня)"]
+      ["poocubed", 98, "https://t.me/wetwerrealm/2247", "2022-11-01 (1498 дн.)", "видео не с YouTube (известна дата уровня)"]
     ],
     "2859": [
       "V1zeth",
-      ["poocubed", 66, "", "2022-11-01 (1497 дн.)", "на CoreBoard нет ссылки на видео (известна дата уровня)"]
+      ["poocubed", 66, "", "2022-11-01 (1498 дн.)", "на CoreBoard нет ссылки на видео (известна дата уровня)"]
     ],
     "126": [
       "abb2k",
-      ["Kyouki", 98, "https://x.com/abb2k1/status/2117471498206073186?a=ULCs_hpZmBqUPM9Mr-k&s=20", "2022-11-24 (1474 дн.)", "видео не с YouTube (известна дата уровня)"]
+      ["Kyouki", 98, "https://x.com/abb2k1/status/2117471498206073186?a=ULCs_hpZmBqUPM9Mr-k&s=20", "2022-11-24 (1475 дн.)", "видео не с YouTube (известна дата уровня)"]
     ],
     "1109": [
       "Grief",
-      ["Sinister Silence", 91, "", "2022-12-01 (1467 дн.)", "на CoreBoard нет ссылки на видео (известна дата уровня)"]
+      ["Sinister Silence", 91, "", "2022-12-01 (1468 дн.)", "на CoreBoard нет ссылки на видео (известна дата уровня)"]
     ],
     "1142": [
       "Kr1ziz",
-      ["Edge of Destiny", 79, "https://youtu.be/Udu-cZ15XGU", "2023-03-13 (1365 дн.)", "YouTube не отдал дату видео: WEB: LOGIN_REQUIRED: Sign in to confirm you’re not a bot; ANDROID: HTTPError HTTP Error 400: Bad Request; страница: YouTube просит подтвердить, что вы не бот (известна дата уровня)"]
+      ["Edge of Destiny", 79, "https://youtu.be/Udu-cZ15XGU", "2023-03-13 (1366 дн.)", "YouTube не отдал дату видео: WEB: LOGIN_REQUIRED: Sign in to confirm you’re not a bot; ANDROID: HTTPError HTTP Error 400: Bad Request; страница: YouTube просит подтвердить, что вы не бот (известна дата уровня)"]
     ],
     "1172": [
       "Imbeemed",
-      ["Avernus", 77, "https://t.me/rcgdrating/5060?comment=13457", "2023-03-30 (1348 дн.)", "видео не с YouTube (известна дата уровня)"]
+      ["Avernus", 77, "https://t.me/rcgdrating/5060?comment=13457", "2023-03-30 (1349 дн.)", "видео не с YouTube (известна дата уровня)"]
     ],
     "737": [
       "Azura",
-      ["Saul Goodman", 73, "", "2023-05-30 (1287 дн.)", "на CoreBoard нет ссылки на видео (известна дата уровня)"]
+      ["Saul Goodman", 73, "", "2023-05-30 (1288 дн.)", "на CoreBoard нет ссылки на видео (известна дата уровня)"]
     ],
     "1078": [
       "vatkad",
-      ["Saul Goodman", 68, "https://t.me/rcgdrating/4627?single", "2023-05-30 (1287 дн.)", "видео не с YouTube (известна дата уровня)"]
+      ["Saul Goodman", 68, "https://t.me/rcgdrating/4627?single", "2023-05-30 (1288 дн.)", "видео не с YouTube (известна дата уровня)"]
     ],
     "3058": [
       "kyokigd",
-      ["Saul Goodman", 100, "https://youtu.be/-AsjjVeJZjE", "2023-05-30 (1287 дн.)", "YouTube не отдал дату видео: WEB: LOGIN_REQUIRED: Sign in to confirm you’re not a bot; ANDROID: HTTPError HTTP Error 400: Bad Request; страница: YouTube просит подтвердить, что вы не бот (известна дата уровня)"]
+      ["Saul Goodman", 100, "https://youtu.be/-AsjjVeJZjE", "2023-05-30 (1288 дн.)", "YouTube не отдал дату видео: WEB: LOGIN_REQUIRED: Sign in to confirm you’re not a bot; ANDROID: HTTPError HTTP Error 400: Bad Request; страница: YouTube просит подтвердить, что вы не бот (известна дата уровня)"]
     ],
     "212": [
       "Harhir",
-      ["KOCMOC", 100, "https://youtu.be/v6_CzIi-uwY", "2023-06-01 (1285 дн.)", "YouTube не отдал дату видео: WEB: LOGIN_REQUIRED: Sign in to confirm you’re not a bot; ANDROID: HTTPError HTTP Error 400: Bad Request; страница: YouTube просит подтвердить, что вы не бот (известна дата уровня)"]
+      ["KOCMOC", 100, "https://youtu.be/v6_CzIi-uwY", "2023-06-01 (1286 дн.)", "YouTube не отдал дату видео: WEB: LOGIN_REQUIRED: Sign in to confirm you’re not a bot; ANDROID: HTTPError HTTP Error 400: Bad Request; страница: YouTube просит подтвердить, что вы не бот (известна дата уровня)"]
     ],
     "277": [
       "The_Bat0",
-      ["KOCMOC", 85, "https://t.me/rcsleerstvo/5559", "2023-06-01 (1285 дн.)", "видео не с YouTube (известна дата уровня)"]
+      ["KOCMOC", 85, "https://t.me/rcsleerstvo/5559", "2023-06-01 (1286 дн.)", "видео не с YouTube (известна дата уровня)"]
     ],
     "300": [
       "GuitGuit",
-      ["KOCMOC", 100, "https://youtu.be/yW9TZyGHLOs", "2023-06-01 (1285 дн.)", "YouTube не отдал дату видео: WEB: LOGIN_REQUIRED: Sign in to confirm you're human; ANDROID: HTTPError HTTP Error 400: Bad Request; страница: YouTube просит подтвердить, что вы не бот (известна дата уровня)"]
+      ["KOCMOC", 100, "https://youtu.be/yW9TZyGHLOs", "2023-06-01 (1286 дн.)", "YouTube не отдал дату видео: WEB: LOGIN_REQUIRED: Sign in to confirm you’re not a bot; ANDROID: HTTPError HTTP Error 400: Bad Request; страница: YouTube просит подтвердить, что вы не бот (известна дата уровня)"]
     ],
     "721": [
       "Liamkn08",
-      ["KOCMOC", 100, "", "2023-06-01 (1285 дн.)", "на CoreBoard нет ссылки на видео (известна дата уровня)"]
+      ["KOCMOC", 100, "", "2023-06-01 (1286 дн.)", "на CoreBoard нет ссылки на видео (известна дата уровня)"]
     ],
     "1093": [
       "Abibus",
-      ["KOCMOC", 82, "https://t.me/rcgdrating/5118?single", "2023-06-01 (1285 дн.)", "видео не с YouTube (известна дата уровня)"]
+      ["KOCMOC", 82, "https://t.me/rcgdrating/5118?single", "2023-06-01 (1286 дн.)", "видео не с YouTube (известна дата уровня)"]
     ],
     "2916": [
       "Nocturnis",
-      ["Solar Flare", 100, "https://www.youtube.com/watch?v=tiHoXAXYyfM", "2023-06-01 (1285 дн.)", "YouTube не отдал дату видео: WEB: LOGIN_REQUIRED: Sign in to confirm you’re not a bot; ANDROID: HTTPError HTTP Error 400: Bad Request; страница: YouTube просит подтвердить, что вы не бот (известна дата уровня)"]
+      ["Solar Flare", 100, "https://www.youtube.com/watch?v=tiHoXAXYyfM", "2023-06-01 (1286 дн.)", "YouTube не отдал дату видео: WEB: LOGIN_REQUIRED: Sign in to confirm you’re not a bot; ANDROID: HTTPError HTTP Error 400: Bad Request; страница: YouTube просит подтвердить, что вы не бот (известна дата уровня)"]
     ],
     "873": [
       "forewad",
-      ["Deimos", 72, "", "2023-08-08 (1217 дн.)", "на CoreBoard нет ссылки на видео (известна дата уровня)"]
+      ["Deimos", 72, "", "2023-08-08 (1218 дн.)", "на CoreBoard нет ссылки на видео (известна дата уровня)"]
     ],
     "1064": [
       "Pulsarishko",
-      ["Deimos", 60, "https://t.me/rcgdrating/3992", "2023-08-08 (1217 дн.)", "видео не с YouTube (известна дата уровня)"]
+      ["Deimos", 60, "https://t.me/rcgdrating/3992", "2023-08-08 (1218 дн.)", "видео не с YouTube (известна дата уровня)"]
     ],
     "134": [
       "XBelugaX",
-      ["Tidal Wave", 87, "https://x.com/XBelugaX1/status/2097418018506539287?a=Ucrv0r8Od3c11KcVIyw&s=20", "2023-09-11 (1183 дн.)", "видео не с YouTube (известна дата уровня)"]
+      ["Tidal Wave", 87, "https://x.com/XBelugaX1/status/2097418018506539287?a=Ucrv0r8Od3c11KcVIyw&s=20", "2023-09-11 (1184 дн.)", "видео не с YouTube (известна дата уровня)"]
     ],
     "547": [
       "t0xx",
-      ["The Wonder of You", 100, "", "2023-11-03 (1130 дн.)", "на CoreBoard нет ссылки на видео (известна дата уровня)"]
+      ["The Wonder of You", 100, "", "2023-11-03 (1131 дн.)", "на CoreBoard нет ссылки на видео (известна дата уровня)"]
     ],
     "751": [
       "ArtCZzz",
-      ["Crackhead Circles", 100, "https://www.youtube.com/watch?v=7ACqcvt3QSY", "2023-11-04 (1129 дн.)", "YouTube не отдал дату видео: WEB: LOGIN_REQUIRED: Private video; ANDROID: HTTPError HTTP Error 400: Bad Request; страница: на странице видео нет даты (видео удалено или закрыто) (известна дата уровня)"]
+      ["Crackhead Circles", 100, "https://www.youtube.com/watch?v=7ACqcvt3QSY", "2023-11-04 (1130 дн.)", "YouTube не отдал дату видео: WEB: LOGIN_REQUIRED: Private video; ANDROID: HTTPError HTTP Error 400: Bad Request; страница: на странице видео нет даты (видео удалено или закрыто) (известна дата уровня)"]
     ],
     "437": [
       "Iva",
@@ -710,12 +714,12 @@
     ],
     "11": [
       "Doggie",
-      ["Thinking Space II", 84, "", "2025-05-25 (560 дн.)", "на CoreBoard нет ссылки на видео (известна дата уровня)"],
+      ["Thinking Space II", 84, "", "2025-05-25 (561 дн.)", "на CoreBoard нет ссылки на видео (известна дата уровня)"],
       ["i n j u r y", 100, "https://www.youtube.com/watch?v=vV_IzkpM58w", "", "YouTube не отдал дату видео: WEB: LOGIN_REQUIRED: Sign in to confirm you’re not a bot; ANDROID: HTTPError HTTP Error 400: Bad Request; страница: YouTube просит подтвердить, что вы не бот"]
     ],
     "25": [
       "xalval",
-      ["Thinking Space II", 82, "", "2025-05-25 (560 дн.)", "на CoreBoard нет ссылки на видео (известна дата уровня)"]
+      ["Thinking Space II", 82, "", "2025-05-25 (561 дн.)", "на CoreBoard нет ссылки на видео (известна дата уровня)"]
     ],
     "133": [
       "lua",
@@ -723,40 +727,40 @@
     ],
     "2880": [
       "kotyarachik",
-      ["Heavenly Sakupen", 100, "https://youtu.be/0sjl62-Hfqo", "2026-01-21 (319 дн.)", "YouTube не отдал дату видео: WEB: LOGIN_REQUIRED: Sign in to confirm you’re not a bot; ANDROID: HTTPError HTTP Error 400: Bad Request; страница: YouTube просит подтвердить, что вы не бот (известна дата уровня)"]
+      ["Heavenly Sakupen", 100, "https://youtu.be/0sjl62-Hfqo", "2026-01-21 (320 дн.)", "YouTube не отдал дату видео: WEB: LOGIN_REQUIRED: Sign in to confirm you’re not a bot; ANDROID: HTTPError HTTP Error 400: Bad Request; страница: YouTube просит подтвердить, что вы не бот (известна дата уровня)"]
     ],
     "911": [
       "Hallow",
-      ["BRITNEY NO SCLEARS", 100, "", "2026-01-21 (319 дн.)", "на CoreBoard нет ссылки на видео (известна дата уровня)"]
+      ["BRITNEY NO SCLEARS", 100, "", "2026-01-21 (320 дн.)", "на CoreBoard нет ссылки на видео (известна дата уровня)"]
     ],
     "2616": [
       "bobtdr",
-      ["BRITNEY NO SCLEARS", 100, "https://www.youtube.com/watch?v=7bGVksbOmwI", "2026-01-21 (319 дн.)", "YouTube не отдал дату видео: WEB: LOGIN_REQUIRED: Sign in to confirm you’re not a bot; ANDROID: HTTPError HTTP Error 400: Bad Request; страница: YouTube просит подтвердить, что вы не бот (известна дата уровня)"]
+      ["BRITNEY NO SCLEARS", 100, "https://www.youtube.com/watch?v=7bGVksbOmwI", "2026-01-21 (320 дн.)", "YouTube не отдал дату видео: WEB: LOGIN_REQUIRED: Sign in to confirm you’re not a bot; ANDROID: HTTPError HTTP Error 400: Bad Request; страница: YouTube просит подтвердить, что вы не бот (известна дата уровня)"]
     ],
     "79": [
       "Komet01",
-      ["Penumbral", 92, "https://www.youtube.com/post/Ugkxr3HysXkAyhJmbbd8VGjSkndrR8OWfdKj", "2026-03-30 (251 дн.)", "видео не с YouTube (известна дата уровня)"]
+      ["Penumbral", 92, "https://www.youtube.com/post/Ugkxr3HysXkAyhJmbbd8VGjSkndrR8OWfdKj", "2026-03-30 (252 дн.)", "видео не с YouTube (известна дата уровня)"]
     ],
     "2986": [
       "4lanterns",
-      ["CHROMACAVE", 100, "https://www.youtube.com/watch?v=Wm6XAB7JyS4", "2026-04-06 (244 дн.)", "YouTube не отдал дату видео: WEB: LOGIN_REQUIRED: Sign in to confirm you’re not a bot; ANDROID: HTTPError HTTP Error 400: Bad Request; страница: YouTube просит подтвердить, что вы не бот (известна дата уровня)"]
+      ["CHROMACAVE", 100, "https://www.youtube.com/watch?v=Wm6XAB7JyS4", "2026-04-06 (245 дн.)", "YouTube не отдал дату видео: WEB: LOGIN_REQUIRED: Sign in to confirm you’re not a bot; ANDROID: HTTPError HTTP Error 400: Bad Request; страница: YouTube просит подтвердить, что вы не бот (известна дата уровня)"]
     ],
     "76": [
       "Cuatrocientos",
-      ["zorin", 100, "https://youtu.be/CmXOXUbXMrs", "2026-04-23 (227 дн.)", "YouTube не отдал дату видео: WEB: LOGIN_REQUIRED: Sign in to confirm you’re not a bot; ANDROID: HTTPError HTTP Error 400: Bad Request; страница: YouTube просит подтвердить, что вы не бот (известна дата уровня)"],
+      ["zorin", 100, "https://youtu.be/CmXOXUbXMrs", "2026-04-23 (228 дн.)", "YouTube не отдал дату видео: WEB: LOGIN_REQUIRED: Sign in to confirm you’re not a bot; ANDROID: HTTPError HTTP Error 400: Bad Request; страница: YouTube просит подтвердить, что вы не бот (известна дата уровня)"],
       ["Fiberglass", 100, "https://youtu.be/Y-9fjRo8oKg", "2026-11-30 (7 дн.)", "YouTube не отдал дату видео: WEB: LOGIN_REQUIRED: Sign in to confirm you’re not a bot; ANDROID: HTTPError HTTP Error 400: Bad Request; страница: YouTube просит подтвердить, что вы не бот (известна дата уровня)"]
     ],
     "15": [
       "zLevii",
-      ["Ashley Wave Trials", 100, "", "2026-06-02 (188 дн.)", "на CoreBoard нет ссылки на видео (известна дата уровня)"]
+      ["Ashley Wave Trials", 100, "", "2026-06-02 (189 дн.)", "на CoreBoard нет ссылки на видео (известна дата уровня)"]
     ],
     "110": [
       "itzhealer",
-      ["Ashley Wave Trials", 93, "https://t.me/itzhealer/318", "2026-06-02 (188 дн.)", "видео не с YouTube (известна дата уровня)"]
+      ["Ashley Wave Trials", 93, "https://t.me/itzhealer/318", "2026-06-02 (189 дн.)", "видео не с YouTube (известна дата уровня)"]
     ],
     "127": [
       "privarskii",
-      ["Ashley Wave Trials", 81, "", "2026-06-02 (188 дн.)", "на CoreBoard нет ссылки на видео (известна дата уровня)"]
+      ["Ashley Wave Trials", 81, "", "2026-06-02 (189 дн.)", "на CoreBoard нет ссылки на видео (известна дата уровня)"]
     ],
     "14": [
       "weyolll3",
@@ -876,7 +880,7 @@
       ],
       "985": [
         "nSwish",
-        ["True Innards", 82, "https://www.youtube.com/watch?v=7mXTrunqWY8", "2023-11-03 (1130 дн.)", "дата видео (уровня нет на глобале)"]
+        ["True Innards", 82, "https://www.youtube.com/watch?v=7mXTrunqWY8", "2023-11-03 (1131 дн.)", "дата видео (уровня нет на глобале)"]
       ],
       "694": [
         "ViZeris",
@@ -888,11 +892,11 @@
       ],
       "121": [
         "Zeronium",
-        ["Lost in Time 2", 100, "https://www.youtube.com/watch?v=8i5GfTqb6oE&t=8s", "2026-09-05 (92 дн.)", "дата видео (уровня нет на глобале)"]
+        ["Lost in Time 2", 100, "https://www.youtube.com/watch?v=8i5GfTqb6oE&t=8s", "2026-09-05 (93 дн.)", "дата видео (уровня нет на глобале)"]
       ],
       "58": [
         "GuillExprex52",
-        ["Cyberpsychosis", 78, "https://www.youtube.com/watch?v=zT-lZSIt0Ps&t=8s", "2026-09-24 (73 дн.)", "дата видео (уровня нет на глобале)"]
+        ["Cyberpsychosis", 78, "https://www.youtube.com/watch?v=zT-lZSIt0Ps&t=8s", "2026-09-24 (74 дн.)", "дата видео (уровня нет на глобале)"]
       ],
       "315": [
         "Chiikawa",
@@ -900,11 +904,11 @@
       ],
       "9": [
         "Taiago",
-        ["Sweeping Demon 2", 87, "https://www.youtube.com/watch?v=asjSeDF7x5Y", "2026-10-10 (57 дн.)", "дата видео (уровня нет на глобале)"]
+        ["Sweeping Demon 2", 87, "https://www.youtube.com/watch?v=asjSeDF7x5Y", "2026-10-10 (58 дн.)", "дата видео (уровня нет на глобале)"]
       ],
       "1038": [
         "TGM05",
-        ["Marks", 100, "https://www.youtube.com/watch?v=cADGRDS4hkA", "2026-10-12 (55 дн.)", "дата видео (уровня нет на глобале)"]
+        ["Marks", 100, "https://www.youtube.com/watch?v=cADGRDS4hkA", "2026-10-12 (56 дн.)", "дата видео (уровня нет на глобале)"]
       ],
       "1020": [
         "Lingherr",
@@ -930,7 +934,7 @@
     "under_month": {"users": {
       "1012": [
         "Waltty",
-        ["IT MEANS EVERYTHING", 100, "https://www.youtube.com/watch?v=_QV11PEwiIo", "2026-11-13 (23 дн.)", "дата видео (уровня нет на глобале)"]
+        ["IT MEANS EVERYTHING", 100, "https://www.youtube.com/watch?v=_QV11PEwiIo", "2026-11-13 (24 дн.)", "дата видео (уровня нет на глобале)"]
       ],
       "23": [
         "Serpentical",
@@ -946,7 +950,7 @@
       ],
       "119": [
         "cc478",
-        ["Eternal Silence", 75, "https://youtu.be/Gp1RGALrw0g", "2026-11-23 (13 дн.)", "дата видео (уровня нет на глобале)"]
+        ["Eternal Silence", 75, "https://youtu.be/Gp1RGALrw0g", "2026-11-23 (14 дн.)", "дата видео (уровня нет на глобале)"]
       ]
     }}
   }
