@@ -162561,7 +162561,9 @@
   "37840": {
     "_name": "oliverbum",
     "other_lists": {
-      "pointercrate": [],
+      "pointercrate": [
+        73710
+      ],
       "wml": [],
       "coreboard": {}
     },
@@ -162875,7 +162877,8 @@
     },
     "channels": {
       "youtube": [
-        "https://www.youtube.com/@wMelbgd"
+        "https://www.youtube.com/@wMelbgd",
+        "https://www.youtube.com/@scytheofvysegd"
       ]
     }
   },
@@ -429794,6 +429797,11 @@
       ],
       "coreboard": {},
       "wml": []
+    },
+    "channels": {
+      "youtube": [
+        "https://www.youtube.com/@faisxg"
+      ]
     }
   },
   "pc73578": {
@@ -431334,6 +431342,11 @@
       ],
       "coreboard": {},
       "wml": []
+    },
+    "channels": {
+      "youtube": [
+        "https://www.youtube.com/@arixls7"
+      ]
     }
   },
   "26497": {
@@ -431424,6 +431437,11 @@
       ],
       "coreboard": {},
       "wml": []
+    },
+    "channels": {
+      "youtube": [
+        "https://www.youtube.com/@Poland2q"
+      ]
     }
   },
   "pc73627": {
@@ -434102,6 +434120,65 @@
     "other_lists": {
       "pointercrate": [
         73709
+      ],
+      "coreboard": {},
+      "wml": []
+    }
+  },
+  "64830": {
+    "_name": "Whzid",
+    "other_lists": {
+      "pointercrate": [],
+      "coreboard": {},
+      "wml": []
+    },
+    "channels": {
+      "youtube": [
+        "https://www.youtube.com/@Whzid"
+      ]
+    }
+  },
+  "64852": {
+    "_name": "r1m0",
+    "other_lists": {
+      "pointercrate": [],
+      "coreboard": {},
+      "wml": []
+    },
+    "channels": {
+      "youtube": [
+        "https://www.youtube.com/@R1m0ez"
+      ]
+    }
+  },
+  "64855": {
+    "_name": "Bubxgs",
+    "other_lists": {
+      "pointercrate": [],
+      "coreboard": {},
+      "wml": []
+    },
+    "channels": {
+      "youtube": [
+        "https://www.youtube.com/@Anatthema"
+      ]
+    }
+  },
+  "pc73711": {
+    "_name": "smoudertBE",
+    "other_lists": {
+      "pointercrate": [
+        73711
+      ],
+      "coreboard": {},
+      "wml": []
+    }
+  },
+  "pc73712": {
+    "_name": "hqze",
+    "other_lists": {
+      "pointercrate": [
+        73712
       ],
       "coreboard": {},
       "wml": []
