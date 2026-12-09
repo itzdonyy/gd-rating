@@ -60298,7 +60298,12 @@
         60636
       ],
       "wml": [],
-      "coreboard": {}
+      "coreboard": {
+        "main": {
+          "id": 3075,
+          "nick": "DemoXD"
+        }
+      }
     },
     "channels": {
       "youtube": [
@@ -119304,6 +119309,11 @@
       "pointercrate": [],
       "wml": [],
       "coreboard": {}
+    },
+    "channels": {
+      "youtube": [
+        "https://www.youtube.com/@pavlun4296"
+      ]
     }
   },
   "25061": {
@@ -434438,6 +434448,137 @@
     "other_lists": {
       "pointercrate": [
         73719
+      ],
+      "coreboard": {},
+      "wml": []
+    }
+  },
+  "35650": {
+    "_name": "MishkaUkr",
+    "other_lists": {
+      "pointercrate": [],
+      "coreboard": {},
+      "wml": []
+    },
+    "channels": {
+      "youtube": [
+        "https://www.youtube.com/@l1nyxgmd"
+      ]
+    }
+  },
+  "57048": {
+    "_name": "Nodajp",
+    "other_lists": {
+      "pointercrate": [],
+      "coreboard": {},
+      "wml": []
+    },
+    "channels": {
+      "youtube": [
+        "https://www.youtube.com/@notton_a.k.a"
+      ]
+    }
+  },
+  "58767": {
+    "_name": "TheCupOfTea",
+    "other_lists": {
+      "pointercrate": [],
+      "coreboard": {},
+      "wml": []
+    },
+    "channels": {
+      "youtube": [
+        "https://www.youtube.com/@chai_gd"
+      ]
+    }
+  },
+  "59014": {
+    "_name": "bnkr",
+    "other_lists": {
+      "pointercrate": [],
+      "coreboard": {},
+      "wml": []
+    },
+    "channels": {
+      "youtube": [
+        "https://www.youtube.com/@bnkrgmd0609"
+      ]
+    }
+  },
+  "62845": {
+    "_name": "floppius",
+    "other_lists": {
+      "pointercrate": [],
+      "coreboard": {},
+      "wml": []
+    },
+    "channels": {
+      "youtube": [
+        "https://www.youtube.com/@floppiusgmd"
+      ]
+    }
+  },
+  "64451": {
+    "_name": "Yurumi",
+    "other_lists": {
+      "pointercrate": [],
+      "coreboard": {},
+      "wml": []
+    },
+    "channels": {
+      "youtube": [
+        "https://www.youtube.com/@%D0%93%D0%B0%D0%BC%D1%81%D1%82%D0%B5%D1%80_%D0%BA%D0%BE%D0%BC%D0%B1%D0%B0%D1%82"
+      ]
+    }
+  },
+  "64961": {
+    "_name": "caca explosion",
+    "other_lists": {
+      "pointercrate": [],
+      "coreboard": {},
+      "wml": []
+    },
+    "channels": {
+      "youtube": [
+        "https://www.youtube.com/@gonzaacarp912"
+      ]
+    }
+  },
+  "pc73720": {
+    "_name": "Bigfardie-Chan",
+    "other_lists": {
+      "pointercrate": [
+        73720
+      ],
+      "coreboard": {},
+      "wml": []
+    }
+  },
+  "pc73721": {
+    "_name": "Noicent",
+    "other_lists": {
+      "pointercrate": [
+        73721
+      ],
+      "coreboard": {},
+      "wml": []
+    }
+  },
+  "pc73722": {
+    "_name": "z0n1x",
+    "other_lists": {
+      "pointercrate": [
+        73722
+      ],
+      "coreboard": {},
+      "wml": []
+    }
+  },
+  "pc73723": {
+    "_name": "guunaar",
+    "other_lists": {
+      "pointercrate": [
+        73723
       ],
       "coreboard": {},
       "wml": []
