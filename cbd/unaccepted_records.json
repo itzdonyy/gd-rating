@@ -44,7 +44,7 @@
     ],
     "253": [
       "notd4n1",
-      ["Acheron", 89, "https://www.youtube.com/watch?v=GepIwB66ltE", "2020-01-01 (2536 дн.)", "YouTube не отдал дату видео: WEB: LOGIN_REQUIRED: Sign in to confirm you’re not a bot; ANDROID: HTTPError HTTP Error 400: Bad Request; страница: на странице видео нет даты (видео удалено или закрыто) (известна дата уровня)"]
+      ["Acheron", 89, "https://www.youtube.com/watch?v=GepIwB66ltE", "2020-01-01 (2536 дн.)", "YouTube не отдал дату видео: WEB: LOGIN_REQUIRED: Sign in to confirm you’re not a bot; ANDROID: HTTPError HTTP Error 400: Bad Request; страница: YouTube просит подтвердить, что вы не бот (известна дата уровня)"]
     ],
     "270": [
       "TrollFaceGaming",
@@ -91,7 +91,7 @@
     ],
     "423": [
       "WozertWW",
-      ["Acheron", 72, "https://www.youtube.com/watch?v=Cd2dLP5yJUs", "2020-01-01 (2536 дн.)", "YouTube не отдал дату видео: WEB: LOGIN_REQUIRED: Sign in to confirm you’re not a bot; ANDROID: HTTPError HTTP Error 400: Bad Request; страница: YouTube просит подтвердить, что вы не бот (известна дата уровня)"]
+      ["Acheron", 72, "https://www.youtube.com/watch?v=Cd2dLP5yJUs", "2020-01-01 (2536 дн.)", "YouTube не отдал дату видео: WEB: LOGIN_REQUIRED: Sign in to confirm you're human; ANDROID: HTTPError HTTP Error 400: Bad Request; страница: YouTube просит подтвердить, что вы не бот (известна дата уровня)"]
     ],
     "433": [
       "Saitama",
@@ -317,7 +317,7 @@
     ],
     "865": [
       "lisyteam1230",
-      ["poocubed", 75, "https://www.youtube.com/watch?v=E_8SmMvsLGk", "2022-11-01 (1501 дн.)", "YouTube не отдал дату видео: WEB: LOGIN_REQUIRED: Sign in to confirm you’re not a bot; ANDROID: HTTPError HTTP Error 400: Bad Request; страница: YouTube просит подтвердить, что вы не бот (известна дата уровня)"]
+      ["poocubed", 75, "https://www.youtube.com/watch?v=E_8SmMvsLGk", "2022-11-01 (1501 дн.)", "YouTube не отдал дату видео: WEB: LOGIN_REQUIRED: Sign in to confirm you’re not a bot; ANDROID: HTTPError HTTP Error 400: Bad Request; страница: на странице видео нет даты (видео удалено или закрыто) (известна дата уровня)"]
     ],
     "1067": [
       "shiza17",
@@ -402,10 +402,6 @@
     "1201": [
       "GMD_Zern0",
       ["Saul Goodman", 86, "https://youtu.be/kAtNrWnXaZQ", "2023-05-30 (1291 дн.)", "YouTube не отдал дату видео: WEB: LOGIN_REQUIRED: Sign in to confirm you’re not a bot; ANDROID: HTTPError HTTP Error 400: Bad Request; страница: YouTube просит подтвердить, что вы не бот (известна дата уровня)"]
-    ],
-    "3058": [
-      "kyokigd",
-      ["Saul Goodman", 100, "https://youtu.be/-AsjjVeJZjE", "2023-05-30 (1291 дн.)", "YouTube не отдал дату видео: WEB: LOGIN_REQUIRED: Sign in to confirm you’re not a bot; ANDROID: HTTPError HTTP Error 400: Bad Request; страница: YouTube просит подтвердить, что вы не бот (известна дата уровня)"]
     ],
     "277": [
       "The_Bat0",
@@ -592,7 +588,7 @@
     "7": [
       "SerVax",
       ["Amethyst", 69, "https://www.youtube.com/watch?v=AyrGJ-VGoeY", "2025-05-25 (564 дн.)", "YouTube не отдал дату видео: WEB: LOGIN_REQUIRED: Sign in to confirm you’re not a bot; ANDROID: HTTPError HTTP Error 400: Bad Request; страница: YouTube просит подтвердить, что вы не бот (известна дата уровня)"],
-      ["Green Bullet", 91, "https://www.youtube.com/live/srZeJx2DYBE?si=uQ98_yKWUMaJcHm0&t=6199", "2026-07-25 (138 дн.)", "YouTube не отдал дату видео: WEB: LOGIN_REQUIRED: Sign in to confirm you’re not a bot; ANDROID: HTTPError HTTP Error 400: Bad Request; страница: YouTube просит подтвердить, что вы не бот (известна дата уровня)"]
+      ["Green Bullet", 91, "https://www.youtube.com/live/srZeJx2DYBE?si=uQ98_yKWUMaJcHm0&t=6199", "2026-07-25 (139 дн.)", "YouTube не отдал дату видео: WEB: LOGIN_REQUIRED: Sign in to confirm you’re not a bot; ANDROID: HTTPError HTTP Error 400: Bad Request; страница: YouTube просит подтвердить, что вы не бот (известна дата уровня)"]
     ],
     "25": [
       "xalval",
@@ -700,7 +696,7 @@
     ],
     "26": [
       "Cryostaz",
-      ["Green Bullet", 89, "https://youtu.be/47zyB_8n_Ug", "2026-07-25 (138 дн.)", "YouTube не отдал дату видео: WEB: LOGIN_REQUIRED: Sign in to confirm you’re not a bot; ANDROID: HTTPError HTTP Error 400: Bad Request; страница: YouTube просит подтвердить, что вы не бот (известна дата уровня)"]
+      ["Green Bullet", 89, "https://youtu.be/47zyB_8n_Ug", "2026-07-25 (139 дн.)", "YouTube не отдал дату видео: WEB: LOGIN_REQUIRED: Sign in to confirm you’re not a bot; ANDROID: HTTPError HTTP Error 400: Bad Request; страница: YouTube просит подтвердить, что вы не бот (известна дата уровня)"]
     ],
     "33": [
       "Sharkified",
