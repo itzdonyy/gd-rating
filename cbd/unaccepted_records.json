@@ -4,7 +4,7 @@
     "under_month": {"users": {
       "2860": [
         "qzerdd",
-        ["The Golden", 100, "https://www.youtube.com/watch?v=Pq6s80F5J3Y", "2026-11-21 (19 дн.)", "дата видео"]
+        ["The Golden", 100, "https://www.youtube.com/watch?v=Pq6s80F5J3Y", "2026-11-21 (20 дн.)", "дата видео"]
       ]
     }}
   },
@@ -91,7 +91,7 @@
     ],
     "423": [
       "WozertWW",
-      ["Acheron", 72, "https://www.youtube.com/watch?v=Cd2dLP5yJUs", "2020-01-01 (2536 дн.)", "YouTube не отдал дату видео: WEB: LOGIN_REQUIRED: Sign in to confirm you're human; ANDROID: HTTPError HTTP Error 400: Bad Request; страница: YouTube просит подтвердить, что вы не бот (известна дата уровня)"]
+      ["Acheron", 72, "https://www.youtube.com/watch?v=Cd2dLP5yJUs", "2020-01-01 (2536 дн.)", "YouTube не отдал дату видео: WEB: LOGIN_REQUIRED: Sign in to confirm you’re not a bot; ANDROID: HTTPError HTTP Error 400: Bad Request; страница: YouTube просит подтвердить, что вы не бот (известна дата уровня)"]
     ],
     "433": [
       "Saitama",
@@ -168,10 +168,6 @@
       ["Slaughterhouse", 95, "https://www.youtube.com/watch?v=1_kFBe4osF8", "2020-01-01 (2536 дн.)", "YouTube не отдал дату видео: WEB: LOGIN_REQUIRED: Sign in to confirm you’re not a bot; ANDROID: HTTPError HTTP Error 400: Bad Request; страница: YouTube просит подтвердить, что вы не бот (известна дата уровня)"],
       ["andromeda", 57, "https://www.youtube.com/watch?v=aOKRLVvCNak", "2025-01-28 (681 дн.)", "YouTube не отдал дату видео: WEB: LOGIN_REQUIRED: Sign in to confirm you’re not a bot; ANDROID: HTTPError HTTP Error 400: Bad Request; страница: YouTube просит подтвердить, что вы не бот (известна дата уровня)"]
     ],
-    "698": [
-      "Pe3oHaHc",
-      ["Firework", 100, "https://youtu.be/XsCU-RO-urE", "2020-01-01 (2536 дн.)", "YouTube не отдал дату видео: WEB: LOGIN_REQUIRED: Sign in to confirm you’re not a bot; ANDROID: HTTPError HTTP Error 400: Bad Request; страница: YouTube просит подтвердить, что вы не бот (известна дата уровня)"]
-    ],
     "709": [
       "Zaro7",
       ["Silent clubstep", 73, "https://www.youtube.com/watch?v=MIClRYUXlxE", "2020-01-01 (2536 дн.)", "YouTube не отдал дату видео: WEB: LOGIN_REQUIRED: Sign in to confirm you’re not a bot; ANDROID: HTTPError HTTP Error 400: Bad Request; страница: YouTube просит подтвердить, что вы не бот (известна дата уровня)"]
@@ -186,7 +182,7 @@
     ],
     "793": [
       "frol1k",
-      ["Acheron", 62, "https://youtu.be/BhnoTvRPqoY", "2020-01-01 (2536 дн.)", "YouTube не отдал дату видео: WEB: LOGIN_REQUIRED: Sign in to confirm you’re not a bot; ANDROID: HTTPError HTTP Error 400: Bad Request; страница: YouTube просит подтвердить, что вы не бот (известна дата уровня)"]
+      ["Acheron", 62, "https://youtu.be/BhnoTvRPqoY", "2020-01-01 (2536 дн.)", "YouTube не отдал дату видео: WEB: LOGIN_REQUIRED: Sign in to confirm you’re not a bot; ANDROID: HTTPError HTTP Error 400: Bad Request; страница: на странице видео нет даты (видео удалено или закрыто) (известна дата уровня)"]
     ],
     "811": [
       "strderrr",
@@ -317,7 +313,7 @@
     ],
     "865": [
       "lisyteam1230",
-      ["poocubed", 75, "https://www.youtube.com/watch?v=E_8SmMvsLGk", "2022-11-01 (1501 дн.)", "YouTube не отдал дату видео: WEB: LOGIN_REQUIRED: Sign in to confirm you’re not a bot; ANDROID: HTTPError HTTP Error 400: Bad Request; страница: на странице видео нет даты (видео удалено или закрыто) (известна дата уровня)"]
+      ["poocubed", 75, "https://www.youtube.com/watch?v=E_8SmMvsLGk", "2022-11-01 (1501 дн.)", "YouTube не отдал дату видео: WEB: LOGIN_REQUIRED: Sign in to confirm you’re not a bot; ANDROID: HTTPError HTTP Error 400: Bad Request; страница: YouTube просит подтвердить, что вы не бот (известна дата уровня)"]
     ],
     "1067": [
       "shiza17",
@@ -411,10 +407,6 @@
       "GuitGuit",
       ["KOCMOC", 100, "https://youtu.be/yW9TZyGHLOs", "2023-06-01 (1289 дн.)", "YouTube не отдал дату видео: WEB: LOGIN_REQUIRED: Sign in to confirm you’re not a bot; ANDROID: HTTPError HTTP Error 400: Bad Request; страница: YouTube просит подтвердить, что вы не бот (известна дата уровня)"]
     ],
-    "721": [
-      "Liamkn08",
-      ["KOCMOC", 100, "", "2023-06-01 (1289 дн.)", "на CoreBoard нет ссылки на видео (известна дата уровня)"]
-    ],
     "1093": [
       "Abibus",
       ["KOCMOC", 82, "https://t.me/rcgdrating/5118?single", "2023-06-01 (1289 дн.)", "видео не с YouTube (известна дата уровня)"]
@@ -497,28 +489,28 @@
     ],
     "57": [
       "Whizkid05",
-      ["Nullscapes", 83, "https://www.youtube.com/watch?v=JbpaY1sZk3k", "2024-10-03 (798 дн.)", "YouTube не отдал дату видео: WEB: LOGIN_REQUIRED: Sign in to confirm you’re not a bot; ANDROID: HTTPError HTTP Error 400: Bad Request; страница: YouTube просит подтвердить, что вы не бот (известна дата уровня)"],
+      ["Nullscapes", 83, "https://www.youtube.com/watch?v=JbpaY1sZk3k", "2024-10-03 (799 дн.)", "YouTube не отдал дату видео: WEB: LOGIN_REQUIRED: Sign in to confirm you’re not a bot; ANDROID: HTTPError HTTP Error 400: Bad Request; страница: YouTube просит подтвердить, что вы не бот (известна дата уровня)"],
       ["BOOBAWAMBA", 60, "https://www.youtube.com/watch?v=U_Qv-w2_d1g", "2024-11-17 (753 дн.)", "YouTube не отдал дату видео: WEB: LOGIN_REQUIRED: Sign in to confirm you’re not a bot; ANDROID: HTTPError HTTP Error 400: Bad Request; страница: YouTube просит подтвердить, что вы не бот (известна дата уровня)"]
     ],
     "102": [
       "Slaylarius",
-      ["Nullscapes", 63, "https://www.youtube.com/watch?v=nQxTYmhUAHI", "2024-10-03 (798 дн.)", "YouTube не отдал дату видео: WEB: LOGIN_REQUIRED: Sign in to confirm you’re not a bot; ANDROID: HTTPError HTTP Error 400: Bad Request; страница: YouTube просит подтвердить, что вы не бот (известна дата уровня)"]
+      ["Nullscapes", 63, "https://www.youtube.com/watch?v=nQxTYmhUAHI", "2024-10-03 (799 дн.)", "YouTube не отдал дату видео: WEB: LOGIN_REQUIRED: Sign in to confirm you’re not a bot; ANDROID: HTTPError HTTP Error 400: Bad Request; страница: YouTube просит подтвердить, что вы не бот (известна дата уровня)"]
     ],
     "225": [
       "Adri420",
-      ["Nullscapes", 82, "https://www.youtube.com/watch?v=Kw5IWq8KyjM", "2024-10-03 (798 дн.)", "YouTube не отдал дату видео: WEB: LOGIN_REQUIRED: Sign in to confirm you’re not a bot; ANDROID: HTTPError HTTP Error 400: Bad Request; страница: YouTube просит подтвердить, что вы не бот (известна дата уровня)"]
+      ["Nullscapes", 82, "https://www.youtube.com/watch?v=Kw5IWq8KyjM", "2024-10-03 (799 дн.)", "YouTube не отдал дату видео: WEB: LOGIN_REQUIRED: Sign in to confirm you’re not a bot; ANDROID: HTTPError HTTP Error 400: Bad Request; страница: YouTube просит подтвердить, что вы не бот (известна дата уровня)"]
     ],
     "479": [
       "Anro",
-      ["Nullscapes", 57, "https://www.youtube.com/watch?v=hc55r9jCaRs", "2024-10-03 (798 дн.)", "YouTube не отдал дату видео: WEB: LOGIN_REQUIRED: Sign in to confirm you’re not a bot; ANDROID: HTTPError HTTP Error 400: Bad Request; страница: YouTube просит подтвердить, что вы не бот (известна дата уровня)"]
+      ["Nullscapes", 57, "https://www.youtube.com/watch?v=hc55r9jCaRs", "2024-10-03 (799 дн.)", "YouTube не отдал дату видео: WEB: LOGIN_REQUIRED: Sign in to confirm you’re not a bot; ANDROID: HTTPError HTTP Error 400: Bad Request; страница: YouTube просит подтвердить, что вы не бот (известна дата уровня)"]
     ],
     "544": [
       "garbag",
-      ["Nullscapes", 59, "https://www.youtube.com/watch?v=hDRiCta4hLA", "2024-10-03 (798 дн.)", "YouTube не отдал дату видео: WEB: LOGIN_REQUIRED: Sign in to confirm you’re not a bot; ANDROID: HTTPError HTTP Error 400: Bad Request; страница: YouTube просит подтвердить, что вы не бот (известна дата уровня)"]
+      ["Nullscapes", 59, "https://www.youtube.com/watch?v=hDRiCta4hLA", "2024-10-03 (799 дн.)", "YouTube не отдал дату видео: WEB: LOGIN_REQUIRED: Sign in to confirm you're human; ANDROID: HTTPError HTTP Error 400: Bad Request; страница: YouTube просит подтвердить, что вы не бот (известна дата уровня)"]
     ],
     "1695": [
       "Borde",
-      ["Nullscapes", 100, "", "2024-10-03 (798 дн.)", "на CoreBoard нет ссылки на видео (известна дата уровня)"]
+      ["Nullscapes", 100, "", "2024-10-03 (799 дн.)", "на CoreBoard нет ссылки на видео (известна дата уровня)"]
     ],
     "286": [
       "RicoLP",
@@ -596,7 +588,7 @@
     ],
     "31": [
       "Cursed",
-      ["Thinking Space II", 71, "https://www.youtube.com/watch?v=H83uOfkd2RQ", "2025-05-25 (564 дн.)", "YouTube не отдал дату видео: WEB: LOGIN_REQUIRED: Sign in to confirm you’re not a bot; ANDROID: HTTPError HTTP Error 400: Bad Request; страница: YouTube просит подтвердить, что вы не бот (известна дата уровня)"]
+      ["Thinking Space II", 71, "https://www.youtube.com/watch?v=H83uOfkd2RQ", "2025-05-25 (564 дн.)", "YouTube не отдал дату видео: WEB: LOGIN_REQUIRED: Sign in to confirm you're human; ANDROID: HTTPError HTTP Error 400: Bad Request; страница: YouTube просит подтвердить, что вы не бот (известна дата уровня)"]
     ],
     "44": [
       "DeividG",
@@ -652,7 +644,7 @@
     ],
     "133": [
       "lua",
-      ["Quanteuse processing", 100, "https://youtu.be/3GvuohNOc9A", "2025-12-21 (354 дн.)", "YouTube не отдал дату видео: WEB: LOGIN_REQUIRED: Sign in to confirm you’re not a bot; ANDROID: HTTPError HTTP Error 400: Bad Request; страница: YouTube просит подтвердить, что вы не бот (известна дата уровня)"]
+      ["Quanteuse processing", 100, "https://youtu.be/3GvuohNOc9A", "2025-12-21 (355 дн.)", "YouTube не отдал дату видео: WEB: LOGIN_REQUIRED: Sign in to confirm you’re not a bot; ANDROID: HTTPError HTTP Error 400: Bad Request; страница: YouTube просит подтвердить, что вы не бот (известна дата уровня)"]
     ],
     "2880": [
       "kotyarachik",
@@ -692,7 +684,7 @@
     ],
     "14": [
       "weyolll3",
-      ["The Bloop", 100, "", "2026-07-17 (146 дн.)", "на CoreBoard нет ссылки на видео (известна дата уровня)"]
+      ["The Bloop", 100, "", "2026-07-17 (147 дн.)", "на CoreBoard нет ссылки на видео (известна дата уровня)"]
     ],
     "26": [
       "Cryostaz",
@@ -720,27 +712,27 @@
     ],
     "76": [
       "Cuatrocientos",
-      ["Fiberglass", 100, "https://youtu.be/Y-9fjRo8oKg", "2026-11-30 (10 дн.)", "YouTube не отдал дату видео: WEB: LOGIN_REQUIRED: Sign in to confirm you’re not a bot; ANDROID: HTTPError HTTP Error 400: Bad Request; страница: YouTube просит подтвердить, что вы не бот (известна дата уровня)"]
+      ["Fiberglass", 100, "https://youtu.be/Y-9fjRo8oKg", "2026-11-30 (11 дн.)", "YouTube не отдал дату видео: WEB: LOGIN_REQUIRED: Sign in to confirm you’re not a bot; ANDROID: HTTPError HTTP Error 400: Bad Request; страница: YouTube просит подтвердить, что вы не бот (известна дата уровня)"]
     ],
     "216": [
       "geodom",
-      ["Fiberglass", 100, "https://www.youtube.com/watch?v=qq1asTLNgqo", "2026-11-30 (10 дн.)", "YouTube не отдал дату видео: WEB: LOGIN_REQUIRED: Sign in to confirm you’re not a bot; ANDROID: HTTPError HTTP Error 400: Bad Request; страница: YouTube просит подтвердить, что вы не бот (известна дата уровня)"]
+      ["Fiberglass", 100, "https://www.youtube.com/watch?v=qq1asTLNgqo", "2026-11-30 (11 дн.)", "YouTube не отдал дату видео: WEB: LOGIN_REQUIRED: Sign in to confirm you’re not a bot; ANDROID: HTTPError HTTP Error 400: Bad Request; страница: YouTube просит подтвердить, что вы не бот (известна дата уровня)"]
     ],
     "268": [
       "Meyrist",
-      ["Fiberglass", 100, "https://youtu.be/0_N1_Est7fU", "2026-11-30 (10 дн.)", "YouTube не отдал дату видео: WEB: LOGIN_REQUIRED: Sign in to confirm you’re not a bot; ANDROID: HTTPError HTTP Error 400: Bad Request; страница: YouTube просит подтвердить, что вы не бот (известна дата уровня)"]
+      ["Fiberglass", 100, "https://youtu.be/0_N1_Est7fU", "2026-11-30 (11 дн.)", "YouTube не отдал дату видео: WEB: LOGIN_REQUIRED: Sign in to confirm you’re not a bot; ANDROID: HTTPError HTTP Error 400: Bad Request; страница: YouTube просит подтвердить, что вы не бот (известна дата уровня)"]
     ],
     "285": [
       "Trixsm",
-      ["Fiberglass", 100, "https://youtu.be/r45irAoOKAQ", "2026-11-30 (10 дн.)", "YouTube не отдал дату видео: WEB: LOGIN_REQUIRED: Sign in to confirm you’re not a bot; ANDROID: HTTPError HTTP Error 400: Bad Request; страница: YouTube просит подтвердить, что вы не бот (известна дата уровня)"]
+      ["Fiberglass", 100, "https://youtu.be/r45irAoOKAQ", "2026-11-30 (11 дн.)", "YouTube не отдал дату видео: WEB: LOGIN_REQUIRED: Sign in to confirm you’re not a bot; ANDROID: HTTPError HTTP Error 400: Bad Request; страница: YouTube просит подтвердить, что вы не бот (известна дата уровня)"]
     ],
     "304": [
       "Hels",
-      ["Fiberglass", 100, "https://youtu.be/fFazE3axL2o", "2026-11-30 (10 дн.)", "YouTube не отдал дату видео: WEB: LOGIN_REQUIRED: Sign in to confirm you’re not a bot; ANDROID: HTTPError HTTP Error 400: Bad Request; страница: YouTube просит подтвердить, что вы не бот (известна дата уровня)"]
+      ["Fiberglass", 100, "https://youtu.be/fFazE3axL2o", "2026-11-30 (11 дн.)", "YouTube не отдал дату видео: WEB: LOGIN_REQUIRED: Sign in to confirm you’re not a bot; ANDROID: HTTPError HTTP Error 400: Bad Request; страница: YouTube просит подтвердить, что вы не бот (известна дата уровня)"]
     ],
     "1952": [
       "Xem",
-      ["Fiberglass", 100, "https://youtu.be/jrFoCKpQe7U", "2026-11-30 (10 дн.)", "YouTube не отдал дату видео: WEB: LOGIN_REQUIRED: Sign in to confirm you’re not a bot; ANDROID: HTTPError HTTP Error 400: Bad Request; страница: YouTube просит подтвердить, что вы не бот (известна дата уровня)"]
+      ["Fiberglass", 100, "https://youtu.be/jrFoCKpQe7U", "2026-11-30 (11 дн.)", "YouTube не отдал дату видео: WEB: LOGIN_REQUIRED: Sign in to confirm you’re not a bot; ANDROID: HTTPError HTTP Error 400: Bad Request; страница: YouTube просит подтвердить, что вы не бот (известна дата уровня)"]
     ]
   }},
   "not_in_global": {
