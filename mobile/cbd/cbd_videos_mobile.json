@@ -1702,6 +1702,12 @@
     "250": [
       "Esc4pe",
       ["On Sight", 100, ""]
+    ],
+    "251": [
+      "ethernall60hz",
+      ["Sonic Wave", 100, ""],
+      ["Bloodlust", 69, ""],
+      ["Athanatos", 100, ""]
     ]
   }
 }
