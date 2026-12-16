@@ -126633,7 +126633,12 @@
     "other_lists": {
       "pointercrate": [],
       "wml": [],
-      "coreboard": {}
+      "coreboard": {
+        "main": {
+          "id": 3116,
+          "nick": "тумбочка"
+        }
+      }
     },
     "channels": {
       "youtube": [
@@ -173564,7 +173569,12 @@
     "other_lists": {
       "pointercrate": [],
       "wml": [],
-      "coreboard": {}
+      "coreboard": {
+        "main": {
+          "id": 3112,
+          "nick": "Naso41ck"
+        }
+      }
     },
     "channels": {
       "youtube": [
@@ -360166,7 +360176,12 @@
         64630
       ],
       "wml": [],
-      "coreboard": {}
+      "coreboard": {
+        "main": {
+          "id": 3114,
+          "nick": "gus"
+        }
+      }
     },
     "channels": {
       "youtube": [
@@ -365632,7 +365647,12 @@
         65498
       ],
       "wml": [],
-      "coreboard": {}
+      "coreboard": {
+        "main": {
+          "id": 3115,
+          "nick": "vjwhl"
+        }
+      }
     },
     "channels": {
       "youtube": [
@@ -438516,6 +438536,55 @@
     "other_lists": {
       "pointercrate": [
         73878
+      ],
+      "coreboard": {},
+      "wml": []
+    }
+  },
+  "24503": {
+    "_name": "Owayne",
+    "other_lists": {
+      "pointercrate": [],
+      "coreboard": {},
+      "wml": []
+    },
+    "channels": {
+      "youtube": [
+        "https://www.youtube.com/@owaynea6"
+      ]
+    }
+  },
+  "65763": {
+    "_name": "kly",
+    "other_lists": {
+      "pointercrate": [],
+      "coreboard": {},
+      "wml": []
+    },
+    "channels": {
+      "youtube": [
+        "https://www.youtube.com/@kly2108"
+      ]
+    }
+  },
+  "65766": {
+    "_name": "FOSI",
+    "other_lists": {
+      "pointercrate": [],
+      "coreboard": {},
+      "wml": []
+    },
+    "channels": {
+      "youtube": [
+        "https://www.youtube.com/@muhammadfaseeh9914"
+      ]
+    }
+  },
+  "pc73879": {
+    "_name": "levpov",
+    "other_lists": {
+      "pointercrate": [
+        73879
       ],
       "coreboard": {},
       "wml": []
