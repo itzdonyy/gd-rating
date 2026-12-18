@@ -1758,3 +1758,12 @@
     общие каналы: https://www.youtube.com/@chaynik_umniy
     поглощено: wml5147 (MicroPeople), аккаунты: {'wml': [5147]}
 
+===== 2026-12-18 07:35:54 UTC: склеено групп 2, поглощено записей 2 =====
+СКЛЕЕНО В 29689 (Oveeer)
+    общие каналы: https://www.youtube.com/@Oveeergoat
+    поглощено: pc73757 (Oveeer), аккаунты: {'pointercrate': [73757]}
+
+СКЛЕЕНО В 30695 (chain)
+    общие каналы: https://www.youtube.com/@chainazoid
+    поглощено: pc73758 (chainazoid), аккаунты: {'pointercrate': [73758]}
+
