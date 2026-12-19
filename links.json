@@ -97442,7 +97442,12 @@
         71537
       ],
       "wml": [],
-      "coreboard": {}
+      "coreboard": {
+        "main": {
+          "id": 3128,
+          "nick": "maddy"
+        }
+      }
     },
     "channels": {
       "youtube": [
@@ -395715,7 +395720,12 @@
         70868
       ],
       "wml": [],
-      "coreboard": {}
+      "coreboard": {
+        "main": {
+          "id": 3127,
+          "nick": "idkwtph"
+        }
+      }
     },
     "channels": {
       "youtube": [
@@ -439512,6 +439522,32 @@
       ],
       "coreboard": {},
       "wml": []
+    }
+  },
+  "51039": {
+    "_name": "GMD balashiha",
+    "other_lists": {
+      "pointercrate": [],
+      "coreboard": {},
+      "wml": []
+    },
+    "channels": {
+      "youtube": [
+        "https://www.youtube.com/@GMDBALASHIHA"
+      ]
+    }
+  },
+  "58307": {
+    "_name": "kera",
+    "other_lists": {
+      "pointercrate": [],
+      "coreboard": {},
+      "wml": []
+    },
+    "channels": {
+      "youtube": [
+        "https://www.youtube.com/@sharkyby"
+      ]
     }
   }
 }
