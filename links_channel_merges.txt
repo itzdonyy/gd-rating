@@ -1772,3 +1772,8 @@
     общие каналы: https://www.youtube.com/@Ethermeral
     поглощено: pc70415 (Ethermeral), аккаунты: {'pointercrate': [70415], 'coreboard': ['main:2813']}
 
+===== 2026-12-20 01:26:58 UTC: склеено групп 1, поглощено записей 1 =====
+СКЛЕЕНО В 68895 (m3tis)
+    общие каналы: https://www.youtube.com/@metisgd
+    поглощено: pc54728 ([ARMED] metis86), аккаунты: {'pointercrate': [54728], 'coreboard': ['main:902']}
+
