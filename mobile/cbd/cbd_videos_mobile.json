@@ -712,7 +712,7 @@
     "83": [
       "TeoZin",
       ["Fragile", 97, ""],
-      ["Arctic Lights", 100, ""],
+      ["Arctic Lights", 100, "https://www.youtube.com/watch?v=O5SuXS8JsFA"],
       ["kowareta", 100, "https://www.youtube.com/watch?v=QGWPy6_0H1c"],
       ["Wasureta", 100, "https://www.youtube.com/watch?v=-HwpZSt89tU"],
       ["Sonic Wave", 100, "https://www.youtube.com/watch?v=Ace7rnlST1w"],
@@ -1733,6 +1733,13 @@
       "Legacy374",
       ["Arctic Lights", 100, ""],
       ["The Reaper", 100, ""]
+    ],
+    "258": [
+      "FaNg132",
+      ["Sonic Wave", 100, ""],
+      ["Quantum Processing", 100, ""],
+      ["Athanatos", 100, ""],
+      ["Blade of Justice", 100, ""]
     ]
   }
 }
