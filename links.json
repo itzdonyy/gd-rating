@@ -138321,7 +138321,12 @@
     "other_lists": {
       "pointercrate": [],
       "wml": [],
-      "coreboard": {}
+      "coreboard": {
+        "main": {
+          "id": 3135,
+          "nick": "neverm1nd"
+        }
+      }
     },
     "channels": {
       "youtube": [
@@ -440148,6 +440153,29 @@
     "other_lists": {
       "pointercrate": [
         73934
+      ],
+      "coreboard": {},
+      "wml": []
+    }
+  },
+  "63511": {
+    "_name": "Raketenoscar",
+    "other_lists": {
+      "pointercrate": [],
+      "coreboard": {},
+      "wml": []
+    },
+    "channels": {
+      "youtube": [
+        "https://www.youtube.com/@Raketenoscar"
+      ]
+    }
+  },
+  "pc73935": {
+    "_name": "Rypo",
+    "other_lists": {
+      "pointercrate": [
+        73935
       ],
       "coreboard": {},
       "wml": []
