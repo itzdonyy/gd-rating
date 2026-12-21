@@ -1,5 +1,9 @@
 {
   "users": {
+    "2580": [
+      "Sorcen",
+      ["Waterfall", 100, "https://youtu.be/1vxDci_AcPE?si=HTJBJPlb2i9Re3JS"]
+    ],
     "1259": [
       "Xcio",
       ["UNKNOWN", 100, "https://youtu.be/pvhnQRG6l-8"]
@@ -7,10 +11,6 @@
     "2982": [
       "purifyy",
       ["Solar Flare", 100, "https://youtu.be/9xBM1Z5Gwg4?si=u7BobMoAFSEsDSc9"]
-    ],
-    "3057": [
-      "Lofkaaaa",
-      ["shimmer", 100, "https://youtu.be/k16h_PwMG0o?si=VgM3L6oCyX3yib6G"]
     ]
   }
 }
