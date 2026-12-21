@@ -122,9 +122,9 @@
       ["Tidal Wave", 100, "https://www.youtube.com/watch?v=V4RiH7Jwgf8"],
       ["Antarctic Lights", 100, "https://www.youtube.com/watch?v=Z1snChQCzX4"],
       ["The Bloop", 100, "https://www.youtube.com/watch?v=yTPwPS6lEpc"],
+      ["Ashley Wave Trials", 100, ""],
       ["Subsuming Vortex", 100, "https://www.youtube.com/watch?v=oso6-DfDdN0"],
-      ["Ultra Paracosm", 100, "https://www.youtube.com/watch?v=a8dMZWL8FVg"],
-      ["Avernus", 100, "https://www.youtube.com/watch?v=e4D9jIV68HU"]
+      ["Ultra Paracosm", 100, "https://www.youtube.com/watch?v=a8dMZWL8FVg"]
     ],
     "15": [
       "zLevii",
@@ -553,7 +553,7 @@
       "SharkyGa",
       ["Quanteuse processing", 100, "https://www.youtube.com/watch?v=WykKjOMhjMo"],
       ["Tunnel of Despair", 100, "https://www.youtube.com/watch?v=3CtPHgLJjkM"],
-      ["Subterminal Point", 100, ""],
+      ["Subterminal Point", 100, "https://www.youtube.com/watch?v=gzZSVKlbavc"],
       ["Slaughterhouse", 100, "https://www.youtube.com/watch?v=W-NEQ3B9N28"],
       ["KOCMOC", 100, "https://www.youtube.com/watch?v=U54S-AnZt0U"],
       ["BEING HOME", 100, "https://www.youtube.com/watch?v=PzitsNPeeU0"]
@@ -753,7 +753,7 @@
       ["Acheron", 100, "https://www.youtube.com/watch?v=Njmrj0npTAk"],
       ["Kyouki", 100, "https://www.youtube.com/watch?v=TaTY9y7KuTs"],
       ["Slaughterhouse", 100, "https://www.youtube.com/watch?v=JSgBGiJ04KU"],
-      ["Snowbound", 100, ""],
+      ["Snowbound", 100, "https://www.youtube.com/watch?v=fOcX3MyBmSI"],
       ["Firework", 100, "https://www.youtube.com/watch?v=tiBl_y31ixs"]
     ],
     "86": [
@@ -825,8 +825,8 @@
       ["Abyss of Darkness", 100, "https://www.youtube.com/watch?v=na77qV37mVs"],
       ["Acheron", 100, "https://www.youtube.com/watch?v=Qfva3Zjox9g"],
       ["Slaughterhouse", 100, "https://www.youtube.com/watch?v=fQfkT2ju9Bw"],
-      ["Deimos", 100, "https://www.youtube.com/watch?v=pkCO62XRJbY"],
-      ["Sevvend Clubstar", 69, ""]
+      ["Sevvend Clubstar", 72, ""],
+      ["Deimos", 100, "https://www.youtube.com/watch?v=pkCO62XRJbY"]
     ],
     "94": [
       "niwox",
@@ -21971,6 +21971,7 @@
       ["Tartarus", 100, "https://www.youtube.com/watch?v=Xz8UDTRQEVQ"],
       ["Promethean", 100, "https://www.youtube.com/watch?v=n49NI1RNIgI"],
       ["Renevant", 100, "https://www.youtube.com/watch?v=5j74kV7l_k4"],
+      ["shimmer", 100, "https://www.youtube.com/watch?v=k16h_PwMG0o"],
       ["SUPERHATEMEWORLD", 100, "https://www.youtube.com/watch?v=Zj_Iz88033Q"]
     ],
     "3058": [
@@ -22128,7 +22129,8 @@
       "clandd",
       ["poocubed", 100, "https://www.youtube.com/watch?v=sJXTCaBPxU4"],
       ["UNKNOWN", 100, ""],
-      ["The Golden", 100, "https://www.youtube.com/watch?v=QsXdR12rWlU"]
+      ["The Golden", 100, "https://www.youtube.com/watch?v=QsXdR12rWlU"],
+      ["Trotil", 100, ""]
     ],
     "3087": [
       "fwello",
@@ -22352,6 +22354,13 @@
     "3135": [
       "neverm1nd",
       ["SARY NEVER CLEAR (Optic Sunflow)", 91, ""]
+    ],
+    "3136": [
+      "QuNour",
+      ["The Golden", 100, "https://www.youtube.com/watch?v=XwS7-I_H-0o"],
+      ["Crimson Planet", 100, "https://www.youtube.com/watch?v=pzf_qgh0fqY"],
+      ["Cognition", 100, "https://www.youtube.com/watch?v=N2LZW5gh_nI"],
+      ["Cobwebs", 100, "https://www.youtube.com/watch?v=Y0TCdvm4TZ4"]
     ]
   }
 }
