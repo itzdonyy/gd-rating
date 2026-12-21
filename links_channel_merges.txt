@@ -1786,3 +1786,8 @@
     общие каналы: https://www.youtube.com/@duckigd
     поглощено: pc73851 (ducki), аккаунты: {'pointercrate': [73851]}
 
+===== 2026-12-21 07:52:10 UTC: склеено групп 1, поглощено записей 1 =====
+СКЛЕЕНО В 47651 (knioZtY)
+    общие каналы: https://www.youtube.com/@UnknownGMDdd
+    поглощено: pc73749 (knioZtY), аккаунты: {'pointercrate': [73749]}
+
