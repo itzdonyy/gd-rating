@@ -112,7 +112,7 @@
       "Paladin46",
       ["Demons", 100, "https://www.youtube.com/watch?v=p9bThYR_9zI"],
       ["Lotus Flower", 100, "https://www.youtube.com/watch?v=tOQGtBd30x0"],
-      ["Jesse Pinkman", 100, ""],
+      ["Jesse Pinkman", 100, "https://www.youtube.com/watch?v=mWMv4C7Pnuc"],
       ["Sazerix", 100, "https://www.youtube.com/watch?v=6kbI99uCpss"],
       ["FRIDAY", 100, "https://www.youtube.com/watch?v=bsakBhJcmNk"],
       ["Dump", 100, "https://www.youtube.com/watch?v=QnxC5KYpBLc"]
@@ -1740,6 +1740,12 @@
       ["Quantum Processing", 100, ""],
       ["Athanatos", 100, ""],
       ["Blade of Justice", 100, ""]
+    ],
+    "259": [
+      "M Ok You",
+      ["Shmarley Ville", 100, ""],
+      ["Autumn", 100, ""],
+      ["Anoxysm", 100, ""]
     ]
   }
 }
