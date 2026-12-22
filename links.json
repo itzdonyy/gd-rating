@@ -441181,5 +441181,51 @@
       "coreboard": {},
       "wml": []
     }
+  },
+  "47773": {
+    "_name": "super_recs0",
+    "other_lists": {
+      "pointercrate": [],
+      "coreboard": {},
+      "wml": []
+    },
+    "channels": {
+      "youtube": [
+        "https://www.youtube.com/@Su5R3x"
+      ]
+    }
+  },
+  "66230": {
+    "_name": "Rush126",
+    "other_lists": {
+      "pointercrate": [],
+      "coreboard": {},
+      "wml": []
+    },
+    "channels": {
+      "youtube": [
+        "https://www.youtube.com/@Rush12616"
+      ]
+    }
+  },
+  "pc73973": {
+    "_name": "Esentiales",
+    "other_lists": {
+      "pointercrate": [
+        73973
+      ],
+      "coreboard": {},
+      "wml": []
+    }
+  },
+  "pc73975": {
+    "_name": "SmoooothyguyRSA",
+    "other_lists": {
+      "pointercrate": [
+        73975
+      ],
+      "coreboard": {},
+      "wml": []
+    }
   }
 }
