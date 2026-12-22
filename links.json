@@ -409237,7 +409237,7 @@
       "coreboard": {
         "main": {
           "id": 2841,
-          "nick": "DreamzyGMD"
+          "nick": "Dreamzy"
         }
       }
     },
@@ -441223,6 +441223,36 @@
     "other_lists": {
       "pointercrate": [
         73975
+      ],
+      "coreboard": {},
+      "wml": []
+    }
+  },
+  "pc73976": {
+    "_name": "V0IDrewandh",
+    "other_lists": {
+      "pointercrate": [
+        73976
+      ],
+      "coreboard": {},
+      "wml": []
+    }
+  },
+  "pc73977": {
+    "_name": "Shxdowz",
+    "other_lists": {
+      "pointercrate": [
+        73977
+      ],
+      "coreboard": {},
+      "wml": []
+    }
+  },
+  "pc73979": {
+    "_name": "Doggo136",
+    "other_lists": {
+      "pointercrate": [
+        73979
       ],
       "coreboard": {},
       "wml": []
