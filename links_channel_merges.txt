@@ -1815,3 +1815,8 @@
     общие каналы: https://www.youtube.com/@ikkyseen
     поглощено: pc73378 (ikkyseen), аккаунты: {'pointercrate': [73378]}
 
+===== 2026-12-23 19:20:39 UTC: склеено групп 1, поглощено записей 1 =====
+СКЛЕЕНО В pc72093 (1amP1ay3Rrttdfgdfge)
+    общие каналы: https://www.youtube.com/@Zzz_Doyle
+    поглощено: pc73370 (Doyle.), аккаунты: {'pointercrate': [73370], 'coreboard': ['main:2985']}
+
