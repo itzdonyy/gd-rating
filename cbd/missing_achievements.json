@@ -24,17 +24,22 @@
       "AjayGD",
       ["Solar Flare", 100, "https://www.youtube.com/watch?v=IvFMjS-tA3E"]
     ],
-    "588": [
-      "Phantomm",
-      ["NervHell", 100, "https://www.youtube.com/watch?v=UfB0D5ZT8Zw"]
-    ],
     "444": [
       "Triqz",
       ["Silent clubstep", 100, "https://www.youtube.com/watch?v=kgqD_SokXas"]
     ],
+    "673": [
+      "Merio",
+      ["Snowbound", 100, "https://www.youtube.com/watch?v=PqFA2dxoqzs"]
+    ],
+    "845": [
+      "BooKnQuiL",
+      ["MINUSdry", 100, "https://www.youtube.com/watch?v=B2r_PKZkxbM"]
+    ],
     "1320": [
       "AbsoluteGMD",
-      ["Calibrate", 100, "https://www.youtube.com/watch?v=iunWt53GtB4"]
+      ["Calibrate", 100, "https://www.youtube.com/watch?v=iunWt53GtB4"],
+      ["UNKNOWN", 100, "https://www.youtube.com/watch?v=YKW_EV8MsFg"]
     ],
     "1406": [
       "reeleh",
@@ -44,17 +49,21 @@
       "Richyman",
       ["The Golden", 100, "https://www.youtube.com/watch?v=SgOAAg62hrw"]
     ],
-    "1942": [
-      "j2w0xngss",
-      ["Sonic Wave Infinity", 100, "https://www.youtube.com/watch?v=Fq-rWBPjvgI"]
-    ],
     "1975": [
       "Viper Arctarus",
       ["BPATA MPAKA", 100, "https://www.youtube.com/watch?v=PByi2EieRs4"]
     ],
-    "2472": [
-      "ItzRomulad",
-      ["Trickshot", 100, "https://www.youtube.com/watch?v=PRuRs-rekfk"]
+    "2354": [
+      "JohnHorse",
+      ["Snowbound", 72, "https://www.youtube.com/watch?v=ALFR8NzvCvU"]
+    ],
+    "2985": [
+      "Doyle.",
+      ["Slaughterhouse", 100, "https://www.youtube.com/watch?v=tM85w1P0Czs"]
+    ],
+    "2236": [
+      "Oatsee",
+      ["frame reframe", 100, "https://www.youtube.com/watch?v=unAx8nqZsSg"]
     ]
   }
 }
