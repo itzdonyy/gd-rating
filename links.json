@@ -400864,6 +400864,11 @@
       ],
       "wml": [],
       "coreboard": {}
+    },
+    "channels": {
+      "youtube": [
+        "https://www.youtube.com/@geographysmasher"
+      ]
     }
   },
   "pc71770": {
@@ -428306,7 +428311,9 @@
   "40019": {
     "_name": "vexumm",
     "other_lists": {
-      "pointercrate": [],
+      "pointercrate": [
+        73927
+      ],
       "coreboard": {},
       "wml": []
     },
@@ -440151,16 +440158,6 @@
       ]
     }
   },
-  "pc73927": {
-    "_name": "chloe",
-    "other_lists": {
-      "pointercrate": [
-        73927
-      ],
-      "coreboard": {},
-      "wml": []
-    }
-  },
   "pc73929": {
     "_name": "KillbotM",
     "other_lists": {
@@ -442119,6 +442116,78 @@
     "other_lists": {
       "pointercrate": [
         74020
+      ],
+      "coreboard": {},
+      "wml": []
+    }
+  },
+  "53533": {
+    "_name": "knazy623",
+    "other_lists": {
+      "pointercrate": [],
+      "coreboard": {},
+      "wml": []
+    },
+    "channels": {
+      "youtube": [
+        "https://www.youtube.com/@Knazy056"
+      ]
+    }
+  },
+  "66258": {
+    "_name": "zsora",
+    "other_lists": {
+      "pointercrate": [],
+      "coreboard": {},
+      "wml": []
+    },
+    "channels": {
+      "youtube": [
+        "https://www.youtube.com/@tkbsora"
+      ]
+    }
+  },
+  "66266": {
+    "_name": "krozenn",
+    "other_lists": {
+      "pointercrate": [],
+      "coreboard": {},
+      "wml": []
+    },
+    "channels": {
+      "youtube": [
+        "https://www.youtube.com/@Krozenn_gd"
+      ]
+    }
+  },
+  "66269": {
+    "_name": "lxown",
+    "other_lists": {
+      "pointercrate": [],
+      "coreboard": {},
+      "wml": []
+    },
+    "channels": {
+      "youtube": [
+        "https://www.youtube.com/@lxown-try65"
+      ]
+    }
+  },
+  "pc74023": {
+    "_name": "Ilexy gd",
+    "other_lists": {
+      "pointercrate": [
+        74023
+      ],
+      "coreboard": {},
+      "wml": []
+    }
+  },
+  "pc74024": {
+    "_name": "niyuu",
+    "other_lists": {
+      "pointercrate": [
+        74024
       ],
       "coreboard": {},
       "wml": []
