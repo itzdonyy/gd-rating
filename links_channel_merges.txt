@@ -1853,3 +1853,8 @@
     общие каналы: https://www.youtube.com/@Knicide
     поглощено: pc41724 ([FNTN] Knicide), аккаунты: {'pointercrate': [41724]}
 
+===== 2026-12-25 19:17:14 UTC: склеено групп 1, поглощено записей 1 =====
+СКЛЕЕНО В 62759 (KillerOnTop)
+    общие каналы: https://www.youtube.com/@KillerOnTopGD
+    поглощено: pc73964 (KillerOnTop), аккаунты: {'pointercrate': [73964]}
+

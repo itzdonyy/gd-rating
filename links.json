@@ -1248,7 +1248,12 @@
         55301
       ],
       "wml": [],
-      "coreboard": {}
+      "coreboard": {
+        "main": {
+          "id": 3173,
+          "nick": "realdanish"
+        }
+      }
     }
   },
   "2506": {
@@ -69542,7 +69547,12 @@
       "wml": [
         507
       ],
-      "coreboard": {}
+      "coreboard": {
+        "mobile": {
+          "id": 260,
+          "nick": "Sally"
+        }
+      }
     },
     "channels": {
       "youtube": [
@@ -343643,7 +343653,12 @@
         61850
       ],
       "wml": [],
-      "coreboard": {}
+      "coreboard": {
+        "main": {
+          "id": 3176,
+          "nick": "sk1mint"
+        }
+      }
     },
     "channels": {
       "youtube": [
@@ -425410,7 +425425,9 @@
   "62759": {
     "_name": "KillerOnTop",
     "other_lists": {
-      "pointercrate": [],
+      "pointercrate": [
+        73964
+      ],
       "wml": [],
       "coreboard": {}
     },
@@ -441062,16 +441079,6 @@
       "wml": []
     }
   },
-  "pc73964": {
-    "_name": "KillerOnTop",
-    "other_lists": {
-      "pointercrate": [
-        73964
-      ],
-      "coreboard": {},
-      "wml": []
-    }
-  },
   "pc73965": {
     "_name": "CataGD",
     "other_lists": {
@@ -442625,6 +442632,36 @@
       "youtube": [
         "https://www.youtube.com/@Knicide"
       ]
+    }
+  },
+  "pc74049": {
+    "_name": "Skytsuki",
+    "other_lists": {
+      "pointercrate": [
+        74049
+      ],
+      "coreboard": {},
+      "wml": []
+    }
+  },
+  "pc74050": {
+    "_name": "koshai",
+    "other_lists": {
+      "pointercrate": [
+        74050
+      ],
+      "coreboard": {},
+      "wml": []
+    }
+  },
+  "pc74051": {
+    "_name": "TNKGMD",
+    "other_lists": {
+      "pointercrate": [
+        74051
+      ],
+      "coreboard": {},
+      "wml": []
     }
   }
 }
