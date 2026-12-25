@@ -20,10 +20,6 @@
       "Adri420",
       ["Silent clubstep", 100, "https://www.youtube.com/watch?v=PnECP_bVf1E"]
     ],
-    "181": [
-      "Nexel",
-      ["Dajski", 100, "https://www.youtube.com/watch?v=YQHU35XPJ34"]
-    ],
     "444": [
       "Triqz",
       ["Silent clubstep", 100, "https://www.youtube.com/watch?v=kgqD_SokXas"]
@@ -40,13 +36,22 @@
       "Cclixgd",
       ["Tartarus", 100, "https://www.youtube.com/watch?v=sFVO8QXlh8A"]
     ],
-    "1398": [
-      "rchamber",
-      ["Dajski", 100, "https://www.youtube.com/watch?v=jeNut6BsR-g"]
+    "826": [
+      "Will",
+      ["Natural Disaster", 100, "https://www.youtube.com/watch?v=BP-EPDZTMPU"]
     ],
-    "1853": [
-      "BrowarKedawar",
-      ["Dajski", 100, "https://www.youtube.com/watch?v=xVud9hUilqc"]
+    "1715": [
+      "chaseqwe",
+      ["Lucid Nightmares", 100, "https://www.youtube.com/watch?v=Vp8XWhUZXzk"],
+      ["shimmer", 100, "https://www.youtube.com/watch?v=GO4CnVR38qc"]
+    ],
+    "921": [
+      "lameben",
+      ["Sonic Wave Infinity", 100, "https://www.youtube.com/watch?v=Sl-SwIpXFi0"]
+    ],
+    "1355": [
+      "kas ia",
+      ["Critical Heat", 100, "https://www.youtube.com/watch?v=eFK0rCoveIY"]
     ],
     "2576": [
       "Dosos",
@@ -55,6 +60,11 @@
     "2654": [
       "Fallen1k",
       ["Acheron", 100, "https://www.youtube.com/watch?v=zH8mLzZQSfc"]
+    ],
+    "2891": [
+      "Evs",
+      ["Oblivion", 100, "https://www.youtube.com/watch?v=dpYy2EjdDSw"],
+      ["RUST", 100, "https://www.youtube.com/watch?v=YzhPxAcvvNw"]
     ]
   }
 }
