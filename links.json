@@ -3365,7 +3365,7 @@
       "coreboard": {
         "main": {
           "id": 1853,
-          "nick": "BrowarKedawar"
+          "nick": "Ailaide"
         }
       }
     },
@@ -19858,7 +19858,8 @@
     },
     "channels": {
       "youtube": [
-        "https://www.youtube.com/@ClutterGD"
+        "https://www.youtube.com/@ClutterGD",
+        "https://www.youtube.com/@AtssuK0"
       ]
     }
   },
@@ -54887,7 +54888,8 @@
     },
     "channels": {
       "youtube": [
-        "https://www.youtube.com/@gustavogdmito"
+        "https://www.youtube.com/@gustavogdmito",
+        "https://www.youtube.com/@boris.gmd00"
       ]
     }
   },
@@ -60443,7 +60445,8 @@
     },
     "channels": {
       "youtube": [
-        "https://www.youtube.com/@IlyaGamer040"
+        "https://www.youtube.com/@IlyaGamer040",
+        "https://www.youtube.com/@Its_Hovy"
       ]
     }
   },
@@ -68311,7 +68314,8 @@
     },
     "channels": {
       "youtube": [
-        "https://www.youtube.com/@sw34r_"
+        "https://www.youtube.com/@sw34r_",
+        "https://www.youtube.com/@ClemensMC"
       ]
     }
   },
@@ -81912,7 +81916,8 @@
     },
     "channels": {
       "youtube": [
-        "https://www.youtube.com/@%D0%BE%D0%B1%D1%8B%D1%87%D0%BD%D1%8B%D0%B9_%D0%B3%D0%B4%D1%88%D0%B5%D1%80"
+        "https://www.youtube.com/@%D0%BE%D0%B1%D1%8B%D1%87%D0%BD%D1%8B%D0%B9_%D0%B3%D0%B4%D1%88%D0%B5%D1%80",
+        "https://www.youtube.com/@Gmd-Stelib"
       ]
     }
   },
@@ -95474,7 +95479,8 @@
     "channels": {
       "youtube": [
         "https://www.youtube.com/@Sawa_WQ",
-        "https://www.youtube.com/@SawaWQTS"
+        "https://www.youtube.com/@SawaWQTS",
+        "https://www.youtube.com/@Rumi_PHM"
       ]
     }
   },
@@ -103013,7 +103019,8 @@
     "_name": "Evs5",
     "other_lists": {
       "pointercrate": [
-        60230
+        60230,
+        63511
       ],
       "wml": [],
       "coreboard": {
@@ -103025,7 +103032,8 @@
     },
     "channels": {
       "youtube": [
-        "https://www.youtube.com/@EvsUnderscore"
+        "https://www.youtube.com/@EvsUnderscore",
+        "https://www.youtube.com/@WiluckGD"
       ]
     }
   },
@@ -109256,7 +109264,8 @@
     "channels": {
       "youtube": [
         "https://www.youtube.com/@sin_xpiicy4747",
-        "https://www.youtube.com/@olivieshkaGD"
+        "https://www.youtube.com/@olivieshkaGD",
+        "https://www.youtube.com/@0l1v1eshka_bdzhilka"
       ]
     }
   },
@@ -136989,7 +136998,8 @@
     },
     "channels": {
       "youtube": [
-        "https://www.youtube.com/@BAX0D_GDSLEER"
+        "https://www.youtube.com/@BAX0D_GDSLEER",
+        "https://www.youtube.com/@BAX0D_GMD"
       ]
     }
   },
@@ -157845,7 +157855,8 @@
     "channels": {
       "youtube": [
         "https://www.youtube.com/@Gmdlishpion",
-        "https://www.youtube.com/@lishpy_makeer"
+        "https://www.youtube.com/@lishpy_makeer",
+        "https://www.youtube.com/@LishpyGD"
       ]
     }
   },
@@ -352788,21 +352799,6 @@
       "coreboard": {}
     }
   },
-  "pc63511": {
-    "_name": "[RHYS] wiluck",
-    "other_lists": {
-      "pointercrate": [
-        63511
-      ],
-      "wml": [],
-      "coreboard": {}
-    },
-    "channels": {
-      "youtube": [
-        "https://www.youtube.com/@WiluckGD"
-      ]
-    }
-  },
   "pc63517": {
     "_name": "SJDD2",
     "other_lists": {
@@ -440600,6 +440596,11 @@
       ],
       "coreboard": {},
       "wml": []
+    },
+    "channels": {
+      "youtube": [
+        "https://www.youtube.com/@31dope"
+      ]
     }
   },
   "pc73940": {
@@ -442505,6 +442506,49 @@
       "youtube": [
         "https://www.youtube.com/@heav33n"
       ]
+    }
+  },
+  "66322": {
+    "_name": "theramboy",
+    "other_lists": {
+      "pointercrate": [],
+      "coreboard": {},
+      "wml": []
+    },
+    "channels": {
+      "youtube": [
+        "https://www.youtube.com/@ramboooi"
+      ]
+    }
+  },
+  "pc74046": {
+    "_name": "Futuristic",
+    "other_lists": {
+      "pointercrate": [
+        74046
+      ],
+      "coreboard": {},
+      "wml": []
+    }
+  },
+  "pc74047": {
+    "_name": "NicrossGD",
+    "other_lists": {
+      "pointercrate": [
+        74047
+      ],
+      "coreboard": {},
+      "wml": []
+    }
+  },
+  "pc74048": {
+    "_name": "replay",
+    "other_lists": {
+      "pointercrate": [
+        74048
+      ],
+      "coreboard": {},
+      "wml": []
     }
   }
 }
