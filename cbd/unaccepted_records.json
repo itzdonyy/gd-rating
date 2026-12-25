@@ -1,11 +1,6 @@
 {
   "full_in_global": {
-    "over_month": {"users": {
-      "1642": [
-        "ItzApex",
-        ["Jesse Pinkman", 100, "https://www.youtube.com/watch?v=78IWJDoeKjg", "2024-05-02 (966 дн.)", "дата видео"]
-      ]
-    }},
+    "over_month": {"users": {}},
     "under_month": {"users": {
       "2880": [
         "kotyarachik",
@@ -42,7 +37,7 @@
     "over_month": {"users": {
       "618": [
         "Tuggy",
-        ["Slaughterhouse", 90, "https://www.youtube.com/watch?v=zebjJujQxkE", "2022-12-21 (1464 дн.)", "дата видео"]
+        ["Slaughterhouse", 90, "https://www.youtube.com/watch?v=zebjJujQxkE", "2022-12-21 (1465 дн.)", "дата видео"]
       ],
       "793": [
         "frol1k",
@@ -80,7 +75,7 @@
       ],
       "481": [
         "sunix.",
-        ["Acheron", 76, "https://www.youtube.com/watch?v=2fqglOGANIk", "2025-05-31 (572 дн.)", "дата видео"]
+        ["Acheron", 76, "https://www.youtube.com/watch?v=2fqglOGANIk", "2025-05-31 (573 дн.)", "дата видео"]
       ],
       "57": [
         "Whizkid05",
@@ -93,7 +88,7 @@
       ],
       "1102": [
         "qAz123",
-        ["Through The Gates", 93, "https://youtu.be/pKGhBxPv12E", "2025-08-10 (501 дн.)", "дата видео"]
+        ["Through The Gates", 93, "https://youtu.be/pKGhBxPv12E", "2025-08-10 (502 дн.)", "дата видео"]
       ],
       "338": [
         "VERTOP",
@@ -101,7 +96,7 @@
       ],
       "1019": [
         "Riot48572",
-        ["Deadlier Clubstep", 64, "https://www.youtube.com/watch?v=IXF06_P-rqk", "2025-09-27 (453 дн.)", "дата видео"],
+        ["Deadlier Clubstep", 64, "https://www.youtube.com/watch?v=IXF06_P-rqk", "2025-09-27 (454 дн.)", "дата видео"],
         ["Acheron", 89, "https://www.youtube.com/watch?v=1Y_ic_hZueQ", "2026-06-25 (182 дн.)", "дата видео"]
       ],
       "1103": [
@@ -110,7 +105,7 @@
       ],
       "98": [
         "dewbbs",
-        ["Silent clubstep", 72, "https://www.youtube.com/watch?v=ZgXFWc4E35c", "2025-10-19 (431 дн.)", "дата видео"],
+        ["Silent clubstep", 72, "https://www.youtube.com/watch?v=ZgXFWc4E35c", "2025-10-19 (432 дн.)", "дата видео"],
         ["Sakupen circles (Nick24)", 66, "https://www.youtube.com/watch?v=tSdyc2OeKzo", "2026-02-22 (306 дн.)", "дата уровня"],
         ["Ashley Wave Trials", 77, "https://www.youtube.com/watch?v=wYLs1iGyLYI&t=2s", "2026-06-02 (206 дн.)", "дата уровня"]
       ],
@@ -208,11 +203,11 @@
       ],
       "1037": [
         "Calow",
-        ["Tunnel of Despair", 93, "https://www.youtube.com/watch?v=ljvq0JARjds", "2026-06-19 (188 дн.)", "дата видео"]
+        ["Tunnel of Despair", 93, "https://www.youtube.com/watch?v=ljvq0JARjds", "2026-06-19 (189 дн.)", "дата видео"]
       ],
       "769": [
         "KingVince",
-        ["Kyouki", 70, "https://www.youtube.com/watch?v=UiqRcaVBJ6Y", "2026-06-22 (185 дн.)", "дата видео"]
+        ["Kyouki", 70, "https://www.youtube.com/watch?v=UiqRcaVBJ6Y", "2026-06-22 (186 дн.)", "дата видео"]
       ],
       "233": [
         "Wity",
@@ -220,7 +215,7 @@
       ],
       "888": [
         "JTYYY",
-        ["Deimos", 92, "https://www.youtube.com/watch?v=HR12PFElL38", "2026-06-28 (179 дн.)", "дата видео"]
+        ["Deimos", 92, "https://www.youtube.com/watch?v=HR12PFElL38", "2026-06-28 (180 дн.)", "дата видео"]
       ],
       "555": [
         "Thisisfcp",
@@ -240,7 +235,7 @@
       ],
       "262": [
         "Rodmentor",
-        ["BOOBAWAMBA", 54, "https://www.youtube.com/watch?v=rzh4EMeCCrM", "2026-07-26 (151 дн.)", "дата видео"],
+        ["BOOBAWAMBA", 54, "https://www.youtube.com/watch?v=rzh4EMeCCrM", "2026-07-26 (152 дн.)", "дата видео"],
         ["Thinking Space II", 77, "https://youtu.be/I1U8kJ7XDIE", "2026-11-17 (37 дн.)", "дата видео"]
       ],
       "993": [
@@ -286,7 +281,7 @@
       ],
       "1010": [
         "Neiro",
-        ["Acheron", 89, "https://www.youtube.com/watch?v=M_aRBHN9w2k", "2026-08-31 (115 дн.)", "дата видео"]
+        ["Acheron", 89, "https://www.youtube.com/watch?v=M_aRBHN9w2k", "2026-08-31 (116 дн.)", "дата видео"]
       ],
       "299": [
         "OneAlphaHelix",
@@ -299,7 +294,7 @@
       ],
       "334": [
         "stylez",
-        ["Menace", 85, "https://www.youtube.com/watch?v=_M_xgUhYOTc&t=14s", "2026-09-11 (104 дн.)", "дата видео"]
+        ["Menace", 85, "https://www.youtube.com/watch?v=_M_xgUhYOTc&t=14s", "2026-09-11 (105 дн.)", "дата видео"]
       ],
       "2825": [
         "Nik1le",
@@ -335,11 +330,11 @@
       ],
       "472": [
         "Felps_2106",
-        ["Acheron", 85, "https://www.youtube.com/watch?v=jf_xSUorqHY", "2026-10-03 (82 дн.)", "дата видео"]
+        ["Acheron", 85, "https://www.youtube.com/watch?v=jf_xSUorqHY", "2026-10-03 (83 дн.)", "дата видео"]
       ],
       "603": [
         "Slim",
-        ["Abyss of Darkness", 90, "https://www.youtube.com/watch?v=qrhBIo3W2HA", "2026-10-05 (80 дн.)", "дата видео"]
+        ["Abyss of Darkness", 90, "https://www.youtube.com/watch?v=qrhBIo3W2HA", "2026-10-05 (81 дн.)", "дата видео"]
       ],
       "520": [
         "Hellcat",
@@ -399,7 +394,7 @@
       ],
       "399": [
         "playlino",
-        ["Slaughterhouse", 79, "https://www.youtube.com/watch?v=Fcm_iqhdu6Y", "2026-11-02 (52 дн.)", "дата видео"]
+        ["Slaughterhouse", 79, "https://www.youtube.com/watch?v=Fcm_iqhdu6Y", "2026-11-02 (53 дн.)", "дата видео"]
       ],
       "20": [
         "ItzDexii",
@@ -423,7 +418,7 @@
       ],
       "358": [
         "Dovi",
-        ["Abyss of Darkness", 78, "https://www.youtube.com/watch?v=ZfsHmlVvQ8E", "2026-11-06 (48 дн.)", "дата видео"]
+        ["Abyss of Darkness", 78, "https://www.youtube.com/watch?v=ZfsHmlVvQ8E", "2026-11-06 (49 дн.)", "дата видео"]
       ],
       "83": [
         "monodynamics",
@@ -435,11 +430,11 @@
       ],
       "1143": [
         "mido",
-        ["Slaughterhouse", 64, "https://youtu.be/zljf8EJ46z4", "2026-11-09 (45 дн.)", "дата видео"]
+        ["Slaughterhouse", 64, "https://youtu.be/zljf8EJ46z4", "2026-11-09 (46 дн.)", "дата видео"]
       ],
       "85": [
         "Denni",
-        ["Tidal Wave", 74, "https://www.youtube.com/watch?v=VaHQmC9F_fs", "2026-11-11 (43 дн.)", "дата видео"]
+        ["Tidal Wave", 74, "https://www.youtube.com/watch?v=VaHQmC9F_fs", "2026-11-11 (44 дн.)", "дата видео"]
       ],
       "590": [
         "солесоселовелей",
@@ -477,7 +472,7 @@
       ],
       "195": [
         "Franklin",
-        ["Antarctic Lights", 67, "https://www.youtube.com/watch?v=bRHVzCHEIrc", "2026-12-04 (20 дн.)", "дата видео"]
+        ["Antarctic Lights", 67, "https://www.youtube.com/watch?v=bRHVzCHEIrc", "2026-12-04 (21 дн.)", "дата видео"]
       ],
       "399": [
         "playlino",
@@ -510,10 +505,6 @@
       "772": [
         "amia",
         ["Kyouki", 61, "https://youtu.be/AN5sOmC0iKg", "2026-12-17 (7 дн.)", "дата видео"]
-      ],
-      "2187": [
-        "Sameh444",
-        ["Silent clubstep", 97, "https://youtu.be/Xk6i7A_Mgyg?si=tV9McszJvOKAaDAQ", "2026-12-20 (4 дн.)", "дата видео"]
       ]
     }}
   },
@@ -557,14 +548,6 @@
       "dvleakkk",
       ["Firework", 80, "", "2020-01-01 (2550 дн.)", "на CoreBoard нет ссылки на видео (известна дата уровня)"]
     ],
-    "826": [
-      "Will",
-      ["The Golden", 100, "https://www.youtube.com/watch?v=Q6L55anobX0", "2020-01-01 (2550 дн.)", "YouTube не отдал дату видео: WEB: LOGIN_REQUIRED: Sign in to confirm you’re not a bot; ANDROID: HTTPError HTTP Error 400: Bad Request; страница: YouTube просит подтвердить, что вы не бот (известна дата уровня)"]
-    ],
-    "853": [
-      "Jif",
-      ["Jesse Pinkman", 100, "https://www.youtube.com/watch?v=VMxL20_-B7Q", "2020-01-01 (2550 дн.)", "YouTube не отдал дату видео: WEB: LOGIN_REQUIRED: Sign in to confirm you’re not a bot; ANDROID: HTTPError HTTP Error 400: Bad Request; страница: YouTube просит подтвердить, что вы не бот (известна дата уровня)"]
-    ],
     "883": [
       "Tami",
       ["Abyss of Darkness", 91, "", "2020-01-01 (2550 дн.)", "на CoreBoard нет ссылки на видео (известна дата уровня)"],
@@ -573,10 +556,6 @@
     "961": [
       "Faneria",
       ["Acheron", 92, "https://t.me/faneria_tg/1826", "2020-01-01 (2550 дн.)", "видео не с YouTube (известна дата уровня)"]
-    ],
-    "1059": [
-      "Wicked",
-      ["Jesse Pinkman", 100, "https://www.youtube.com/watch?v=IwW6h3aNYBo", "2020-01-01 (2550 дн.)", "YouTube не отдал дату видео: WEB: LOGIN_REQUIRED: Sign in to confirm you’re not a bot; ANDROID: HTTPError HTTP Error 400: Bad Request; страница: YouTube просит подтвердить, что вы не бот (известна дата уровня)"]
     ],
     "1065": [
       "Luminovsky",
@@ -590,10 +569,6 @@
       "naiut",
       ["Slaughterhouse", 79, "", "2020-01-01 (2550 дн.)", "на CoreBoard нет ссылки на видео (известна дата уровня)"]
     ],
-    "1074": [
-      "TO_KYO",
-      ["Jesse Pinkman", 100, "https://www.youtube.com/watch?v=NkT7DtE5hY4", "2020-01-01 (2550 дн.)", "YouTube не отдал дату видео: WEB: LOGIN_REQUIRED: Sign in to confirm you’re not a bot; ANDROID: HTTPError HTTP Error 400: Bad Request; страница: YouTube просит подтвердить, что вы не бот (известна дата уровня)"]
-    ],
     "1093": [
       "Abibus",
       ["Abyss of Darkness", 78, "", "2020-01-01 (2550 дн.)", "на CoreBoard нет ссылки на видео (известна дата уровня)"],
@@ -603,10 +578,6 @@
       "GMD_Zern0",
       ["Jesse Pinkman", 100, "https://www.youtube.com/watch?v=_qrDAYsYo18", "2020-01-01 (2550 дн.)", "YouTube не отдал дату видео: WEB: LOGIN_REQUIRED: Sign in to confirm you’re not a bot; ANDROID: HTTPError HTTP Error 400: Bad Request; страница: YouTube просит подтвердить, что вы не бот (известна дата уровня)"]
     ],
-    "1211": [
-      "wistful",
-      ["Jesse Pinkman", 100, "https://www.youtube.com/watch?v=fVdAS2ZHq_Q", "2020-01-01 (2550 дн.)", "YouTube не отдал дату видео: WEB: LOGIN_REQUIRED: Sign in to confirm you’re not a bot; ANDROID: HTTPError HTTP Error 400: Bad Request; страница: YouTube просит подтвердить, что вы не бот (известна дата уровня)"]
-    ],
     "1215": [
       "Krabsik",
       ["Jesse Pinkman", 100, "https://www.youtube.com/watch?v=sSIs7wAjcuI", "2020-01-01 (2550 дн.)", "YouTube не отдал дату видео: WEB: LOGIN_REQUIRED: Sign in to confirm you’re not a bot; ANDROID: HTTPError HTTP Error 400: Bad Request; страница: YouTube просит подтвердить, что вы не бот (известна дата уровня)"]
@@ -615,25 +586,9 @@
       "Sherbet",
       ["Jesse Pinkman", 100, "https://www.youtube.com/watch?v=WchC3sXZiTw", "2020-01-01 (2550 дн.)", "YouTube не отдал дату видео: WEB: LOGIN_REQUIRED: Sign in to confirm you’re not a bot; ANDROID: HTTPError HTTP Error 400: Bad Request; страница: YouTube просит подтвердить, что вы не бот (известна дата уровня)"]
     ],
-    "1253": [
-      "Clai",
-      ["Jesse Pinkman", 100, "https://www.youtube.com/watch?v=7_hkAlMTCTk", "2020-01-01 (2550 дн.)", "YouTube не отдал дату видео: WEB: LOGIN_REQUIRED: Sign in to confirm you’re not a bot; ANDROID: HTTPError HTTP Error 400: Bad Request; страница: YouTube просит подтвердить, что вы не бот (известна дата уровня)"]
-    ],
     "1268": [
       "APXNTEKTOP",
       ["Jesse Pinkman", 100, "https://www.youtube.com/watch?v=1XWNlKZS9q8", "2020-01-01 (2550 дн.)", "YouTube не отдал дату видео: WEB: LOGIN_REQUIRED: Sign in to confirm you’re not a bot; ANDROID: HTTPError HTTP Error 400: Bad Request; страница: YouTube просит подтвердить, что вы не бот (известна дата уровня)"]
-    ],
-    "1272": [
-      "Sayr3x",
-      ["Jesse Pinkman", 100, "https://www.youtube.com/watch?v=Ql-7Vr6Qgos", "2020-01-01 (2550 дн.)", "YouTube не отдал дату видео: WEB: LOGIN_REQUIRED: Sign in to confirm you’re not a bot; ANDROID: HTTPError HTTP Error 400: Bad Request; страница: YouTube просит подтвердить, что вы не бот (известна дата уровня)"]
-    ],
-    "1277": [
-      "Zafsa",
-      ["Jesse Pinkman", 100, "https://www.youtube.com/watch?v=y3rzh6DPfdk", "2020-01-01 (2550 дн.)", "YouTube не отдал дату видео: WEB: LOGIN_REQUIRED: Sign in to confirm you’re not a bot; ANDROID: HTTPError HTTP Error 400: Bad Request; страница: YouTube просит подтвердить, что вы не бот (известна дата уровня)"]
-    ],
-    "1287": [
-      "Arent1c",
-      ["Jesse Pinkman", 100, "https://www.youtube.com/watch?v=zBi2nhjQ5Cs", "2020-01-01 (2550 дн.)", "YouTube не отдал дату видео: WEB: LOGIN_REQUIRED: Sign in to confirm you’re not a bot; ANDROID: HTTPError HTTP Error 400: Bad Request; страница: YouTube просит подтвердить, что вы не бот (известна дата уровня)"]
     ],
     "1332": [
       "mac",
@@ -642,93 +597,17 @@
       ["Crackhead Circles", 100, "https://www.youtube.com/watch?v=73xs2u3sqx0", "2023-11-04 (1147 дн.)", "YouTube не отдал дату видео: WEB: LOGIN_REQUIRED: Sign in to confirm you’re not a bot; ANDROID: HTTPError HTTP Error 400: Bad Request; страница: YouTube просит подтвердить, что вы не бот (известна дата уровня)"],
       ["Checked Steam", 100, "https://www.youtube.com/watch?v=9QKb326Y7iE", "2024-10-14 (801 дн.)", "YouTube не отдал дату видео: WEB: LOGIN_REQUIRED: Sign in to confirm you’re not a bot; ANDROID: HTTPError HTTP Error 400: Bad Request; страница: YouTube просит подтвердить, что вы не бот (известна дата уровня)"]
     ],
-    "1427": [
-      "zSkay",
-      ["The Hallucination", 63, "https://www.youtube.com/watch?v=2QDhk8GJZ4A", "2020-01-01 (2550 дн.)", "YouTube не отдал дату видео: WEB: ERROR: This video is unavailable; ANDROID: HTTPError HTTP Error 400: Bad Request; страница: на странице видео нет даты (видео удалено или закрыто) (известна дата уровня)"]
-    ],
-    "1460": [
-      "Lavaclaw",
-      ["Jesse Pinkman", 100, "https://www.youtube.com/watch?v=hrUoLAyAFc8", "2020-01-01 (2550 дн.)", "YouTube не отдал дату видео: WEB: LOGIN_REQUIRED: Sign in to confirm you’re not a bot; ANDROID: HTTPError HTTP Error 400: Bad Request; страница: YouTube просит подтвердить, что вы не бот (известна дата уровня)"]
-    ],
-    "1556": [
-      "Kuhbio Ganol",
-      ["Sakupen Circles", 70, "https://www.youtube.com/watch?v=19pDuKaJUvA", "2020-01-01 (2550 дн.)", "YouTube не отдал дату видео: WEB: LOGIN_REQUIRED: Sign in to confirm you’re not a bot; ANDROID: HTTPError HTTP Error 400: Bad Request; страница: YouTube просит подтвердить, что вы не бот (известна дата уровня)"]
-    ],
-    "1557": [
-      "NuvoGD",
-      ["Jesse Pinkman", 100, "https://www.youtube.com/watch?v=ekpmVd165yM", "2020-01-01 (2550 дн.)", "YouTube не отдал дату видео: WEB: LOGIN_REQUIRED: Sign in to confirm you’re not a bot; ANDROID: HTTPError HTTP Error 400: Bad Request; страница: YouTube просит подтвердить, что вы не бот (известна дата уровня)"]
-    ],
-    "1665": [
-      "sock",
-      ["Jesse Pinkman", 100, "https://www.youtube.com/watch?v=ovTPfReoBqw", "2020-01-01 (2550 дн.)", "YouTube не отдал дату видео: WEB: LOGIN_REQUIRED: Sign in to confirm you’re not a bot; ANDROID: HTTPError HTTP Error 400: Bad Request; страница: YouTube просит подтвердить, что вы не бот (известна дата уровня)"]
-    ],
-    "1704": [
-      "RevueGD",
-      ["Jesse Pinkman", 100, "https://www.youtube.com/watch?v=uHXwEJV8n-s", "2020-01-01 (2550 дн.)", "YouTube не отдал дату видео: WEB: LOGIN_REQUIRED: Sign in to confirm you’re not a bot; ANDROID: HTTPError HTTP Error 400: Bad Request; страница: YouTube просит подтвердить, что вы не бот (известна дата уровня)"]
-    ],
     "1734": [
       "rori",
       ["Slaughterhouse", 100, "", "2020-01-01 (2550 дн.)", "на CoreBoard нет ссылки на видео (известна дата уровня)"]
-    ],
-    "1821": [
-      "okjongmin",
-      ["Jesse Pinkman", 100, "https://www.youtube.com/watch?v=kwc85txz_pQ", "2020-01-01 (2550 дн.)", "YouTube не отдал дату видео: WEB: LOGIN_REQUIRED: Sign in to confirm you’re not a bot; ANDROID: HTTPError HTTP Error 400: Bad Request; страница: YouTube просит подтвердить, что вы не бот (известна дата уровня)"]
-    ],
-    "1889": [
-      "StefanDP",
-      ["Jesse Pinkman", 100, "https://www.youtube.com/watch?v=afxJOgWxGvQ", "2020-01-01 (2550 дн.)", "YouTube не отдал дату видео: WEB: LOGIN_REQUIRED: Sign in to confirm you’re not a bot; ANDROID: HTTPError HTTP Error 400: Bad Request; страница: YouTube просит подтвердить, что вы не бот (известна дата уровня)"]
     ],
     "1952": [
       "Xem",
       ["Slaughterhouse", 100, "https://www.youtube.com/watch?v=L75PVQ65ybM", "2020-01-01 (2550 дн.)", "YouTube не отдал дату видео: WEB: LOGIN_REQUIRED: Sign in to confirm you’re not a bot; ANDROID: HTTPError HTTP Error 400: Bad Request; страница: YouTube просит подтвердить, что вы не бот (известна дата уровня)"]
     ],
-    "2014": [
-      "TheDerpShark",
-      ["Jesse Pinkman", 100, "https://www.youtube.com/watch?v=kXwd596gsZM", "2020-01-01 (2550 дн.)", "YouTube не отдал дату видео: WEB: LOGIN_REQUIRED: Sign in to confirm you’re not a bot; ANDROID: HTTPError HTTP Error 400: Bad Request; страница: YouTube просит подтвердить, что вы не бот (известна дата уровня)"]
-    ],
-    "2091": [
-      "ZygisDij",
-      ["Jesse Pinkman", 100, "https://www.youtube.com/watch?v=dey8WPuaC28", "2020-01-01 (2550 дн.)", "YouTube не отдал дату видео: WEB: LOGIN_REQUIRED: Sign in to confirm you’re not a bot; ANDROID: HTTPError HTTP Error 400: Bad Request; страница: YouTube просит подтвердить, что вы не бот (известна дата уровня)"]
-    ],
-    "2132": [
-      "ch1ll",
-      ["Jesse Pinkman", 100, "https://www.youtube.com/watch?v=qpQ7QOPnWxU", "2020-01-01 (2550 дн.)", "YouTube не отдал дату видео: WEB: LOGIN_REQUIRED: Sign in to confirm you’re not a bot; ANDROID: HTTPError HTTP Error 400: Bad Request; страница: YouTube просит подтвердить, что вы не бот (известна дата уровня)"]
-    ],
-    "2272": [
-      "Didji",
-      ["Jesse Pinkman", 100, "https://www.youtube.com/watch?v=9XBlcFpY-Co", "2020-01-01 (2550 дн.)", "YouTube не отдал дату видео: WEB: LOGIN_REQUIRED: Sign in to confirm you’re not a bot; ANDROID: HTTPError HTTP Error 400: Bad Request; страница: YouTube просит подтвердить, что вы не бот (известна дата уровня)"]
-    ],
-    "2281": [
-      "Comlayze",
-      ["Jesse Pinkman", 100, "https://www.youtube.com/watch?v=fYcBtp4X8GA", "2020-01-01 (2550 дн.)", "YouTube не отдал дату видео: WEB: LOGIN_REQUIRED: Sign in to confirm you’re not a bot; ANDROID: HTTPError HTTP Error 400: Bad Request; страница: YouTube просит подтвердить, что вы не бот (известна дата уровня)"]
-    ],
-    "2371": [
-      "spoonGD",
-      ["Jesse Pinkman", 100, "https://www.youtube.com/watch?v=54fUDNUUQBY", "2020-01-01 (2550 дн.)", "YouTube не отдал дату видео: WEB: LOGIN_REQUIRED: Sign in to confirm you’re not a bot; ANDROID: HTTPError HTTP Error 400: Bad Request; страница: YouTube просит подтвердить, что вы не бот (известна дата уровня)"]
-    ],
-    "2433": [
-      "Uka",
-      ["Jesse Pinkman", 100, "https://www.youtube.com/watch?v=1zeJ-0ShOso", "2020-01-01 (2550 дн.)", "YouTube не отдал дату видео: WEB: LOGIN_REQUIRED: Sign in to confirm you’re not a bot; ANDROID: HTTPError HTTP Error 400: Bad Request; страница: YouTube просит подтвердить, что вы не бот (известна дата уровня)"]
-    ],
-    "2516": [
-      "bigfat",
-      ["Jesse Pinkman", 100, "https://www.youtube.com/watch?v=S_wcX0nBDxo", "2020-01-01 (2550 дн.)", "YouTube не отдал дату видео: WEB: LOGIN_REQUIRED: Sign in to confirm you’re not a bot; ANDROID: HTTPError HTTP Error 400: Bad Request; страница: YouTube просит подтвердить, что вы не бот (известна дата уровня)"]
-    ],
-    "2585": [
-      "Galsat",
-      ["Jesse Pinkman", 100, "https://www.youtube.com/watch?v=6qpUb1Yu1zc", "2020-01-01 (2550 дн.)", "YouTube не отдал дату видео: WEB: LOGIN_REQUIRED: Sign in to confirm you’re not a bot; ANDROID: HTTPError HTTP Error 400: Bad Request; страница: YouTube просит подтвердить, что вы не бот (известна дата уровня)"]
-    ],
-    "2603": [
-      "Mr. troll",
-      ["Jesse Pinkman", 100, "https://www.youtube.com/watch?v=cVJ5SzBwA0g", "2020-01-01 (2550 дн.)", "YouTube не отдал дату видео: WEB: LOGIN_REQUIRED: Private video; ANDROID: HTTPError HTTP Error 400: Bad Request; страница: на странице видео нет даты (видео удалено или закрыто) (известна дата уровня)"]
-    ],
     "2836": [
       "mamakiwi",
       ["Jesse Pinkman", 100, "https://www.youtube.com/watch?v=acRZCNUBxmA", "2020-01-01 (2550 дн.)", "YouTube не отдал дату видео: WEB: LOGIN_REQUIRED: Sign in to confirm you’re not a bot; ANDROID: HTTPError HTTP Error 400: Bad Request; страница: YouTube просит подтвердить, что вы не бот (известна дата уровня)"]
-    ],
-    "2875": [
-      "liamwwo",
-      ["Jesse Pinkman", 100, "https://www.youtube.com/watch?v=Kel8ei5Lfd4", "2020-01-01 (2550 дн.)", "YouTube не отдал дату видео: WEB: LOGIN_REQUIRED: Sign in to confirm you’re not a bot; ANDROID: HTTPError HTTP Error 400: Bad Request; страница: YouTube просит подтвердить, что вы не бот (известна дата уровня)"]
     ],
     "2998": [
       "Zander",
@@ -815,10 +694,6 @@
       "sovushka",
       ["Deadlier Clubstep", 70, "", "2024-01-22 (1068 дн.)", "на CoreBoard нет ссылки на видео (известна дата уровня)"]
     ],
-    "1355": [
-      "kas ia",
-      ["The Paroxysm of Rage", 100, "https://www.youtube.com/watch?v=f4XuQvdOrBE", "2024-07-07 (900 дн.)", "YouTube не отдал дату видео: WEB: LOGIN_REQUIRED: Sign in to confirm you’re not a bot; ANDROID: HTTPError HTTP Error 400: Bad Request; страница: YouTube просит подтвердить, что вы не бот (известна дата уровня)"]
-    ],
     "1374": [
       "Rush",
       ["Nullscapes", 100, "https://youtu.be/DKdZJl7ZGY4", "2024-10-03 (812 дн.)", "YouTube не отдал дату видео: WEB: LOGIN_REQUIRED: Sign in to confirm you’re not a bot; ANDROID: HTTPError HTTP Error 400: Bad Request; страница: YouTube просит подтвердить, что вы не бот (известна дата уровня)"]
@@ -883,17 +758,17 @@
       "weyolll3",
       ["Ashley Wave Trials", 100, "https://youtu.be/HxsB9mbnWEg", "2026-06-02 (206 дн.)", "YouTube не отдал дату видео: WEB: LOGIN_REQUIRED: Sign in to confirm you’re not a bot; ANDROID: HTTPError HTTP Error 400: Bad Request; страница: YouTube просит подтвердить, что вы не бот (известна дата уровня)"]
     ],
-    "15": [
-      "zLevii",
-      ["Ashley Wave Trials", 100, "", "2026-06-02 (206 дн.)", "на CoreBoard нет ссылки на видео (известна дата уровня)"]
-    ],
     "110": [
       "itzhealer",
       ["Ashley Wave Trials", 93, "https://t.me/itzhealer/318", "2026-06-02 (206 дн.)", "видео не с YouTube (известна дата уровня)"]
     ],
+    "514": [
+      "1qawsz",
+      ["Ashley Wave Trials", 100, "https://youtu.be/HQ8_BtmcHYQ", "2026-06-02 (206 дн.)", "YouTube не отдал дату видео: WEB: LOGIN_REQUIRED: Sign in to confirm you’re not a bot; ANDROID: HTTPError HTTP Error 400: Bad Request; страница: YouTube просит подтвердить, что вы не бот (известна дата уровня)"]
+    ],
     "32": [
       "Rediio",
-      ["KILLSTEALER", 100, "https://m.youtube.com/watch?v=sXL63cW2WVs&pp=iggCQAE%3D", "2026-06-17 (190 дн.)", "YouTube не отдал дату видео: WEB: LOGIN_REQUIRED: Sign in to confirm you’re not a bot; ANDROID: HTTPError HTTP Error 400: Bad Request; страница: YouTube просит подтвердить, что вы не бот (известна дата уровня)"]
+      ["KILLSTEALER", 100, "https://m.youtube.com/watch?v=sXL63cW2WVs&pp=iggCQAE%3D", "2026-06-17 (191 дн.)", "YouTube не отдал дату видео: WEB: LOGIN_REQUIRED: Sign in to confirm you’re not a bot; ANDROID: HTTPError HTTP Error 400: Bad Request; страница: YouTube просит подтвердить, что вы не бот (известна дата уровня)"]
     ],
     "44": [
       "DeividG",
@@ -917,7 +792,7 @@
     ],
     "16": [
       "Thnnder",
-      ["Artemis 13", 59, "", "2026-09-11 (104 дн.)", "на CoreBoard нет ссылки на видео (известна дата уровня)"]
+      ["Artemis 13", 59, "", "2026-09-11 (105 дн.)", "на CoreBoard нет ссылки на видео (известна дата уровня)"]
     ]
   }},
   "not_in_global": {
