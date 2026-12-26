@@ -929,11 +929,11 @@
     "110": [
       "CrazyFlyKite",
       ["Escape Room", 100, "https://www.youtube.com/watch?v=5pgSI9TnCNQ"],
+      ["Plasma Pulse Finale", 100, "https://www.youtube.com/watch?v=Al-Jg3_IT4I"],
       ["Cybernetic Crescent", 100, "https://www.youtube.com/watch?v=xlq8nVlzuOM"],
       ["Altered Ascent", 100, "https://www.youtube.com/watch?v=iAl6XQISSyU"],
       ["Digital Descent", 100, "https://www.youtube.com/watch?v=JzMzhP9y0RA"],
-      ["Artificial Ascent", 100, "https://www.youtube.com/watch?v=bVrxUbE0Qmk"],
-      ["Quantum Processing", 100, "https://www.youtube.com/watch?v=tewjHeAplJ0"]
+      ["Artificial Ascent", 100, "https://www.youtube.com/watch?v=bVrxUbE0Qmk"]
     ],
     "111": [
       "Mixonic",
@@ -1743,6 +1743,11 @@
     "260": [
       "Sally",
       ["Arctic Lights", 100, ""]
+    ],
+    "261": [
+      "AaronGLR",
+      ["Nhelv", 100, ""],
+      ["Endless Dream", 100, ""]
     ]
   }
 }
