@@ -10738,7 +10738,7 @@
       "coreboard": {
         "main": {
           "id": 115,
-          "nick": "zRain"
+          "nick": "Rain"
         }
       }
     },
@@ -50441,7 +50441,7 @@
       "coreboard": {
         "main": {
           "id": 95,
-          "nick": "Rain"
+          "nick": "zRain"
         }
       }
     },
@@ -164637,7 +164637,9 @@
   "38323": {
     "_name": "Rflandre",
     "other_lists": {
-      "pointercrate": [],
+      "pointercrate": [
+        73919
+      ],
       "wml": [],
       "coreboard": {}
     },
@@ -224758,21 +224760,6 @@
       ],
       "wml": [],
       "coreboard": {}
-    }
-  },
-  "pc5295": {
-    "_name": "Shyv",
-    "other_lists": {
-      "pointercrate": [
-        5295
-      ],
-      "wml": [],
-      "coreboard": {}
-    },
-    "channels": {
-      "youtube": [
-        "https://www.youtube.com/@DooplissGD"
-      ]
     }
   },
   "pc5303": {
@@ -300288,21 +300275,6 @@
       ],
       "wml": [],
       "coreboard": {}
-    }
-  },
-  "pc53511": {
-    "_name": "[YAGA] Karllao",
-    "other_lists": {
-      "pointercrate": [
-        53511
-      ],
-      "wml": [],
-      "coreboard": {}
-    },
-    "channels": {
-      "youtube": [
-        "https://www.youtube.com/@paranoiac4082"
-      ]
     }
   },
   "pc53512": {
@@ -439656,16 +439628,6 @@
       "wml": []
     }
   },
-  "pc73919": {
-    "_name": "flan",
-    "other_lists": {
-      "pointercrate": [
-        73919
-      ],
-      "coreboard": {},
-      "wml": []
-    }
-  },
   "pc73920": {
     "_name": "Slapfaces",
     "other_lists": {
@@ -440952,6 +440914,11 @@
       ],
       "coreboard": {},
       "wml": []
+    },
+    "channels": {
+      "youtube": [
+        "https://www.youtube.com/@bulgathewhale"
+      ]
     }
   },
   "66094": {
@@ -443121,6 +443088,141 @@
       "youtube": [
         "https://www.youtube.com/@Reivolt143"
       ]
+    }
+  },
+  "19452": {
+    "_name": "Shyv",
+    "other_lists": {
+      "pointercrate": [
+        5295
+      ],
+      "coreboard": {},
+      "wml": []
+    },
+    "channels": {
+      "youtube": [
+        "https://www.youtube.com/@DooplissGD"
+      ]
+    }
+  },
+  "55645": {
+    "_name": "Novagd",
+    "other_lists": {
+      "pointercrate": [],
+      "coreboard": {},
+      "wml": []
+    },
+    "channels": {
+      "youtube": [
+        "https://www.youtube.com/@Korulein0"
+      ]
+    }
+  },
+  "64389": {
+    "_name": "n9zz",
+    "other_lists": {
+      "pointercrate": [],
+      "coreboard": {},
+      "wml": []
+    },
+    "channels": {
+      "youtube": [
+        "https://www.youtube.com/@n9zzxd"
+      ]
+    }
+  },
+  "66398": {
+    "_name": "Премудрый",
+    "other_lists": {
+      "pointercrate": [],
+      "coreboard": {},
+      "wml": []
+    },
+    "channels": {
+      "youtube": [
+        "https://www.youtube.com/@qiuopwqiao"
+      ]
+    }
+  },
+  "66437": {
+    "_name": "Jullxlyy",
+    "other_lists": {
+      "pointercrate": [],
+      "coreboard": {},
+      "wml": []
+    },
+    "channels": {
+      "youtube": [
+        "https://www.youtube.com/@Lyfniiii"
+      ]
+    }
+  },
+  "66444": {
+    "_name": "Bugii",
+    "other_lists": {
+      "pointercrate": [],
+      "coreboard": {},
+      "wml": []
+    },
+    "channels": {
+      "youtube": [
+        "https://www.youtube.com/@Covararails"
+      ]
+    }
+  },
+  "69411": {
+    "_name": "Paranoiac",
+    "other_lists": {
+      "pointercrate": [
+        53511
+      ],
+      "coreboard": {},
+      "wml": []
+    },
+    "channels": {
+      "youtube": [
+        "https://www.youtube.com/@paranoiac4082"
+      ]
+    }
+  },
+  "pc74073": {
+    "_name": "ReyTrvp",
+    "other_lists": {
+      "pointercrate": [
+        74073
+      ],
+      "coreboard": {},
+      "wml": []
+    }
+  },
+  "pc74074": {
+    "_name": "Eggsploit",
+    "other_lists": {
+      "pointercrate": [
+        74074
+      ],
+      "coreboard": {},
+      "wml": []
+    }
+  },
+  "pc74075": {
+    "_name": "Toffitek",
+    "other_lists": {
+      "pointercrate": [
+        74075
+      ],
+      "coreboard": {},
+      "wml": []
+    }
+  },
+  "pc74077": {
+    "_name": "mytroix",
+    "other_lists": {
+      "pointercrate": [
+        74077
+      ],
+      "coreboard": {},
+      "wml": []
     }
   }
 }

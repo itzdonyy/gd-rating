@@ -1867,3 +1867,16 @@
     общие каналы: https://www.youtube.com/@wmercuryz
     поглощено: pc73961 (Mercc), аккаунты: {'pointercrate': [73961]}
 
+===== 2026-12-27 01:37:53 UTC: склеено групп 3, поглощено записей 3 =====
+СКЛЕЕНО В 19452 (Shyv)
+    общие каналы: https://www.youtube.com/@DooplissGD
+    поглощено: pc5295 (Shyv), аккаунты: {'pointercrate': [5295]}
+
+СКЛЕЕНО В 38323 (Rflandre)
+    общие каналы: https://www.youtube.com/@TheInsaneScarlet
+    поглощено: pc73919 (flan), аккаунты: {'pointercrate': [73919]}
+
+СКЛЕЕНО В 69411 (Paranoiac)
+    общие каналы: https://www.youtube.com/@paranoiac4082
+    поглощено: pc53511 ([YAGA] Karllao), аккаунты: {'pointercrate': [53511]}
+
