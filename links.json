@@ -10587,12 +10587,7 @@
         71805
       ],
       "wml": [],
-      "coreboard": {
-        "main": {
-          "id": 1104,
-          "nick": "vaflya"
-        }
-      }
+      "coreboard": {}
     },
     "channels": {
       "youtube": [
@@ -130526,7 +130521,12 @@
         2464,
         5208
       ],
-      "coreboard": {}
+      "coreboard": {
+        "mobile": {
+          "id": 265,
+          "nick": "AngelPlay"
+        }
+      }
     },
     "channels": {
       "youtube": [
@@ -133014,12 +133014,7 @@
         72452
       ],
       "wml": [],
-      "coreboard": {
-        "main": {
-          "id": 1244,
-          "nick": "n0rmalGD"
-        }
-      }
+      "coreboard": {}
     },
     "channels": {
       "youtube": [
@@ -288254,7 +288249,8 @@
     },
     "channels": {
       "youtube": [
-        "https://www.youtube.com/@plexxarbiitch"
+        "https://www.youtube.com/@plexxarbiitch",
+        "https://www.youtube.com/@plexxarbitch"
       ]
     }
   },
@@ -299206,7 +299202,12 @@
         53268
       ],
       "wml": [],
-      "coreboard": {}
+      "coreboard": {
+        "main": {
+          "id": 3195,
+          "nick": "EvanescentGD"
+        }
+      }
     },
     "channels": {
       "youtube": [
@@ -330026,6 +330027,10 @@
         "mobile": {
           "id": 21,
           "nick": "timmydog"
+        },
+        "main": {
+          "id": 3197,
+          "nick": "dog"
         }
       }
     },
@@ -374061,7 +374066,12 @@
         66876
       ],
       "wml": [],
-      "coreboard": {}
+      "coreboard": {
+        "main": {
+          "id": 3196,
+          "nick": "tubi"
+        }
+      }
     },
     "channels": {
       "youtube": [
@@ -408149,6 +408159,11 @@
       ],
       "wml": [],
       "coreboard": {}
+    },
+    "channels": {
+      "youtube": [
+        "https://www.youtube.com/@chmureq2210"
+      ]
     }
   },
   "pc73138": {
@@ -418819,7 +418834,12 @@
       "wml": [
         3802
       ],
-      "coreboard": {}
+      "coreboard": {
+        "mobile": {
+          "id": 264,
+          "nick": "gaminglp_91"
+        }
+      }
     },
     "channels": {
       "youtube": [
@@ -439382,6 +439402,11 @@
       ],
       "coreboard": {},
       "wml": []
+    },
+    "channels": {
+      "youtube": [
+        "https://www.youtube.com/@Fasty-0p"
+      ]
     }
   },
   "pc73910": {
@@ -441260,6 +441285,11 @@
       ],
       "coreboard": {},
       "wml": []
+    },
+    "channels": {
+      "youtube": [
+        "https://www.youtube.com/@blanketman_42"
+      ]
     }
   },
   "47773": {
@@ -444107,6 +444137,104 @@
       "youtube": [
         "https://www.youtube.com/@Ounch_"
       ]
+    }
+  },
+  "57454": {
+    "_name": "TheFloppick",
+    "other_lists": {
+      "pointercrate": [],
+      "coreboard": {},
+      "wml": []
+    },
+    "channels": {
+      "youtube": [
+        "https://www.youtube.com/@TheFloppick"
+      ]
+    }
+  },
+  "64673": {
+    "_name": "nayo",
+    "other_lists": {
+      "pointercrate": [],
+      "coreboard": {},
+      "wml": []
+    },
+    "channels": {
+      "youtube": [
+        "https://www.youtube.com/@akkordproklyat"
+      ]
+    }
+  },
+  "66548": {
+    "_name": "savvagoldhand",
+    "other_lists": {
+      "pointercrate": [],
+      "coreboard": {},
+      "wml": []
+    },
+    "channels": {
+      "youtube": [
+        "https://www.youtube.com/@savva3950"
+      ]
+    }
+  },
+  "66595": {
+    "_name": "JackPro",
+    "other_lists": {
+      "pointercrate": [],
+      "coreboard": {},
+      "wml": []
+    },
+    "channels": {
+      "youtube": [
+        "https://www.youtube.com/@jackpro47"
+      ]
+    }
+  },
+  "66596": {
+    "_name": "bii787",
+    "other_lists": {
+      "pointercrate": [],
+      "coreboard": {},
+      "wml": []
+    },
+    "channels": {
+      "youtube": [
+        "https://www.youtube.com/@sysy-cq7su"
+      ]
+    }
+  },
+  "69486": {
+    "_name": "Cocodino6",
+    "other_lists": {
+      "pointercrate": [],
+      "coreboard": {},
+      "wml": []
+    },
+    "channels": {
+      "youtube": [
+        "https://www.youtube.com/@Cocodino6"
+      ]
+    }
+  },
+  "pc74104": {
+    "_name": "Mork",
+    "other_lists": {
+      "pointercrate": [
+        74104
+      ],
+      "coreboard": {},
+      "wml": []
+    }
+  },
+  "pc74105": {
+    "_name": "BobbyPow",
+    "other_lists": {
+      "pointercrate": [
+        74105
+      ],
+      "coreboard": {},
+      "wml": []
     }
   }
 }
