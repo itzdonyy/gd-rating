@@ -1268,9 +1268,9 @@
       "meyv",
       ["Shmarley Ville", 100, "https://www.youtube.com/watch?v=O_t-y6Yk3YU"],
       ["Chromatic Haze", 100, "https://www.youtube.com/watch?v=UXvhNiWifxg"],
+      ["ATOMIC CANNON", 86, ""],
       ["Classwork", 100, ""],
       ["Quantum Processing", 100, "https://www.youtube.com/watch?v=F8hzxArZ-Cs"],
-      ["ATOMIC CANNON", 74, ""],
       ["Auditory Breaker", 100, "https://www.youtube.com/watch?v=1WlK6Dg7TVo"]
     ],
     "159": [
@@ -1757,6 +1757,18 @@
     "265": [
       "AngelPlay",
       ["Plasma Pulse Finale", 100, ""]
+    ],
+    "266": [
+      "CrazyBlues",
+      ["MewneI", 100, ""],
+      ["Omicron", 100, ""],
+      ["Blade of Justice", 100, ""]
+    ],
+    "267": [
+      "BratanGD",
+      ["Viprin UFO", 71, ""],
+      ["The Reaper", 100, ""],
+      ["Edelweiss", 100, ""]
     ]
   }
 }
