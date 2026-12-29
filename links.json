@@ -12669,7 +12669,12 @@
         35480
       ],
       "wml": [],
-      "coreboard": {}
+      "coreboard": {
+        "main": {
+          "id": 3208,
+          "nick": "SuperKiwiTawa"
+        }
+      }
     },
     "channels": {
       "youtube": [
@@ -163868,7 +163873,8 @@
     },
     "channels": {
       "youtube": [
-        "https://www.youtube.com/@dexynnn"
+        "https://www.youtube.com/@dexynnn",
+        "https://www.youtube.com/@chryczakk"
       ]
     }
   },
@@ -188507,7 +188513,8 @@
     },
     "channels": {
       "youtube": [
-        "https://www.youtube.com/@gacku"
+        "https://www.youtube.com/@gacku",
+        "https://www.youtube.com/@sereeein"
       ]
     }
   },
@@ -189219,7 +189226,12 @@
         72866
       ],
       "wml": [],
-      "coreboard": {}
+      "coreboard": {
+        "main": {
+          "id": 3207,
+          "nick": "Withchu"
+        }
+      }
     },
     "channels": {
       "youtube": [
@@ -412607,7 +412619,12 @@
       "wml": [
         1961
       ],
-      "coreboard": {}
+      "coreboard": {
+        "mobile": {
+          "id": 267,
+          "nick": "BratanGD"
+        }
+      }
     },
     "channels": {
       "youtube": [
@@ -444987,6 +445004,45 @@
       ],
       "coreboard": {},
       "wml": []
+    }
+  },
+  "39295": {
+    "_name": "Lili_sneky",
+    "other_lists": {
+      "pointercrate": [],
+      "coreboard": {},
+      "wml": []
+    },
+    "channels": {
+      "youtube": [
+        "https://www.youtube.com/@LiliSnekyGd"
+      ]
+    }
+  },
+  "43987": {
+    "_name": "Vlad_Forge",
+    "other_lists": {
+      "pointercrate": [],
+      "coreboard": {},
+      "wml": []
+    },
+    "channels": {
+      "youtube": [
+        "https://www.youtube.com/@vladforge7"
+      ]
+    }
+  },
+  "65267": {
+    "_name": "orvuc",
+    "other_lists": {
+      "pointercrate": [],
+      "coreboard": {},
+      "wml": []
+    },
+    "channels": {
+      "youtube": [
+        "https://www.youtube.com/@orvuc"
+      ]
     }
   }
 }
