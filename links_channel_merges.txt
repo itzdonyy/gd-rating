@@ -1918,3 +1918,8 @@
     общие каналы: https://www.youtube.com/@HIKIMELLON
     поглощено: wml5495 (HIKIMELLON), аккаунты: {'wml': [5495]}
 
+===== 2026-12-31 01:35:04 UTC: склеено групп 1, поглощено записей 1 =====
+СКЛЕЕНО В 19779 (Kokomosik)
+    общие каналы: https://www.youtube.com/@kokomosik
+    поглощено: wml1242 (Kokomosik), аккаунты: {'wml': [1242]}
+
