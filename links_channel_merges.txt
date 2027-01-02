@@ -1947,3 +1947,20 @@
     общие каналы: https://www.youtube.com/@tnkgmd
     поглощено: pc74051 (TNKGMD), аккаунты: {'pointercrate': [74051]}
 
+===== 2027-01-02 07:33:28 UTC: склеено групп 4, поглощено записей 4 =====
+СКЛЕЕНО В 12471 (zUsdf_RD')
+    общие каналы: https://www.youtube.com/@JeanKM_
+    поглощено: pc68303 (zUsdf_RD'), аккаунты: {'pointercrate': [68303]}
+
+СКЛЕЕНО В 27474 (Z4stqq)
+    общие каналы: https://www.youtube.com/@Zust88
+    поглощено: pc74067 (Zust88), аккаунты: {'pointercrate': [74067]}
+
+СКЛЕЕНО В 29132 (yeallow)
+    общие каналы: https://www.youtube.com/@yealloww
+    поглощено: pc74068 (yeallow), аккаунты: {'pointercrate': [74068]}
+
+СКЛЕЕНО В pc73951 (sunnyagus)
+    общие каналы: https://www.youtube.com/@ASunny
+    поглощено: wml4812 (sunnyagus), аккаунты: {'wml': [4812]}
+
