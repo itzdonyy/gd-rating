@@ -6,17 +6,59 @@
       ["Slaughterhouse", 100, "https://www.youtube.com/watch?v=d-a6jXUVal4"]
     ],
     "3233": [
+      "CannaSoup2",
+      "VN",
+      ["Slaughterhouse", 100, ""]
+    ],
+    "3234": [
+      "shrkk",
+      null,
+      ["The Hallucination", 100, "https://www.youtube.com/watch?v=YIdIi5wdTVs"],
+      ["Judgement Knights", 100, "https://www.youtube.com/watch?v=zSFMFeEVrMQ"]
+    ],
+    "3235": [
+      "shrkk2",
+      null,
+      ["The Hallucination", 100, ""],
+      ["Judgement Knights", 100, ""]
+    ],
+    "3236": [
+      "timmuh",
+      "RU",
+      ["ORDINARY", 100, "https://www.youtube.com/watch?v=1w6AaDzbrDY"],
+      ["Sonic Wave Infinity", 100, "https://www.youtube.com/watch?v=pzTZotYDWCQ"]
+    ],
+    "3237": [
+      "timmuh2",
+      null,
+      ["ORDINARY", 100, ""],
+      ["Sonic Wave Infinity", 100, ""]
+    ],
+    "3238": [
       "Hotdoggs",
       "DK",
       ["Trickshot", 100, "https://www.youtube.com/watch?v=_XKIaSO1Kf4"],
       ["Starlit Stroll", 100, "https://www.youtube.com/watch?v=CDeq0PDa6PM"]
     ],
-    "3234": [
+    "3239": [
+      "Hotdoggs2",
+      "DK",
+      ["Trickshot", 100, ""],
+      ["Starlit Stroll", 100, ""]
+    ],
+    "3240": [
       "Vixenrae",
       "CA",
       ["Gaggatrondra", 100, "https://www.youtube.com/watch?v=2S8QKzPfEHs"],
       ["Call Me Maybe", 100, "https://www.youtube.com/watch?v=-O5UyqSCTzM"],
       ["Axiom Asterism", 100, "https://www.youtube.com/watch?v=o3OjN6hU_oU"]
+    ],
+    "3241": [
+      "Vixenrae2",
+      "CA",
+      ["Gaggatrondra", 100, ""],
+      ["Call Me Maybe", 100, ""],
+      ["Axiom Asterism", 100, ""]
     ]
   }
 }
