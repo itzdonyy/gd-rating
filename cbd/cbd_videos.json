@@ -1487,10 +1487,10 @@
       "stipgmd",
       ["Acheron", 100, "https://www.youtube.com/watch?v=EV9sa7qrKH4"],
       ["Slaughterhouse", 100, "https://www.youtube.com/watch?v=gST9U4S2hA4"],
+      ["Silent clubstep", 66, ""],
       ["Sakupen circles (Nick24)", 67, "https://www.youtube.com/watch?v=PICoA4XtCw0"],
       ["Sakupen Circles", 100, "https://www.youtube.com/watch?v=BLZp_rC8AyE"],
-      ["poocubed", 100, "https://www.youtube.com/watch?v=kCIPR5uTk9k"],
-      ["Saul Goodman", 100, "https://www.youtube.com/watch?v=TOFd9bTdGdY"]
+      ["poocubed", 100, "https://www.youtube.com/watch?v=kCIPR5uTk9k"]
     ],
     "171": [
       "Snowballerr",
@@ -4187,12 +4187,12 @@
     ],
     "471": [
       "deylixx",
+      ["Firework", 100, "https://www.youtube.com/watch?v=DkL--iOFFr0"],
       ["poocubed", 100, "https://www.youtube.com/watch?v=WuCv8S0t7D8"],
       ["Acheron", 86, "https://www.youtube.com/watch?v=LkQGD00dgZM"],
       ["Sevvend Clubstep", 100, "https://www.youtube.com/watch?v=LUuK4HZfneI"],
       ["walter white", 100, "https://www.youtube.com/watch?v=4CkBr-zQI7g"],
-      ["ORDINARY", 100, "https://www.youtube.com/watch?v=5OmGSnY9WXs"],
-      ["Climax", 100, "https://www.youtube.com/watch?v=zSzDuC05NCw"]
+      ["ORDINARY", 100, "https://www.youtube.com/watch?v=5OmGSnY9WXs"]
     ],
     "472": [
       "Felps_2106",
@@ -22527,6 +22527,47 @@
     "3224": [
       "tober",
       ["NervHell", 100, "https://www.youtube.com/watch?v=YH6Yls1FJpA"]
+    ],
+    "3225": [
+      "pepsi4412",
+      ["Slaughterhouse", 92, "https://www.youtube.com/watch?v=y7--0ahEdKM"]
+    ],
+    "3226": [
+      "TNKGMD",
+      ["The Golden", 100, "https://www.youtube.com/watch?v=qcMJpDS089o"],
+      ["Renevant", 100, "https://www.youtube.com/watch?v=UXgUkRc5sHo"],
+      ["Crimson Planet", 100, "https://www.youtube.com/watch?v=5eGIBmj3YA0"],
+      ["Cognition", 100, "https://www.youtube.com/watch?v=2pLJUj9jaxQ"],
+      ["Cobwebs", 100, "https://www.youtube.com/watch?v=WKYvL7YYCn0"]
+    ],
+    "3227": [
+      "Influx",
+      ["Tartarus", 100, ""],
+      ["DISSONANCE", 100, ""],
+      ["Frost Spirit", 100, ""],
+      ["Promethean", 100, ""],
+      ["CORRODERE", 100, ""],
+      ["Jupiter My Favourite", 100, ""]
+    ],
+    "3228": [
+      "Sebastian",
+      ["Sanctity", 100, "https://www.youtube.com/watch?v=hsY0AfES6Nc"],
+      ["Oblivion", 100, "https://www.youtube.com/watch?v=aYsSFmcvOV0"],
+      ["Judgement Knights", 100, "https://www.youtube.com/watch?v=xLY-S7Lg4js"]
+    ],
+    "3229": [
+      "chim",
+      ["Between Duality", 100, "https://www.youtube.com/watch?v=owNf9aB8yMk"],
+      ["IRIS", 100, "https://www.youtube.com/watch?v=6lazB_ocbFs"],
+      ["Coral Cave", 100, "https://www.youtube.com/watch?v=k27BZYGN4WI"]
+    ],
+    "3230": [
+      "Elite",
+      ["Slaughterhouse", 92, "https://www.youtube.com/watch?v=v2WJmJ2offE"]
+    ],
+    "3231": [
+      "IvoryIdk",
+      ["Sakupen Circles", 100, ""]
     ]
   }
 }
