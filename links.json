@@ -118772,7 +118772,12 @@
         73088
       ],
       "wml": [],
-      "coreboard": {}
+      "coreboard": {
+        "main": {
+          "id": 3225,
+          "nick": "pepsi4412"
+        }
+      }
     },
     "channels": {
       "youtube": [
@@ -120101,7 +120106,12 @@
         74051
       ],
       "wml": [],
-      "coreboard": {}
+      "coreboard": {
+        "main": {
+          "id": 3226,
+          "nick": "TNKGMD"
+        }
+      }
     },
     "channels": {
       "youtube": [
@@ -134360,7 +134370,8 @@
     },
     "channels": {
       "youtube": [
-        "https://www.youtube.com/@36oshGD"
+        "https://www.youtube.com/@36oshGD",
+        "https://www.youtube.com/@36osh"
       ]
     }
   },
@@ -169134,7 +169145,12 @@
         69358
       ],
       "wml": [],
-      "coreboard": {}
+      "coreboard": {
+        "main": {
+          "id": 3229,
+          "nick": "chim"
+        }
+      }
     },
     "channels": {
       "youtube": [
@@ -317492,12 +317508,7 @@
         56821
       ],
       "wml": [],
-      "coreboard": {
-        "main": {
-          "id": 2542,
-          "nick": "Influx"
-        }
-      }
+      "coreboard": {}
     },
     "channels": {
       "youtube": [
@@ -383500,7 +383511,12 @@
         68578
       ],
       "wml": [],
-      "coreboard": {}
+      "coreboard": {
+        "main": {
+          "id": 3228,
+          "nick": "Sebastian"
+        }
+      }
     },
     "channels": {
       "youtube": [
@@ -442959,7 +442975,12 @@
       "pointercrate": [
         74066
       ],
-      "coreboard": {},
+      "coreboard": {
+        "main": {
+          "id": 3230,
+          "nick": "Elite"
+        }
+      },
       "wml": []
     },
     "channels": {
@@ -447542,6 +447563,42 @@
     "other_lists": {
       "pointercrate": [
         74214
+      ],
+      "coreboard": {},
+      "wml": []
+    }
+  },
+  "38275": {
+    "_name": "Vad9gd",
+    "other_lists": {
+      "pointercrate": [],
+      "coreboard": {},
+      "wml": []
+    },
+    "channels": {
+      "youtube": [
+        "https://www.youtube.com/@VadimV5"
+      ]
+    }
+  },
+  "67149": {
+    "_name": "posxalko",
+    "other_lists": {
+      "pointercrate": [],
+      "coreboard": {},
+      "wml": []
+    },
+    "channels": {
+      "youtube": [
+        "https://www.youtube.com/@sosiska_killer-n1v"
+      ]
+    }
+  },
+  "pc74215": {
+    "_name": "Esxtra",
+    "other_lists": {
+      "pointercrate": [
+        74215
       ],
       "coreboard": {},
       "wml": []
